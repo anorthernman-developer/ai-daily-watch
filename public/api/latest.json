@@ -1,7 +1,222 @@
 {
- "updated": "2026-11-14T07:15:06+00:00",
+ "updated": "2026-11-15T07:09:18+00:00",
  "count": 100,
  "items": [
+  {
+   "id": "3e36a801491a",
+   "title": "Microsoft releases an out-of-band update for Windows licensing and activation errors",
+   "summary": "Microsoft released an optional out-of-band update on November 13 to address error 0x80041008 affecting certain Windows licensing and activation operations using SLMGR after the November security update. Already activated devices remain activated; the update is available for affected Windows versions through the stated update channels.",
+   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
+   "published_date": "2026-11-13",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "72604bb7f9c0",
+   "title": "Microsoft announces new Windows 11 Insider Preview builds for Beta and Experimental channels",
+   "summary": "Microsoft issued new Windows 11 Insider Preview builds to the Beta and Experimental channels on November 13, including builds 28020.3532, 28120.3542, and 29708.1003. The accompanying notes describe preview changes such as a refreshed Run dialog, revised Windows Hello PIN setup, and Cloud rebuild.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/11/13/announcing-new-builds-for-13-november-2026/",
+   "published_date": "2026-11-13",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/11/13/announcing-new-builds-for-13-november-2026/",
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental-26-h1/preview-build-28120-3542",
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental-future-platforms/preview-build-29708-1001"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "8a2b9dc64916",
+   "title": "Windows 11 Release Preview adds a redesigned Windows Search experience",
+   "summary": "The November 13 Release Preview update KB5132057 for Windows 11 versions 25H2 and 26H2 introduces a streamlined, faster Windows Search experience and new ways to complete tasks from search. Microsoft says the new experience is initially available in English and is being delivered through staged rollout phases.",
+   "source_url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/release-preview-24h2-25h2/build-26200-10066-26300-10066",
+   "published_date": "2026-11-13",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/release-preview-24h2-25h2/build-26200-10066-26300-10066"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "daa159ebbc9e",
+   "title": "Windows 11 26H1 Release Preview introduces Cloud rebuild recovery",
+   "summary": "Windows 11 26H1 Release Preview build 28000.3612 (KB5132265) adds Cloud rebuild, which reinstalls Windows using a Windows image and device drivers downloaded from Windows Update, even if the PC cannot start. Microsoft says the option does not require USB media or a custom image.",
+   "source_url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/release-preview-26h1/build-28000-3612",
+   "published_date": "2026-11-13",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/release-preview-26h1/build-28000-3612"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "0241304c9c9b",
+   "title": "GitHub Enterprise Server support becomes generally available in the Copilot app",
+   "summary": "GitHub made GitHub Enterprise Server account support generally available in the GitHub Copilot app, allowing users to work with remote repositories, issues, and pull requests. The feature requires Copilot app 1.2.0 or later; cloud sessions are not available for GHES.",
+   "source_url": "https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app/",
+   "published_date": "2026-11-13",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app/"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "9252195ee4f7",
+   "title": "Gemini 4 Hydrogen becomes generally available in GitHub Copilot",
+   "summary": "GitHub made Google’s Gemini 4 Hydrogen generally available in GitHub Copilot for eligible plans, including in VS Code, Visual Studio, Copilot CLI, and the coding agent. The model is billed at provider list pricing under usage-based billing, and availability is rolling out gradually.",
+   "source_url": "https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot/",
+   "published_date": "2026-11-13",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot/"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "948549e88c50",
+   "title": "GitHub schedules six Copilot model retirements for December 14",
+   "summary": "GitHub will deprecate Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, and Kimi K3 across Copilot experiences on December 14, 2026. The announcement lists replacement suggestions and specifies an exception for individual Copilot subscribers on annual plans using Claude Haiku 4.5.",
+   "source_url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/",
+   "published_date": "2026-11-13",
+   "company": "GitHub",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "ab570d041685",
+   "title": "GitHub Copilot CLI 1.0.112 brings context-window defaults and CLI improvements",
+   "summary": "GitHub Copilot CLI 1.0.112 defaults to each model’s recommended context window unless the user has set one explicitly, and subagents now respect the session-wide AI credit limit. The release also includes workflow sign-in help updates and a broad set of terminal, plugin, session, and usability fixes.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.112",
+   "published_date": "2026-11-13",
+   "company": "GitHub",
+   "category": "product launch",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases/tag/v1.0.112"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "26498fde0610",
+   "title": "Anthropic publishes recommendations for stronger AI safety evaluations",
+   "summary": "Anthropic published ten recommendations for building and reporting AI safety evaluations, including using appropriate expertise, running evaluations safely, matching tests to the question, and documenting statistical uncertainty and model configuration. The guidance matters because Anthropic says evaluation scores can vary substantially across deployment setups, so results should not be treated as comparable without that context.",
+   "source_url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+   "published_date": "2026-11-13",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/research/building-strong-safety-evaluations",
+    "https://x.com/AnthropicAI/status/2121317227618340990"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "3578b3def025",
+   "title": "Claude Code 2.1.325 fixes a security issue in zstd response decoding",
+   "summary": "Claude Code 2.1.325 fixes a security issue in decoding zstd-compressed responses. The release also changes permission behavior for many sandboxed shell commands, making this a relevant security and safeguards update for Claude Code users.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
+   "published_date": "2026-11-13",
+   "company": "Anthropic",
+   "category": "security",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.325"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "a15f664eb8a4",
+   "title": "Claude Code Projects adds a proactive coordinator for parallel threads",
+   "summary": "Claude Code Projects now has a more proactive coordinator that answers in project chat and provides status updates on parallel threads. Anthropic also said project settings and local-folder access were simplified; Projects is in public beta for Pro and Max users, with availability on web and desktop.",
+   "source_url": "https://x.com/ClaudeDevs/status/2121375309287301360",
+   "published_date": "2026-11-13",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://x.com/ClaudeDevs/status/2121375309287301360",
+    "https://x.com/ClaudeDevs/status/2121375319227842597"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "12b9210cca15",
+   "title": "Google Wallet connects to Gemini for personal-finance insights",
+   "summary": "Google is rolling out a Google Wallet connection for Gemini app users in the U.S., allowing Gemini to answer personal-finance questions using spending information and, optionally, linked financial accounts. The feature can help visualize spending, identify recurring charges and suggest budgets; Google says access is opt-in and Gemini cannot move or manage money.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
+   "published_date": "2026-11-13",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "4207b38c9f3b",
+   "title": "Google brings Cloud credit claims into AI Studio",
+   "summary": "Google integrated Google Developer Program Cloud credit claims and billing setup into AI Studio. Google AI Pro and Ultra subscribers can claim and track monthly credits there and use them toward Gemini API work without leaving their workspace.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-cloud-credits-gdp-ai-studio/",
+   "published_date": "2026-11-13",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-cloud-credits-gdp-ai-studio/"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "51d2fad24045",
+   "title": "Google DeepMind releases PARDIG and SatWeave AI-weather datasets",
+   "summary": "Google DeepMind released SatWeave and PARDIG, two datasets intended to support weather, hydrology, and climate applications. Making these resources available to outside researchers and developers could broaden experimentation with AI-based forecasting and related applications.",
+   "source_url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "published_date": "2026-11-13",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "90d40fe08702",
+   "title": "Google reports Antigravity multi-agent research results and opens tools externally",
+   "summary": "Google Research reported results from its Antigravity /teamwork multi-agent workflows across mathematics, chemistry, systems software, and ML engineering, including machine-checked formalizations and engineering applications. The tools are available to external researchers and developers, and Google opened applications for 10,000 academic researchers to receive six months of free access to its highest usage tier.",
+   "source_url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+   "published_date": "2026-11-13",
+   "company": "Google",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+    "https://x.com/mirrokni/status/2121351383236436247"
+   ],
+   "briefing": "2026-11-15"
+  },
   {
    "id": "cad13f0a1069",
    "title": "Microsoft 365 outage disrupts Copilot Chat and other services",
@@ -55,20 +270,6 @@
    "topic": "openai",
    "citations": [
     "https://developers.openai.com/codex/changelog"
-   ],
-   "briefing": "2026-11-14"
-  },
-  {
-   "id": "51d2fad24045",
-   "title": "Google DeepMind releases SatWeave and PARDIG weather datasets",
-   "summary": "Google DeepMind released SatWeave, a global satellite-imagery mosaic, and PARDIG, a global precipitation dataset used in WeatherNext 3. Their live feeds and historical archives are openly available to researchers and developers, providing new resources for weather, hydrology, and climate applications.",
-   "source_url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-   "published_date": "2026-11-13",
-   "company": "Google DeepMind",
-   "category": "research",
-   "topic": "google-gemini",
-   "citations": [
-    "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/"
    ],
    "briefing": "2026-11-14"
   },
@@ -769,21 +970,6 @@
    "briefing": "2026-11-12"
   },
   {
-   "id": "3e36a801491a",
-   "title": "Windows 11 23H2 Enterprise and Education reach end of updates",
-   "summary": "Microsoft says Windows 11 version 23H2 Enterprise and Education reached end of updates on November 10, 2026. The November security update is the last available for those editions, so eligible devices need to move to a supported Windows 11 version to continue receiving monthly security and quality updates.",
-   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-   "published_date": "2026-11-10",
-   "company": "Microsoft",
-   "category": "other",
-   "topic": "windows-autopilot-intune",
-   "citations": [
-    "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-    "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5131087-windows-11-23h2-security-update"
-   ],
-   "briefing": "2026-11-12"
-  },
-  {
    "id": "944a69ae037c",
    "title": "Microsoft releases November security updates for supported Windows 11 versions",
    "summary": "Microsoft published its November 10 cumulative security updates for Windows 11, including KB5132061 for 26H2, 25H2, and 24H2 Enterprise/Education; KB5132059 for 26H1; and KB5131087 for 23H2. The updates include security fixes and quality improvements, including stronger default NTLM signing for non-anonymous connections on versions covered by KB5132061.",
@@ -1240,189 +1426,6 @@
     "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/real-time-multichannel-speech-to-text-is-now-generally-available/4569649"
    ],
    "briefing": "2026-11-11"
-  },
-  {
-   "id": "e24cadf382bc",
-   "title": "Azure Content Understanding adds agentic mode in preview",
-   "summary": "Azure Content Understanding introduced agentic mode in preview for complex document-analysis tasks. It uses a document-native reasoning loop to navigate text and tables, inspect visual evidence, calculate, and validate results, trading additional cost and latency for potentially better results on harder workloads.",
-   "source_url": "https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/",
-   "published_date": "2026-11-09",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "azure-foundry",
-   "citations": [
-    "https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "05979d1f1d1b",
-   "title": "Project Zenith стал доступен на AMD Ryzen AI Halo",
-   "summary": "Project Zenith — подготовленная для разработчиков среда Windows 11 — стала доступна с предустановкой на AMD Ryzen AI Halo с процессором Ryzen AI Max+ PRO 495. Среда включает VS Code, Git и инструменты GitHub и Azure, а также Python, Node.js, .NET, PowerShell 7 и WSL, упрощая начало локальной разработки и работы с AI.",
-   "source_url": "https://www.amd.com/en/blogs/2026/project-zenith-comes-to-amd-ryzen-ai-halo-ready-to-code.html",
-   "published_date": "2026-11-09",
-   "company": "Microsoft и AMD",
-   "category": "product launch",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://www.amd.com/en/blogs/2026/project-zenith-comes-to-amd-ryzen-ai-halo-ready-to-code.html"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "06e2b9999d4d",
-   "title": "GitHub secret scanning теперь обнаруживает секреты в логах GitHub Actions",
-   "summary": "GitHub Secret Scanning теперь может искать секреты в логах GitHub Actions после завершения workflow, а обнаружения отображаются в списке оповещений репозитория со ссылкой на соответствующий лог. Функция доступна в публичном preview и расширяет мониторинг за пределы кода, issues, wiki, discussions и pull requests.",
-   "source_url": "https://github.blog/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs",
-   "published_date": "2026-11-09",
-   "company": "GitHub",
-   "category": "security",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://github.blog/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "5374dbed19b7",
-   "title": "Windows App Development CLI v0.8 добавляет WinUI DevTools, профилирование и поддержку C++",
-   "summary": "Microsoft выпустила WinApp CLI 0.8.0 с экспериментальными WinUI DevTools для инспектирования и проверки изменений в работающем приложении, а также с профилированием производительности и поддержкой C++-проектов. Инструменты помогают разработчикам исследовать интерфейс и производительность приложений и собирать проекты Visual Studio C++ через CLI.",
-   "source_url": "https://devblogs.microsoft.com/ifdef-windows/windows-app-development-cli-v0-8/",
-   "published_date": "2026-11-09",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://devblogs.microsoft.com/ifdef-windows/windows-app-development-cli-v0-8/"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "c07c40b0199e",
-   "title": "Claude Fable 5.2 стала доступна в GitHub Copilot",
-   "summary": "Claude Fable 5.2 теперь доступна в GitHub Copilot для сложных многоэтапных задач по большим кодовым базам. Модель доступна подписчикам Copilot Pro+, Max, Business и Enterprise в VS Code, Visual Studio, Copilot CLI, coding agent и других клиентах; включение для организаций может требовать действий администраторов, а развёртывание идёт постепенно.",
-   "source_url": "https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot/",
-   "published_date": "2026-11-09",
-   "company": "GitHub",
-   "category": "model release",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot/"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "418fd0c9fee6",
-   "title": "JPMorganChase expands Claude Code to more employees",
-   "summary": "JPMorganChase is extending Claude use beyond engineering teams, including Claude Code use by infrastructure and operations teams for monitoring, alerting, and root-cause analysis. Anthropic also says the bank’s security team uses its frontier models to find and fix vulnerabilities faster, within the firm’s controlled environment.",
-   "source_url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
-   "published_date": "2026-11-09",
-   "company": "Anthropic",
-   "category": "partnership/deal",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://claude.com/resources/articles/jpmorganchase-expands-claude-code"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "ce5ea4c26464",
-   "title": "Anthropic shows Claude designing and prototyping electronic devices",
-   "summary": "Anthropic described using Claude Fable 5.2 to design a speakerphone, a voice-assistant hub, and a handheld virtual pet, with Diode assembling the circuit boards and running firmware under Claude’s direction. The prototypes reportedly worked, though Anthropic notes that they are early prototypes and have not been shown to meet commercial certification requirements.",
-   "source_url": "https://www.anthropic.com/research/claude-electronics-design",
-   "published_date": "2026-11-09",
-   "company": "Anthropic",
-   "category": "research",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://www.anthropic.com/research/claude-electronics-design"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "f7c768a948cd",
-   "title": "Anthropic details a 1,000-agent proof experiment with Fable 5.2",
-   "summary": "Anthropic’s developer blog describes a team of 1,000 agents running an early Claude Fable 5.2 model that reproduced a formal proof of Fermat’s Last Theorem. The experiment used general tools, a shared database, and layered safety controls, offering a notable example of long-horizon multi-agent work.",
-   "source_url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
-   "published_date": "2026-11-09",
-   "company": "Anthropic",
-   "category": "research",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "9c331579e229",
-   "title": "ChatGPT Enterprise becomes available through AWS Marketplace",
-   "summary": "Organizations can now buy and manage ChatGPT Enterprise through AWS Marketplace, using existing AWS purchasing and billing relationships and applying eligible spending toward AWS commitments. OpenAI says Marketplace customers receive the same models and features, with new features released at the same time.",
-   "source_url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-   "published_date": "2026-11-09",
-   "company": "OpenAI",
-   "category": "partnership/deal",
-   "topic": "openai",
-   "citations": [
-    "https://openai.com/index/chatgpt-enterprise-aws-marketplace"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "09bf66735211",
-   "title": "Google AI Studio adds prompt-based Google Maps app building",
-   "summary": "Google AI Studio now lets developers describe an app idea and have Gemini help build it with Google Maps Platform. AI Studio handles configuration and API-key management, and Google says developers can start without a credit card, making mapping-based prototypes easier to create.",
-   "source_url": "https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/",
-   "published_date": "2026-11-09",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/",
-    "https://x.com/GoogleAIStudio/status/2119837788937896234"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "feb2ba211559",
-   "title": "Meta releases Muse Ember, a low-cost model for repetitive AI-agent tasks",
-   "summary": "Meta introduced Muse Ember, a model designed for recurring agent workloads including tool calls, coding subtasks, routing, and document parsing. It is available through Meta’s Model API at $0.10 per million input tokens and $0.50 per million output tokens, potentially lowering the cost of running high-volume agent tasks.",
-   "source_url": "https://research.meta.ai/blog/muse-ember",
-   "published_date": "2026-11-09",
-   "company": "Meta",
-   "category": "model release",
-   "topic": "ai-trends",
-   "citations": [
-    "https://research.meta.ai/blog/muse-ember"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "efa79d1547de",
-   "title": "SoftwareOne achieves Select tier in Anthropic’s Claude Partner Network",
-   "summary": "SoftwareOne announced that it achieved Select partner tier in Anthropic’s Claude Partner Network Services Track. The announcement cites more than 100 certified experts and says SoftwareOne helps customers integrate, govern, and scale Claude deployments across AWS, Azure, and Google Cloud.",
-   "source_url": "https://www.eqs-news.com/news/corporate/softwareone-achieves-select-partner-tier-with-anthropic/232f4978-9cd2-47bb-a6dc-4539be466e8b_en",
-   "published_date": "2026-11-09",
-   "company": "Anthropic",
-   "category": "partnership/deal",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://www.eqs-news.com/news/corporate/softwareone-achieves-select-partner-tier-with-anthropic/232f4978-9cd2-47bb-a6dc-4539be466e8b_en"
-   ],
-   "briefing": "2026-11-10"
-  },
-  {
-   "id": "ad753b6cd541",
-   "title": "OpenAI Java SDK v4.102.0 adds agent scheduling APIs and GPT-6 Rosalind support",
-   "summary": "OpenAI’s Java SDK v4.102.0 adds agent scheduling API support and recognizes GPT-6 Rosalind in beta Responses. This is a developer tooling update, not by itself confirmation that the model is generally available.",
-   "source_url": "https://github.com/openai/openai-java/releases/tag/v4.102.0",
-   "published_date": "2026-11-09",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://github.com/openai/openai-java/releases/tag/v4.102.0"
-   ],
-   "briefing": "2026-11-10"
   }
  ]
 }

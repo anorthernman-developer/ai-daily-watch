@@ -2,8 +2,64 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 71,
+ "count": 75,
  "items": [
+  {
+   "id": "0241304c9c9b",
+   "title": "GitHub Enterprise Server support becomes generally available in the Copilot app",
+   "summary": "GitHub made GitHub Enterprise Server account support generally available in the GitHub Copilot app, allowing users to work with remote repositories, issues, and pull requests. The feature requires Copilot app 1.2.0 or later; cloud sessions are not available for GHES.",
+   "source_url": "https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app/",
+   "published_date": "2026-11-13",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app/"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "9252195ee4f7",
+   "title": "Gemini 4 Hydrogen becomes generally available in GitHub Copilot",
+   "summary": "GitHub made Google’s Gemini 4 Hydrogen generally available in GitHub Copilot for eligible plans, including in VS Code, Visual Studio, Copilot CLI, and the coding agent. The model is billed at provider list pricing under usage-based billing, and availability is rolling out gradually.",
+   "source_url": "https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot/",
+   "published_date": "2026-11-13",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot/"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "948549e88c50",
+   "title": "GitHub schedules six Copilot model retirements for December 14",
+   "summary": "GitHub will deprecate Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, and Kimi K3 across Copilot experiences on December 14, 2026. The announcement lists replacement suggestions and specifies an exception for individual Copilot subscribers on annual plans using Claude Haiku 4.5.",
+   "source_url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/",
+   "published_date": "2026-11-13",
+   "company": "GitHub",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "ab570d041685",
+   "title": "GitHub Copilot CLI 1.0.112 brings context-window defaults and CLI improvements",
+   "summary": "GitHub Copilot CLI 1.0.112 defaults to each model’s recommended context window unless the user has set one explicitly, and subagents now respect the session-wide AI credit limit. The release also includes workflow sign-in help updates and a broad set of terminal, plugin, session, and usability fixes.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.112",
+   "published_date": "2026-11-13",
+   "company": "GitHub",
+   "category": "product launch",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases/tag/v1.0.112"
+   ],
+   "briefing": "2026-11-15"
+  },
   {
    "id": "a3aaca8d8359",
    "title": "GitHub adds REST API controls for AI Scan on repositories",

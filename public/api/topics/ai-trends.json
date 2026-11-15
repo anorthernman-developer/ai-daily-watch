@@ -2,8 +2,37 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 85,
+ "count": 87,
  "items": [
+  {
+   "id": "51d2fad24045",
+   "title": "Google DeepMind releases PARDIG and SatWeave AI-weather datasets",
+   "summary": "Google DeepMind released SatWeave and PARDIG, two datasets intended to support weather, hydrology, and climate applications. Making these resources available to outside researchers and developers could broaden experimentation with AI-based forecasting and related applications.",
+   "source_url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "published_date": "2026-11-13",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "90d40fe08702",
+   "title": "Google reports Antigravity multi-agent research results and opens tools externally",
+   "summary": "Google Research reported results from its Antigravity /teamwork multi-agent workflows across mathematics, chemistry, systems software, and ML engineering, including machine-checked formalizations and engineering applications. The tools are available to external researchers and developers, and Google opened applications for 10,000 academic researchers to receive six months of free access to its highest usage tier.",
+   "source_url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+   "published_date": "2026-11-13",
+   "company": "Google",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+    "https://x.com/mirrokni/status/2121351383236436247"
+   ],
+   "briefing": "2026-11-15"
+  },
   {
    "id": "4df850b22c37",
    "title": "Cohere completes acquisitions of AISLE and cubic",

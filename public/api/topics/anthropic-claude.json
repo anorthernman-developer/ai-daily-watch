@@ -2,8 +2,52 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 55,
+ "count": 58,
  "items": [
+  {
+   "id": "26498fde0610",
+   "title": "Anthropic publishes recommendations for stronger AI safety evaluations",
+   "summary": "Anthropic published ten recommendations for building and reporting AI safety evaluations, including using appropriate expertise, running evaluations safely, matching tests to the question, and documenting statistical uncertainty and model configuration. The guidance matters because Anthropic says evaluation scores can vary substantially across deployment setups, so results should not be treated as comparable without that context.",
+   "source_url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+   "published_date": "2026-11-13",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/research/building-strong-safety-evaluations",
+    "https://x.com/AnthropicAI/status/2121317227618340990"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "3578b3def025",
+   "title": "Claude Code 2.1.325 fixes a security issue in zstd response decoding",
+   "summary": "Claude Code 2.1.325 fixes a security issue in decoding zstd-compressed responses. The release also changes permission behavior for many sandboxed shell commands, making this a relevant security and safeguards update for Claude Code users.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
+   "published_date": "2026-11-13",
+   "company": "Anthropic",
+   "category": "security",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.325"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "a15f664eb8a4",
+   "title": "Claude Code Projects adds a proactive coordinator for parallel threads",
+   "summary": "Claude Code Projects now has a more proactive coordinator that answers in project chat and provides status updates on parallel threads. Anthropic also said project settings and local-folder access were simplified; Projects is in public beta for Pro and Max users, with availability on web and desktop.",
+   "source_url": "https://x.com/ClaudeDevs/status/2121375309287301360",
+   "published_date": "2026-11-13",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://x.com/ClaudeDevs/status/2121375309287301360",
+    "https://x.com/ClaudeDevs/status/2121375319227842597"
+   ],
+   "briefing": "2026-11-15"
+  },
   {
    "id": "103f6398ed67",
    "title": "J.Crew launches Claude-powered Style Advisor for complete outfit shopping",

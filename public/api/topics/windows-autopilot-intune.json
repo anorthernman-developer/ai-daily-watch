@@ -2,8 +2,66 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 20,
+ "count": 23,
  "items": [
+  {
+   "id": "3e36a801491a",
+   "title": "Microsoft releases an out-of-band update for Windows licensing and activation errors",
+   "summary": "Microsoft released an optional out-of-band update on November 13 to address error 0x80041008 affecting certain Windows licensing and activation operations using SLMGR after the November security update. Already activated devices remain activated; the update is available for affected Windows versions through the stated update channels.",
+   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
+   "published_date": "2026-11-13",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "72604bb7f9c0",
+   "title": "Microsoft announces new Windows 11 Insider Preview builds for Beta and Experimental channels",
+   "summary": "Microsoft issued new Windows 11 Insider Preview builds to the Beta and Experimental channels on November 13, including builds 28020.3532, 28120.3542, and 29708.1003. The accompanying notes describe preview changes such as a refreshed Run dialog, revised Windows Hello PIN setup, and Cloud rebuild.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/11/13/announcing-new-builds-for-13-november-2026/",
+   "published_date": "2026-11-13",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/11/13/announcing-new-builds-for-13-november-2026/",
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental-26-h1/preview-build-28120-3542",
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental-future-platforms/preview-build-29708-1001"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "8a2b9dc64916",
+   "title": "Windows 11 Release Preview adds a redesigned Windows Search experience",
+   "summary": "The November 13 Release Preview update KB5132057 for Windows 11 versions 25H2 and 26H2 introduces a streamlined, faster Windows Search experience and new ways to complete tasks from search. Microsoft says the new experience is initially available in English and is being delivered through staged rollout phases.",
+   "source_url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/release-preview-24h2-25h2/build-26200-10066-26300-10066",
+   "published_date": "2026-11-13",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/release-preview-24h2-25h2/build-26200-10066-26300-10066"
+   ],
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "daa159ebbc9e",
+   "title": "Windows 11 26H1 Release Preview introduces Cloud rebuild recovery",
+   "summary": "Windows 11 26H1 Release Preview build 28000.3612 (KB5132265) adds Cloud rebuild, which reinstalls Windows using a Windows image and device drivers downloaded from Windows Update, even if the PC cannot start. Microsoft says the option does not require USB media or a custom image.",
+   "source_url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/release-preview-26h1/build-28000-3612",
+   "published_date": "2026-11-13",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/release-preview-26h1/build-28000-3612"
+   ],
+   "briefing": "2026-11-15"
+  },
   {
    "id": "f758e443dbd2",
    "title": "Microsoft confirms Windows updates can leave SQL Server linked-server connections open",
@@ -32,21 +90,6 @@
     "https://support.microsoft.com/help/5135557"
    ],
    "briefing": "2026-11-13"
-  },
-  {
-   "id": "3e36a801491a",
-   "title": "Windows 11 23H2 Enterprise and Education reach end of updates",
-   "summary": "Microsoft says Windows 11 version 23H2 Enterprise and Education reached end of updates on November 10, 2026. The November security update is the last available for those editions, so eligible devices need to move to a supported Windows 11 version to continue receiving monthly security and quality updates.",
-   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-   "published_date": "2026-11-10",
-   "company": "Microsoft",
-   "category": "other",
-   "topic": "windows-autopilot-intune",
-   "citations": [
-    "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
-    "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5131087-windows-11-23h2-security-update"
-   ],
-   "briefing": "2026-11-12"
   },
   {
    "id": "944a69ae037c",

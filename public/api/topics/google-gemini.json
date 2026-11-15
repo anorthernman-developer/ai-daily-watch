@@ -2,21 +2,35 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 37,
+ "count": 38,
  "items": [
   {
-   "id": "51d2fad24045",
-   "title": "Google DeepMind releases SatWeave and PARDIG weather datasets",
-   "summary": "Google DeepMind released SatWeave, a global satellite-imagery mosaic, and PARDIG, a global precipitation dataset used in WeatherNext 3. Their live feeds and historical archives are openly available to researchers and developers, providing new resources for weather, hydrology, and climate applications.",
-   "source_url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "id": "12b9210cca15",
+   "title": "Google Wallet connects to Gemini for personal-finance insights",
+   "summary": "Google is rolling out a Google Wallet connection for Gemini app users in the U.S., allowing Gemini to answer personal-finance questions using spending information and, optionally, linked financial accounts. The feature can help visualize spending, identify recurring charges and suggest budgets; Google says access is opt-in and Gemini cannot move or manage money.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
    "published_date": "2026-11-13",
-   "company": "Google DeepMind",
-   "category": "research",
+   "company": "Google",
+   "category": "feature update",
    "topic": "google-gemini",
    "citations": [
-    "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/"
+    "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/"
    ],
-   "briefing": "2026-11-14"
+   "briefing": "2026-11-15"
+  },
+  {
+   "id": "4207b38c9f3b",
+   "title": "Google brings Cloud credit claims into AI Studio",
+   "summary": "Google integrated Google Developer Program Cloud credit claims and billing setup into AI Studio. Google AI Pro and Ultra subscribers can claim and track monthly credits there and use them toward Gemini API work without leaving their workspace.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-cloud-credits-gdp-ai-studio/",
+   "published_date": "2026-11-13",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-cloud-credits-gdp-ai-studio/"
+   ],
+   "briefing": "2026-11-15"
   },
   {
    "id": "459a57b4750a",
