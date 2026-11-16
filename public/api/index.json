@@ -1,9 +1,9 @@
 {
  "name": "AI Daily Watch",
  "site": "https://anorthernman-developer.github.io/ai-daily-watch",
- "updated": "2026-11-15T07:09:18+00:00",
- "latest_briefing": "2026-11-15",
- "items_total": 354,
+ "updated": "2026-11-16T07:09:56+00:00",
+ "latest_briefing": "2026-11-16",
+ "items_total": 355,
  "topics": [
   {
    "key": "copilot-m365",
@@ -16,7 +16,7 @@
   {
    "key": "azure-foundry",
    "name": "Azure AI & Microsoft Foundry",
-   "count": 13,
+   "count": 14,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/azure-foundry.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/azure-foundry.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/azure-foundry/"
@@ -71,6 +71,12 @@
   }
  ],
  "briefings": [
+  {
+   "date": "2026-11-16",
+   "count": 1,
+   "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/digests/2026-11-16.json",
+   "page": "https://anorthernman-developer.github.io/ai-daily-watch/briefings/2026-11-16/"
+  },
   {
    "date": "2026-11-15",
    "count": 15,

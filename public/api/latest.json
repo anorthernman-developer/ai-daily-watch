@@ -1,7 +1,21 @@
 {
- "updated": "2026-11-15T07:09:18+00:00",
+ "updated": "2026-11-16T07:09:56+00:00",
  "count": 100,
  "items": [
+  {
+   "id": "cc4aa3917a9b",
+   "title": "Azure OpenAI codex-mini reaches its scheduled retirement date",
+   "summary": "Microsoft’s Azure OpenAI retirement schedule lists codex-mini version 2025-05-16 with a retirement date of November 15, 2026 and no named replacement. The date has now arrived, but the schedule still labels the model “Deprecated,” so actual service shutdown is not independently confirmed by this page.",
+   "source_url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "published_date": "2026-09-23",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+   ],
+   "briefing": "2026-11-16"
+  },
   {
    "id": "3e36a801491a",
    "title": "Microsoft releases an out-of-band update for Windows licensing and activation errors",
@@ -1410,20 +1424,6 @@
     "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/real-time-multichannel-speech-to-text-is-now-generally-available/4569649",
     "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/claude-fable-5-2-and-mythos-5-2-bring-frontier-intelligence-to-microsoft-foundry/4564282",
     "https://news.microsoft.com/source/emea/2026/11/microsoft-and-qatars-ministry-of-communications-and-information-technology-mark-availability-of-azure-openai-service-in-foundry-in-qatar-at-mwc26-doha/"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "dfa4d956d7dc",
-   "title": "Real-Time Multichannel Speech-to-Text reaches general availability",
-   "summary": "Real-Time Multichannel Speech-to-Text is now generally available in Azure Speech, part of Microsoft Foundry, and supported for production workloads. GA adds language identification for each channel while retaining the single-channel price, allowing stereo conversations with different languages to be transcribed in one session.",
-   "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/real-time-multichannel-speech-to-text-is-now-generally-available/4569649",
-   "published_date": "2026-11-09",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "azure-foundry",
-   "citations": [
-    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/real-time-multichannel-speech-to-text-is-now-generally-available/4569649"
    ],
    "briefing": "2026-11-11"
   }

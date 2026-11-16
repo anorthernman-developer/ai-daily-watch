@@ -1,0 +1,21 @@
+{
+ "date": "2026-11-16",
+ "generated_at": "2026-11-16T07:09:56+00:00",
+ "count": 1,
+ "items": [
+  {
+   "title": "Azure OpenAI codex-mini reaches its scheduled retirement date",
+   "summary": "Microsoft’s Azure OpenAI retirement schedule lists codex-mini version 2025-05-16 with a retirement date of November 15, 2026 and no named replacement. The date has now arrived, but the schedule still labels the model “Deprecated,” so actual service shutdown is not independently confirmed by this page.",
+   "source_url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "published_date": "2026-09-23",
+   "company": "Microsoft",
+   "category": "other",
+   "citations": [
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+   ],
+   "topic": "azure-foundry",
+   "event_date": "2026-11-15",
+   "id": "cc4aa3917a9b"
+  }
+ ]
+}

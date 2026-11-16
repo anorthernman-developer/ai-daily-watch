@@ -2,8 +2,22 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 13,
+ "count": 14,
  "items": [
+  {
+   "id": "cc4aa3917a9b",
+   "title": "Azure OpenAI codex-mini reaches its scheduled retirement date",
+   "summary": "Microsoft’s Azure OpenAI retirement schedule lists codex-mini version 2025-05-16 with a retirement date of November 15, 2026 and no named replacement. The date has now arrived, but the schedule still labels the model “Deprecated,” so actual service shutdown is not independently confirmed by this page.",
+   "source_url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "published_date": "2026-09-23",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+   ],
+   "briefing": "2026-11-16"
+  },
   {
    "id": "af1b7d0fc7fa",
    "title": "Azure Content Understanding добавляет поддержку GPT-5.6, GPT-6 и GPT-6.1",
