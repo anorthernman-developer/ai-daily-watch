@@ -2,8 +2,739 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 75,
+ "count": 126,
  "items": [
+  {
+   "id": "c293c2d7f4ea",
+   "title": "GitHub schedules Copilot Day for December 15",
+   "summary": "GitHub announced that Copilot Day will take place on December 15, featuring hours of sessions with the people building Copilot and developers using it. The event listing promotes new releases, real-world workflows and live coding.",
+   "source_url": "https://x.com/github/status/2125754695679344797",
+   "published_date": "2026-11-26",
+   "company": "GitHub",
+   "category": "event",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://x.com/github/status/2125754695679344797"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "cbf1965bada3",
+   "title": "GitHub Copilot CLI 1.0.117-3 adds a recognizable Windows microphone name",
+   "summary": "GitHub published Copilot CLI version 1.0.117-3 on November 26. It uses a recognizable Copilot CLI name for voice input in Windows microphone privacy settings, making the app easier to identify when microphone access is in use.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.117-3",
+   "published_date": "2026-11-26",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://releasebot.io/updates/github",
+    "https://github.com/github/copilot-cli/releases/tag/v1.0.117-3"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "0a217ddd65dc",
+   "title": "Microsoft examines how inconsistent documentation affects AI coding agents",
+   "summary": "Microsoft published a developer article examining whether documentation that has drifted out of sync with product behavior hurts AI coding agents. It highlights documentation consistency as a consideration for developers building and evaluating agent experiences.",
+   "source_url": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+   "published_date": "2026-11-25",
+   "company": "Microsoft",
+   "category": "research",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "7be95c5f7be0",
+   "title": "GitHub publishes Copilot CLI v1.0.116",
+   "summary": "GitHub's Copilot CLI release listing shows version 1.0.116 published on November 25, with a listed change adding a build-time JSON Schema for extension manifests. The release adds another dated update to the CLI's release stream.",
+   "source_url": "https://github.com/github/copilot-cli/releases",
+   "published_date": "2026-11-25",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "c0d40e212e2d",
+   "title": "GitHub will default Copilot code review billing to the organization",
+   "summary": "Starting December 30, organizations and enterprises with Copilot Business or Enterprise that have not selected a billing choice will have Copilot code reviews billed to the organization. Admins can keep member billing by selecting Member before then.",
+   "source_url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+   "published_date": "2026-11-25",
+   "company": "GitHub",
+   "category": "pricing/licensing",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "c5907ec7c855",
+   "title": "Microsoft calls for updated permissions for SharePoint tenant App Catalog writes",
+   "summary": "Microsoft published an action-required notice about app-only permission changes for writes to the SharePoint tenant App Catalog. Developers and administrators with affected integrations are asked to review and update their permission setup.",
+   "source_url": "https://devblogs.microsoft.com/microsoft365dev/action-required-update-app-only-permissions-for-sharepoint-tenant-app-catalog-writes/",
+   "published_date": "2026-11-25",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/microsoft365dev/action-required-update-app-only-permissions-for-sharepoint-tenant-app-catalog-writes/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "d65cdf0d4b4b",
+   "title": "Microsoft Foundry adds GPT-6.2 models and new partner offerings",
+   "summary": "Microsoft Azure announced that GPT-6.2 Astra and Sol are generally available in Foundry Models, alongside MAI coding models and offerings from fal, Meta Muse and Baseten. The additions broaden the model and inference options developers can access through Foundry.",
+   "source_url": "https://x.com/Azure/status/2125635626644930838",
+   "published_date": "2026-11-25",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://x.com/Azure/status/2125635626644930838"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "138f6789a511",
+   "title": "Microsoft outlines new Microsoft Foundry capabilities at Ignite 2026",
+   "summary": "Microsoft’s Ignite roundup lists the Foundry Dev Pack and Foundry CLI (`azd ai`) as generally available, alongside other updates to agents, evaluation and models. It also describes previews such as Programmed Training and capabilities for agent evaluation and optimization, giving developers new tooling and deployment options across the Foundry stack.",
+   "source_url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+   "published_date": "2026-11-24",
+   "company": "Microsoft",
+   "category": "product launch",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "1dd6d5a7b8fd",
+   "title": "GitHub announces more predictable notifications on GitHub.com",
+   "summary": "GitHub will change how notification subscriptions and reasons work, beginning December 1. Routine actions such as commenting will no longer resubscribe someone who manually unsubscribed, and reason ordering and email headers will change; users with filters or automations may need to review them.",
+   "source_url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
+   "published_date": "2026-11-24",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "54e28abd078e",
+   "title": "GitHub Copilot CLI 1.0.116-1 adds MCP endpoint warnings and fixes",
+   "summary": "GitHub published Copilot CLI prerelease 1.0.116-1 with a warning when a plugin and standalone MCP server use the same endpoint. It also fixes pending-prompt cancellation, idle-session display and Unix command cleanup, and reduces memory growth in long sessions.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.116-1",
+   "published_date": "2026-11-24",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases/tag/v1.0.116-1"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "7c1976ade8ed",
+   "title": "VS Code previews experimental chat view modes",
+   "summary": "VS Code’s official account announced an experimental View Mode option for chat, letting users switch between Verbose, focused and Compact views without starting a new conversation. The change offers more control over how much detail appears in the chat interface.",
+   "source_url": "https://x.com/code/status/2125258140249632951",
+   "published_date": "2026-11-24",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://x.com/code/status/2125258140249632951"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "9acf2df6ed2c",
+   "title": "Microsoft finds AI agents interpret “sort by impact” differently by context",
+   "summary": "Microsoft reports that across 1,500 runs, four AI models ranked items consistently but interpreted an undefined request to “sort by impact” according to the list’s context. The post’s takeaway for developers is to specify what “impact” means rather than assuming agents will apply a shared definition.",
+   "source_url": "https://devblogs.microsoft.com/blog/is-sort-by-impact-just-vibes/",
+   "published_date": "2026-11-24",
+   "company": "Microsoft",
+   "category": "research",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/blog/is-sort-by-impact-just-vibes/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "da5e42a2f14c",
+   "title": "Microsoft previews DocumentExtractionClient for .NET",
+   "summary": "Microsoft introduced a preview of `DocumentExtractionClient` in .NET, providing a common API for extracting document content across multiple provider types. The structured results can include text, tables, images and source references, and can be passed into data-ingestion pipelines for AI and retrieval workflows.",
+   "source_url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
+   "published_date": "2026-11-24",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "e72334754af0",
+   "title": "Visual Studio November update speeds workflows and improves reviews",
+   "summary": "Visual Studio’s November update reduces repeated work in large solutions and designers, adds MSBuild dependency restore from Open Folder, and brings an updated Copilot Chat experience. It also introduces Change Groups to organize pull-request reviews and color swatches in CSS editing.",
+   "source_url": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
+   "published_date": "2026-11-24",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "29bbd84b4572",
+   "title": "GitHub Copilot app v1.5.0 adds interactive charts and media galleries",
+   "summary": "GitHub Copilot app v1.5.0 adds inline interactive charts that can be saved to the Library, plus gallery browsing for images and videos in issue and pull-request conversations. The release also adds image previews and embedded GitHub code snippets, expanding the app’s working and review experience.",
+   "source_url": "https://github.com/github/app/releases/tag/v1.5.0",
+   "published_date": "2026-11-23",
+   "company": "GitHub",
+   "category": "product launch",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/app/releases/tag/v1.5.0"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "37c2ac34faba",
+   "title": "Secret scanning reduces false positives for Slack",
+   "summary": "GitHub updated secret scanning to exclude URLs that do not use Slack’s incoming-webhook URL format. This should reduce false-positive Slack secret alerts and make findings more actionable.",
+   "source_url": "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack/",
+   "published_date": "2026-11-23",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack/",
+    "https://github.blog/changelog/feed/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "4faf9e4beca6",
+   "title": "Microsoft study finds coding agents handle documented non-REST APIs as well as REST",
+   "summary": "Microsoft published an evaluation finding that, when API documentation was available, tested coding agents performed similarly on REST, POST-only, and RPC-style APIs in success rate and cost. Without documentation, REST performed substantially better, underscoring the importance of making API documentation accessible to coding agents.",
+   "source_url": "https://developer.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
+   "published_date": "2026-11-23",
+   "company": "Microsoft",
+   "category": "research",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://developer.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "99733f056e90",
+   "title": "Issue statuses and repository boards enter public preview",
+   "summary": "GitHub put issue statuses and repository boards into public preview, enabling teams to track progress beyond open or closed and organize issues on boards. The update adds more flexible issue planning and progress visibility directly within GitHub.",
+   "source_url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/",
+   "published_date": "2026-11-23",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/",
+    "https://x.com/GHchangelog/status/2124971275974017387"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "cbd75850d76c",
+   "title": "GitHub Code Quality flags invalid code coverage report formats",
+   "summary": "GitHub Code Quality’s `upload-code-coverage` action now checks that reports use Cobertura XML and fails with a clear error when the format is unsupported. It also tolerates minor structural issues in valid Cobertura reports and skips unusable individual lines instead of discarding the entire report.",
+   "source_url": "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
+   "published_date": "2026-11-23",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "5ff7826c022f",
+   "title": "GitHub publishes Copilot CLI version 1.0.115-5",
+   "summary": "GitHub published version 1.0.115-5 of Copilot CLI on November 21. The observed release listing confirms the new version and links to GitHub’s release page, but does not show what changed in this version.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.115-5",
+   "published_date": "2026-11-21",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://releasebot.io/updates/github",
+    "https://github.com/github/copilot-cli/releases/tag/v1.0.115-5"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "2f9d0bc4d147",
+   "title": "GitHub makes security advisory permissions generally available",
+   "summary": "Organization owners can now grant people access to work on repository security advisories, including private vulnerability reports, through custom repository roles. This provides a way to delegate advisory work without making contributors repository administrators.",
+   "source_url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
+   "published_date": "2026-11-20",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/feed/",
+    "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "8f3afc444413",
+   "title": "GitHub Enterprise Server 3.23 release candidate is available",
+   "summary": "GitHub published the GitHub Enterprise Server 3.23 release candidate and says it introduces new capabilities across the platform. The Changelog listing highlights changes involving GitHub Projects, giving enterprise users an early view of the upcoming release.",
+   "source_url": "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate",
+   "published_date": "2026-11-20",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/feed/",
+    "https://github.blog/changelog/month/11-2026/",
+    "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "e52310c47411",
+   "title": "Microsoft Foundry Managed Compute becomes generally available",
+   "summary": "Microsoft made Managed Compute in Microsoft Foundry generally available for production serving of open models on dedicated GPUs. The announcement also highlights a catalog of more than 150 models and security updates to the model-serving software supply chain.",
+   "source_url": "https://devblogs.microsoft.com/foundry/managed-compute-ga/",
+   "published_date": "2026-11-20",
+   "company": "Microsoft",
+   "category": "product launch",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/managed-compute-ga/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "b4e0c9bae1fb",
+   "title": "GitHub Desktop adds multiple accounts per host",
+   "summary": "GitHub Desktop now allows users to sign in with multiple accounts on the same host, including GitHub.com, GitHub Enterprise Server, and GHE.com. Repository-specific account associations let clone, publish, and Git operations use the corresponding credentials.",
+   "source_url": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host/",
+   "published_date": "2026-11-19",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host/",
+    "https://github.blog/changelog/month/11-2026/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "c369266bd7c9",
+   "title": "GitHub improves the pull request Overview preview",
+   "summary": "GitHub updated its public-preview pull request Overview page with clearer merge status and next steps, smoother review interactions, and additional activity and layout improvements. For example, failed optional checks no longer make mergeable pull requests appear blocked.",
+   "source_url": "https://github.blog/changelog/2026-11-19-improvements-on-the-pull-request-overview-in-public-preview/",
+   "published_date": "2026-11-19",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-19-improvements-on-the-pull-request-overview-in-public-preview/",
+    "https://github.blog/changelog/feed/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "c9e7b471d5af",
+   "title": "GitHub Actions RHEL 9 and RHEL 10 runner images reach general availability",
+   "summary": "RHEL 9 and RHEL 10 images for GitHub-hosted larger runners are now generally available and fully supported for production GitHub Actions workflows. They are available on GitHub Team and GitHub Enterprise Cloud plans.",
+   "source_url": "https://github.blog/changelog/2026-11-19-red-hat-enterprise-linux-runner-images-now-generally-available/",
+   "published_date": "2026-11-19",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-19-red-hat-enterprise-linux-runner-images-now-generally-available/",
+    "https://github.blog/changelog/feed/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "eeb478f72b99",
+   "title": "Enterprise Live Migrations from Azure DevOps become generally available",
+   "summary": "Enterprise Live Migrations from Azure DevOps Services to GitHub Enterprise Cloud with data residency are now generally available. Teams can keep contributing during continuous synchronization, schedule a short cutover, and bring repository history and pull requests along.",
+   "source_url": "https://github.blog/changelog/2026-11-19-enterprise-live-migrations-from-azure-devops-generally-available/",
+   "published_date": "2026-11-19",
+   "company": "GitHub",
+   "category": "product launch",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-19-enterprise-live-migrations-from-azure-devops-generally-available/",
+    "https://github.blog/changelog/feed/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f704844d2600",
+   "title": "GitHub expands OIDC-based S3 audit-log streaming to GHE.com",
+   "summary": "GitHub extended OIDC-authenticated enterprise audit-log streaming to Amazon S3 to GitHub Enterprise Cloud with data residency (GHE.com). This broadens an existing github.com capability while allowing authentication without storing long-lived AWS credentials on GitHub.",
+   "source_url": "https://github.blog/changelog/2026-11-19-s3-audit-log-streaming-with-openid-connect-expands-to-ghe-com",
+   "published_date": "2026-11-19",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-19-s3-audit-log-streaming-with-openid-connect-expands-to-ghe-com"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "642ed42f5714",
+   "title": "Gemini 4 Neon becomes generally available in GitHub Copilot",
+   "summary": "Gemini 4 Neon is now generally available in GitHub Copilot for eligible Pro+, Max, Business, and Enterprise users, with a gradual rollout across supported clients including VS Code, Visual Studio, the coding agent, and Copilot CLI. GitHub describes it as intended for agentic coding, multistep tool use, and knowledge work.",
+   "source_url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/",
+   "published_date": "2026-11-18",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "7e8aaa6e499c",
+   "title": "GitHub CLI adds event-based waiting for pull request updates",
+   "summary": "GitHub CLI v2.105.0 adds preview `gh event` commands that let users and agents wait for pull request changes through Event Streams rather than polling repeatedly. The commands can listen for events such as reviews, pull request changes, and completed check suites, but require access to the Event Streams preview.",
+   "source_url": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli",
+   "published_date": "2026-11-18",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "cc3b86f9d99d",
+   "title": "GitHub Copilot adds eight GitHub-verified MCP service connectors in preview",
+   "summary": "GitHub added eight GitHub-verified MCP service connectors to Copilot in public preview, extending its integrations with external tools and services. GitHub says developers can, for example, investigate a failed Buildkite build and request a fix or have Copilot check a Supabase schema before writing a migration.",
+   "source_url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
+   "published_date": "2026-11-18",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "18a4aa790fbb",
+   "title": "Dependabot delegated alert dismissal requests now stay open for one year",
+   "summary": "GitHub extended the lifetime of delegated Dependabot alert-dismissal requests from one week to one year, giving reviewers more time to respond before a request expires. The change is available on github.com and is scheduled for GitHub Enterprise Server 3.24.",
+   "source_url": "https://github.blog/changelog/2026-11-16-dependabot-alert-dismissal-requests-now-last-one-year",
+   "published_date": "2026-11-17",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-16-dependabot-alert-dismissal-requests-now-last-one-year"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "1be4a68e8554",
+   "title": "MAI Code 2 and MAI Code 2 Flash become available in GitHub Copilot",
+   "summary": "GitHub Copilot added MAI Code 2 for complex coding work such as debugging, refactoring, and repository-wide reasoning, and MAI Code 2 Flash for faster routine development tasks. The models are selectable across multiple Copilot clients, including VS Code, Visual Studio, CLI, cloud agent, and the Copilot app, subject to plan eligibility.",
+   "source_url": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/",
+   "published_date": "2026-11-17",
+   "company": "GitHub / Microsoft",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "2217122441a2",
+   "title": "GitHub Copilot CLI adds Microsoft Entra sign-in in public preview",
+   "summary": "GitHub Copilot CLI added Microsoft Entra authentication in public preview, allowing eligible users to authenticate to linked GitHub Enterprise Managed User accounts and use Microsoft 365 Copilot licensing, depending on organizational entitlements. Windows and macOS are supported initially, with Linux support to follow.",
+   "source_url": "https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview",
+   "published_date": "2026-11-17",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "2b90807377a9",
+   "title": "GitHub Copilot Evals enters public preview for testing skills, agents, and MCP tools",
+   "summary": "GitHub Copilot Evals entered public preview, enabling developers to create repeatable tests for skills, custom agents, and MCP tools, inspect pass/fail results, and compare behavior before and after changes. It can be installed through VS Code, Copilot CLI, or the Copilot app and is available to eligible Copilot plans.",
+   "source_url": "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview",
+   "published_date": "2026-11-17",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "49d5b22d6483",
+   "title": "GitHub Copilot Fusion expands to Visual Studio and more surfaces, with new models and benchmark results",
+   "summary": "GitHub expanded Copilot Fusion to github.com, Visual Studio, and GitHub Mobile beta, added Claude Sonnet 5.5, GPT-6.1 Terra, and MAI-Code-2, and published Terminal-Bench 4.1 leaderboard results. The broader availability and comparative results give developers more places to use Fusion and evaluate its performance.",
+   "source_url": "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/",
+   "published_date": "2026-11-17",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "6877995c6ef9",
+   "title": "GitHub Event Streams enters preview to deliver pull request updates without polling",
+   "summary": "GitHub Event Streams entered preview as a way for agents to receive pull request and check-suite updates as events rather than repeatedly polling GitHub. GitHub says no public webhook endpoint is required, potentially reducing wasted requests and delays; access is available on all plans after waitlist approval.",
+   "source_url": "https://github.blog/changelog/2026-11-17-github-event-streams-is-now-in-preview",
+   "published_date": "2026-11-17",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-17-github-event-streams-is-now-in-preview"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "8c5a6c2f86c4",
+   "title": "Azure Cosmos DB announces VS Code modeling tools, a generally available shell, and a managed MCP server preview",
+   "summary": "Microsoft announced an AI-assisted data modeler and account dashboard in the Azure Cosmos DB VS Code extension, an Azure Cosmos DB Shell now generally available, and a managed MCP Server in preview. The updates add tooling for database design, account investigation, and connecting Azure Cosmos DB with AI agents.",
+   "source_url": "https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-ai-agent-developer-tools/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-ai-agent-developer-tools/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "96ff71f54c6e",
+   "title": "OpenAI's GPT-6.2 Astra and GPT-6.2 Sol become available in GitHub Copilot",
+   "summary": "GPT-6.2 Astra and GPT-6.2 Sol became generally available in GitHub Copilot for eligible plans, with support across clients including VS Code, Visual Studio, Copilot CLI, and the coding agent. GitHub describes Astra as suited to agentic coding and terminal work, and Sol for complex coding and in-depth code review; rollout is gradual.",
+   "source_url": "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available",
+   "published_date": "2026-11-17",
+   "company": "OpenAI / GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "b351a8a4c3ad",
+   "title": "GitHub Copilot browser interaction enters public preview across supported clients",
+   "summary": "GitHub made Copilot browser use available in public preview with its Chrome extension, allowing Copilot to interact with web pages as part of development tasks. The capability extends to the Copilot app, CLI, VS Code, and JetBrains IDEs, with browser permissions managed through settings.",
+   "source_url": "https://github.blog/changelog/2026-11-17-let-github-copilot-interact-with-your-browser/",
+   "published_date": "2026-11-17",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-17-let-github-copilot-interact-with-your-browser/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "cc8bf2266785",
+   "title": "GitHub Copilot app adds Azure DevOps repositories, browser use, and general availability for GHES",
+   "summary": "The GitHub Copilot app now supports working with Azure DevOps repositories in public preview, including agent-assisted pull request work and follow-up on CI failures. The same announcement makes GitHub Enterprise Server support generally available and introduces browser use in public preview, extending the app across more development workflows.",
+   "source_url": "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases/",
+   "published_date": "2026-11-17",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "d463ce808607",
+   "title": "Copilot code review adds adaptive review effort, secret detection, and Azure DevOps GA",
+   "summary": "Copilot code review can now adapt review depth to a pull request's complexity and risk, use related repositories as context, and flag exposed secrets in public preview. Separately, Copilot code review for Azure Repos is generally available, extending automated reviews and suggested changes to Azure DevOps-hosted pull requests.",
+   "source_url": "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more",
+   "published_date": "2026-11-17",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f7d1e15580c3",
+   "title": "GitHub enables enterprise monitoring of Copilot activity through Microsoft Agent 365",
+   "summary": "GitHub Enterprise Cloud customers with Enterprise Managed Users can stream GitHub Copilot agent activity into Microsoft Agent 365. Administrators can review activity across Copilot clients, including prompts, responses, and tool calls, and use Microsoft Purview and Defender to investigate risks.",
+   "source_url": "https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365",
+   "published_date": "2026-11-17",
+   "company": "GitHub / Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "11d51b8e09bb",
+   "title": "GitHub summarizes Copilot and VS Code updates in its weekly release roundup",
+   "summary": "GitHub’s roundup covers new Copilot models and general availability of GitHub Enterprise Server repository support in the Copilot app. For VS Code 1.146, it highlights experimental agent model comparisons and Inbox mode, plus chat windows in preview and a transition from the Local harness.",
+   "source_url": "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9",
+   "published_date": "2026-11-16",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/feed/",
+    "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9",
+    "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "2799af16e9a0",
+   "title": "GitHub adds bulk starts for AI Scan across up to 20 repositories",
+   "summary": "GitHub added a way to start AI Scans for up to 20 repositories at once, from an organization setting or the organization code-scanning alerts page. Bulk start is in public preview, and GitHub says a Copilot license is not required.",
+   "source_url": "https://github.blog/changelog/2026-11-16-bulk-start-ai-scan-for-repositories",
+   "published_date": "2026-11-16",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-16-bulk-start-ai-scan-for-repositories"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "338471667e07",
+   "title": "GitHub raises the Enterprise Cloud budget limit to 40,000 per account",
+   "summary": "GitHub increased the budget limit for each GitHub Enterprise Cloud account from 10,000 to 40,000. The higher limit applies automatically on github.com and GHE.com, which benefits enterprises managing budgets across many users, cost centers, or organizations.",
+   "source_url": "https://github.blog/changelog/2026-11-16-budget-limit-increased-to-40000-budgets-per-account",
+   "published_date": "2026-11-16",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-16-budget-limit-increased-to-40000-budgets-per-account"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "4b8c3044ce82",
+   "title": "GitHub lets enterprise admins restrict sources for Copilot customizations",
+   "summary": "GitHub added enterprise controls that let administrators require selected Copilot customizations to come from plugins or managed settings instead of standalone user or project configuration. The policy can cover all or selected categories, including skills, custom agents, hooks, MCP servers, and executable Copilot extensions.",
+   "source_url": "https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from",
+   "published_date": "2026-11-16",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from",
+    "https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "4f85959693f9",
+   "title": "GitHub Mobile adds support for iPhone Duo",
+   "summary": "GitHub Mobile now supports iPhone Duo with a layout that adapts when the phone is unfolded and vertical tabs for navigating key areas, including Copilot, Pull Requests, Issues, and Notifications. The update is available in the iOS app.",
+   "source_url": "https://github.blog/changelog/2026-11-16-take-github-mobile-with-you-on-iphone-duo",
+   "published_date": "2026-11-16",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-16-take-github-mobile-with-you-on-iphone-duo"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f7b1ad47e7a9",
+   "title": "VS Code deprecates the Local harness, with removal planned for February 2027",
+   "summary": "VS Code 1.146 deprecates the Local harness used for Copilot agent sessions, with removal scheduled for February 2027. Microsoft’s Copilot harness is already the default for new sessions; users and administrators are advised to check workflow and customization compatibility before the old harness is removed.",
+   "source_url": "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027",
+   "published_date": "2026-11-16",
+   "company": "GitHub / Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/feed/",
+    "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027",
+    "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f9ace2a74e66",
+   "title": "GitHub Copilot retires three models across most experiences",
+   "summary": "GitHub deprecated Claude Opus 4.8, Claude Opus 5, and GPT-5.6 Terra across most Copilot experiences, including chat, inline edits, agent modes, and code completions. Suggested replacements are Claude Opus 5.5 for the Claude models and GPT-6.1 Sol or GPT-6 Luna for GPT-5.6 Terra; Claude Opus 4.8 remains available to individual annual-plan subscribers.",
+   "source_url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026",
+   "published_date": "2026-11-16",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026",
+    "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "99a8a6fcf29c",
+   "title": "GitHub previews a security extension for code-scanning alerts in the Copilot app",
+   "summary": "GitHub announced a public-preview security extension that lets users work with code-scanning alerts inside the Copilot app: Copilot can find, explain, fix, or dismiss an alert. GitHub Docs also describe reviewing local changes for new vulnerabilities before opening a pull request.",
+   "source_url": "https://x.com/github/status/2122058578005487774",
+   "published_date": "2026-11-15",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://x.com/github/status/2122058578005487774"
+   ],
+   "briefing": "2026-11-28"
+  },
   {
    "id": "0241304c9c9b",
    "title": "GitHub Enterprise Server support becomes generally available in the Copilot app",

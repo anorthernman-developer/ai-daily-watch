@@ -2,8 +2,221 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 14,
+ "count": 29,
  "items": [
+  {
+   "id": "c491591af03d",
+   "title": "Azure Functions support for Java 8, 11, and 17 scheduled to end in 2027",
+   "summary": "Microsoft announced that Azure Functions support for Java 8, 11, and 17 will end on September 1, 2027. Existing apps will continue running, but those versions will no longer receive security updates or customer service, so customers are advised to upgrade to Java 25.",
+   "source_url": "https://azure.microsoft.com/updates?id=568586",
+   "published_date": "2026-11-25",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://azure.microsoft.com/en-us/updates",
+    "https://www.microsoft.com/releasecommunications/api/v2/azure/rss/568586",
+    "https://azure.microsoft.com/updates?id=568586"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "3f7a62e56c11",
+   "title": "Azure DevOps integration with GitHub Copilot app enters public preview",
+   "summary": "The GitHub Copilot app can now connect to Azure Repos in public preview, allowing coding-agent sessions to create branches, make code changes, commit, and open pull requests. This brings delegated agent workflows to repositories hosted in Azure DevOps.",
+   "source_url": "https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/",
+   "published_date": "2026-11-19",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "47a135128641",
+   "title": "Azure SRE Agent arrives in Azure Managed Grafana",
+   "summary": "Microsoft announced Azure SRE Agent in Azure Managed Grafana, presenting the dashboard as a command center for the agent. This adds an AI-driven reliability-operations capability to Azure’s managed monitoring platform.",
+   "source_url": "https://techcommunity.microsoft.com/blog/appsonazureblog/introducing-azure-sre-agent-in-azure-managed-grafana-the-dashboard-as-command-ce/4575039",
+   "published_date": "2026-11-19",
+   "company": "Microsoft",
+   "category": "product launch",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/",
+    "https://techcommunity.microsoft.com/blog/appsonazureblog/introducing-azure-sre-agent-in-azure-managed-grafana-the-dashboard-as-command-ce/4575039"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "fe6303fbf7c4",
+   "title": "NVIDIA and Microsoft expand AI models and services in Foundry",
+   "summary": "Microsoft and NVIDIA announced an expansion of the models and services available through Microsoft Foundry, including NVIDIA open models and model-customization capabilities. The collaboration gives developers more NVIDIA AI options to build and deploy across cloud and local infrastructure.",
+   "source_url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+   "published_date": "2026-11-19",
+   "company": "Microsoft",
+   "category": "partnership/deal",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "0504a496523f",
+   "title": "Foundry Agent Service adds voice GA and expanded agent integrations",
+   "summary": "Microsoft announced that voice agents in Foundry Agent Service are generally available, and that Work IQ and Fabric IQ integrations are in preview. The update also covers GA Web Search for prompt agents and agent-to-agent connectivity, alongside new governance and agent-improvement capabilities.",
+   "source_url": "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "5c6fce382184",
+   "title": "Foundry Agent Service Browser Automation tool reaches GA",
+   "summary": "The Browser Automation tool in Foundry Agent Service, powered by Azure Playwright Workspaces, is now generally available, providing agents with secure browser sessions. GA capabilities include action batching, Live View and Take control, traces, and session recording; private-network access, browser proxies, and secret management include preview capabilities.",
+   "source_url": "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "product launch",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "64f4d5a8fe5d",
+   "title": "Microsoft Foundry Dev Pack becomes generally available",
+   "summary": "Microsoft made the Foundry Dev Pack generally available as a single installation for Microsoft Foundry development. It bundles the Foundry CLI and Foundry Skill, and can also install the Foundry Toolkit for VS Code and a Foundry plugin for the GitHub Copilot app when those applications are present.",
+   "source_url": "https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "product launch",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "7fa97624089c",
+   "title": "Foundry IQ indexed SharePoint knowledge source reaches GA",
+   "summary": "Foundry IQ’s SharePoint indexed knowledge source is now generally available, carrying supported SharePoint permissions through indexing so retrieval can filter results by the requesting user’s identity. The announcement also reports GA for indexed Azure SQL and File knowledge sources, plus private ingestion for eligible sources, expanding enterprise data-grounding options.",
+   "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-sharepoint-indexed-knowledge-source-is-now-generally-available/4573317",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-sharepoint-indexed-knowledge-source-is-now-generally-available/4573317"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "b07d3afb72ab",
+   "title": "Foundry Agent Service adds hosted-agent controls and resiliency updates",
+   "summary": "Microsoft announced GA for hosted-agent network egress controls, shared subnet IPs, and opt-in recovery of long-running jobs after crashes or redeployments. Private certificate authority trust and Azure Policy governance for egress are in public preview, giving organizations more ways to connect agents to internal services and enforce network requirements.",
+   "source_url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "439714182035",
+   "title": "Azure AI Gateway reaches general availability",
+   "summary": "Azure AI Gateway is now generally available as a managed gateway for connecting AI applications and agents to models and tools across providers, with centralized access controls, policies, cost management, and usage monitoring. Microsoft says it is available in 17 Azure regions, offers 10,000 free requests per gateway each month, and starts paid billing on January 1, 2027.",
+   "source_url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "product launch",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "6e8f62d2010b",
+   "title": "Microsoft Foundry previews new agent optimization capabilities",
+   "summary": "Microsoft announced preview capabilities in Foundry Agent Optimizer that use production insights and expert feedback to test candidate fixes and improve agent skills, alongside cost optimization. The same announcement notes voice agents are generally available and Foundry cost reporting is in preview, expanding options for operating and improving agents.",
+   "source_url": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "985cc16b79b7",
+   "title": "Foundry IQ adds preview knowledge graphs and Microsoft Retriever 1",
+   "summary": "Microsoft announced public previews of knowledge graphs in Foundry IQ and Microsoft Retriever 1, which can plan searches using existing indexes. The announcement also includes permission-aware SharePoint grounding and says Foundry IQ Serverless is planned for general availability in December 2026.",
+   "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-introducing-knowledge-graphs-engineered-for-agents/4572683",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-introducing-knowledge-graphs-engineered-for-agents/4572683"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "bef0e288ff64",
+   "title": "GPT-6.2 Astra and GPT-6.2 Sol reach GA in Microsoft Foundry",
+   "summary": "Microsoft announced general availability of GPT-6.2 Astra and GPT-6.2 Sol in Microsoft Foundry. The post positions Astra for demanding work and Sol for more affordable agents that run continuously, adding two newly available model choices for Azure customers.",
+   "source_url": "https://x.com/Azure/status/2122779469274378305",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://x.com/Azure/status/2122779469274378305"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "eebab8c7996a",
+   "title": "Foundry expands model routing, Baseten preview, and Managed Compute GA",
+   "summary": "Microsoft announced that Foundry's model router can now select among 44 models, Baseten-powered open models are in public preview, and Managed Compute is generally available. The update broadens model choice and provides additional deployment options for teams balancing performance, cost, and data-location requirements.",
+   "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/from-model-choice-to-your-durable-advantage-build-ai-that-keeps-improving/4573609",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/from-model-choice-to-your-durable-advantage-build-ai-that-keeps-improving/4573609"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "e9523ea661fe",
+   "title": "Azure Durable Task integration brings durable execution to Pydantic AI agents",
+   "summary": "Pydantic AI agents can use Azure Durable Task Scheduler to checkpoint work, recover interrupted runs, and pause for human approval without keeping an activity running. The integration adds durable execution to existing agents, helping avoid repeating completed work after a worker restart.",
+   "source_url": "https://techcommunity.microsoft.com/blog/appsonazureblog/introducing-azure-durable-task-for-pydantic-ai-agents/4571024",
+   "published_date": "2026-11-16",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/appsonazureblog/introducing-azure-durable-task-for-pydantic-ai-agents/4571024"
+   ],
+   "briefing": "2026-11-28"
+  },
   {
    "id": "cc4aa3917a9b",
    "title": "Azure OpenAI codex-mini reaches its scheduled retirement date",

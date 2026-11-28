@@ -2,8 +2,563 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 87,
+ "count": 126,
  "items": [
+  {
+   "id": "a1a6a208a7e2",
+   "title": "UiPath Autopilot Agent becomes generally available",
+   "summary": "UiPath made Autopilot Agent, its coding agent in Studio Web, generally available. It can scaffold low-code agents from a user’s description, including prompts, tools, and memory, debug them as they run, and read, edit, run, and deploy coded agents.",
+   "source_url": "https://docs.uipath.com/agents/automation-cloud/latest/release-notes/november-2026",
+   "published_date": "2026-11-26",
+   "company": "UiPath",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://docs.uipath.com/agents/automation-cloud/latest/release-notes/november-2026"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "61cb6e1f95ec",
+   "title": "Amazon and Meta reportedly discuss access for Muse",
+   "summary": "TechCrunch reports that Amazon and Meta are discussing a change to Amazon’s restrictions affecting Meta’s Muse AI agent. The talks are not a completed agreement, but a resolution could let Muse operate more directly in Amazon’s commerce environment and broaden the reach of agent-led shopping.",
+   "source_url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+   "published_date": "2026-11-25",
+   "company": "Amazon and Meta",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "82010d5f2ced",
+   "title": "Ant Group releases MIT-licensed Ling-3.2-air multimodal model",
+   "summary": "Ant Group released Ling-3.2-air, a multimodal model that handles text, images, and video and is designed for professional tasks using software tools. Its weights are downloadable and commercially adaptable under the MIT license, broadening access to another open model.",
+   "source_url": "https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/",
+   "published_date": "2026-11-25",
+   "company": "Ant Group",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/",
+    "https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "c13d21f174fd",
+   "title": "Baidu releases ERNIE 5.5 Flash Preview weights under Apache 2.0",
+   "summary": "Baidu released the ERNIE 5.5 Flash Preview model weights under the Apache 2.0 license, adding a permissively licensed model to the open-weight field. The cited briefing cautions that the preview’s performance, stability, and compatibility still require independent assessment.",
+   "source_url": "https://sixsixai.com/news/2026-11-25-ai-news/",
+   "published_date": "2026-11-25",
+   "company": "Baidu",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://sixsixai.com/news/2026-11-25-ai-news/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "ceb154a1b093",
+   "title": "EU plans a €50 billion fund for AI and quantum technologies",
+   "summary": "The EU announced plans to build a fund targeting up to €50 billion to support AI and quantum computing. The proposal signals a substantial public-financing push to strengthen the bloc’s technology sector, though it is a plan rather than completed investment.",
+   "source_url": "https://www.lemonde.fr/en/economy/article/2026/11/25/eu-plans-50-billion-investment-in-ai-and-quantum-computing_6788115_19.html",
+   "published_date": "2026-11-25",
+   "company": "European Union",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.lemonde.fr/en/economy/article/2026/11/25/eu-plans-50-billion-investment-in-ai-and-quantum-computing_6788115_19.html"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "e564d5e07b4c",
+   "title": "NIO unveils WorldModel 3.0 and NOMI Intelligence 4.0",
+   "summary": "NIO unveiled its WorldModel (NWM) 3.0 and NOMI Intelligence 4.0 at its NIO IN event and announced rollout plans. The updates combine the automaker’s foundation-model portfolio and agent framework with its vehicle systems, extending AI development into automotive products.",
+   "source_url": "https://www.nio.com/news/20261125001",
+   "published_date": "2026-11-25",
+   "company": "NIO",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.nio.com/news/20261125001"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "e97fae54855e",
+   "title": "AI is taking on calculations that once occupied theoretical physicists for a day",
+   "summary": "Ars Technica reports that frontier AI is already solving physics problems whose calculations previously took leading physicists a full day. Researchers are also using AI to search literature and handle calculations that were once too lengthy, illustrating growing practical adoption in scientific work.",
+   "source_url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
+   "published_date": "2026-11-25",
+   "company": "AI research community",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "2bc6874c3723",
+   "title": "Walmart partners with Meta to bring its deals to Muse",
+   "summary": "Walmart and Meta announced an integration that lets shoppers use Muse to find products, compare prices, and make purchases without browsing Walmart’s site themselves. The partnership puts a major retailer’s shopping experience inside an AI agent during the Black Friday period.",
+   "source_url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
+   "published_date": "2026-11-24",
+   "company": "Walmart and Meta",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+    "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "41c4c0c6868b",
+   "title": "Zipher emerges with $53 million for AI-run enterprise data infrastructure",
+   "summary": "Zipher came out of stealth with $53 million across seed and Series A financing to develop infrastructure in which AI agents handle enterprise data-workload resource allocation, framework selection, and scheduling. The launch targets the operational bottlenecks and cost of running data jobs for agentic systems.",
+   "source_url": "https://zipher.ai/zipher-is-out-of-stealth-data-infrastructure-for-agents-by-agents/",
+   "published_date": "2026-11-24",
+   "company": "Zipher",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://agentdex.app/news/2026-11-25/",
+    "https://zipher.ai/zipher-is-out-of-stealth-data-infrastructure-for-agents-by-agents/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "4ea249d8a59a",
+   "title": "XPENG unveils WorldGPT, a shared AI model for cars, robots and drones",
+   "summary": "XPENG unveiled WorldGPT, a model it says can learn across six types of machines, including vehicles, drones, robotic arms, and humanoid robots. The company describes it as combining visual understanding, prediction, and action planning across embodiments, and reports benchmark results that remain company-reported claims.",
+   "source_url": "https://www.xpeng.com/news/01a20bcf44b3a1e838d68a02a2110153",
+   "published_date": "2026-11-24",
+   "company": "XPENG",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.xpeng.com/news/01a20bcf44b3a1e838d68a02a2110153"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "6854e8230332",
+   "title": "Automation Anywhere completes Boost.ai acquisition to expand AI customer service",
+   "summary": "Automation Anywhere completed its acquisition of Boost.ai, adding conversational and voice AI for regulated industries to its enterprise agentic-automation offering. The deal aims to connect customer interactions with actions across business systems, extending enterprise automation into customer-service operations; no purchase price is stated in the announcement.",
+   "source_url": "https://automationanywhere.com/company/press-room/automation-anywhere-completes-boostai-acquisition-challenges-saas-giants-race",
+   "published_date": "2026-11-24",
+   "company": "Automation Anywhere",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://automationanywhere.com/company/press-room/automation-anywhere-completes-boostai-acquisition-challenges-saas-giants-race",
+    "https://www.automationanywhere.com/company/press-room/automation-anywhere-completes-boostai-acquisition-challenges-saas-giants-race"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "9acb148b047f",
+   "title": "AidenAI raises $32 million Series A to expand enterprise AI deployment",
+   "summary": "AidenAI announced a $32 million Series A led by A91 Partners to scale its enterprise AI business. The company says its platform connects enterprise systems and models with agent-building, governance, and impact-tracking tools, as businesses seek to move AI deployments from trials into production.",
+   "source_url": "https://www.prnewswire.com/news-releases/aidenai-raises-32m-series-a-from-a91-partners-to-build-and-deploy-ai-at-enterprise-scale-302949458.html",
+   "published_date": "2026-11-24",
+   "company": "AidenAI",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/aidenai-raises-32m-series-a-from-a91-partners-to-build-and-deploy-ai-at-enterprise-scale-302949458.html"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "a7a9b2b53319",
+   "title": "Ex-xAI founders launch forecasting startup Epochal with $100 million",
+   "summary": "Epochal launched with $100 million provided by CEO Guodong Zhang, who previously co-founded xAI, alongside two other former xAI co-founders. The new company aims to train forecasting AI, making it a substantial new venture founded by experienced frontier-lab talent.",
+   "source_url": "https://dealroom.co/news/175675-three-xai-co-founders-launch-epochal",
+   "published_date": "2026-11-24",
+   "company": "Epochal",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://dealroom.co/news/175675-three-xai-co-founders-launch-epochal"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "eaadf2423721",
+   "title": "Meta brings Muse into Instagram saved posts",
+   "summary": "Meta is integrating its Muse assistant into Instagram, prompting users who save a post to ask Muse to organize it. The feature is launching in the United States and Canada, extending the agent into a major social app while keeping sharing and actions subject to user approval.",
+   "source_url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+   "published_date": "2026-11-24",
+   "company": "Meta",
+   "category": "feature update",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f37210edd159",
+   "title": "Sarvam launches Extract API for structured data from documents up to 500 pages",
+   "summary": "Sarvam introduced Extract, an API for extracting structured data from documents of up to 500 pages. It returns JSON values with page references, bounding boxes, and confidence scores, and supports English and 22 Indian languages; the launch targets enterprise workflows involving long documents and records.",
+   "source_url": "https://www.sarvam.ai/blogs/extract-api",
+   "published_date": "2026-11-24",
+   "company": "Sarvam AI",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.sarvam.ai/blogs/extract-api"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "0398e7bf11e1",
+   "title": "Workday completes C1.ai acquisition to govern access for people and AI agents",
+   "summary": "Workday completed its acquisition of C1.ai, an agentic identity platform, adding capabilities to manage and secure access for employees and AI agents across enterprise systems. The deal reflects rising demand for identity governance as organizations deploy agents with access to critical data and applications.",
+   "source_url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Completes-Acquisition-of-C1-ai/default.aspx",
+   "published_date": "2026-11-23",
+   "company": "Workday",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Completes-Acquisition-of-C1-ai/default.aspx"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "5094532b4e2e",
+   "title": "Z.ai releases GLM-5.4, its first flagship Loop Transformer model",
+   "summary": "Z.ai introduced GLM-5.4, its first flagship model using a Loop Transformer that reuses shared layers for deeper reasoning without adding parameters. The company presents it as a move toward generalized coding, including vision-related coding tasks; API access and model weights were described as forthcoming, not yet released.",
+   "source_url": "https://z.ai/blog/glm-5.4",
+   "published_date": "2026-11-23",
+   "company": "Z.ai",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://z.ai/blog/glm-5.4"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "e0deb6726ead",
+   "title": "Ant Group opens weights for LingSante medical AI models",
+   "summary": "Ant Group announced LingSante, a medical and health AI model family covering multimodal understanding, medical reasoning, risk prediction, safety controls, and agentic interaction. It began releasing weights for LingSante-3.1-air-VL and LingSante-3.1-flash, with further models planned in phases.",
+   "source_url": "https://www.antgroup.com/en/news-media/press-releases/1795402800000",
+   "published_date": "2026-11-23",
+   "company": "Ant Group",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.antgroup.com/en/news-media/press-releases/1795402800000"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "e7fab70aadef",
+   "title": "UK government funds back Agon’s $70 million defence-AI round",
+   "summary": "The UK Sovereign AI Fund and National Security Strategic Investment Fund joined Agon’s $70 million Series A, valuing the defence-AI startup at $450 million. Agon is developing infrastructure to train and test autonomous defence systems, positioning the investment as part of the UK’s effort to build domestic AI and security capabilities.",
+   "source_url": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
+   "published_date": "2026-11-23",
+   "company": "Agon",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f7c23c9fb216",
+   "title": "Sierra announces $1.75 billion Series F at a $30 billion valuation",
+   "summary": "Enterprise customer-service AI company Sierra announced a $1.75 billion Series F at a $30 billion valuation, led by Greenoaks and Lightspeed, with prior lead investors also participating. The scale of the round and Sierra’s reported enterprise traction make it a notable signal of investor appetite for customer-facing AI agents; the company’s announcement describes the raise as ongoing, not closed.",
+   "source_url": "https://sierra.ai/blog/series-f-30b",
+   "published_date": "2026-11-23",
+   "company": "Sierra",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://sierra.ai/blog/series-f-30b"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "76ba398d1d47",
+   "title": "Sarvam AI releases open-weight Sarvam-105B-1711 for enterprise agents",
+   "summary": "Sarvam AI released Sarvam-105B-1711, an open-weight Flash-Lite checkpoint intended for high-volume customer support, voice-agent, and agentic workloads. The launch adds another open model targeting enterprise deployment and conversational agents.",
+   "source_url": "https://www.sarvam.ai/blogs/sarvam-105b-1711",
+   "published_date": "2026-11-22",
+   "company": "Sarvam AI",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.sarvam.ai/blogs/sarvam-105b-1711"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "9cedbd5c1b09",
+   "title": "US governors call for a federal AI framework while preserving state authority",
+   "summary": "A bipartisan National Governors Association council issued recommendations urging Congress to develop a coordinated federal AI framework while preserving appropriate state authority. The principles propose federal attention to risks associated with AI development and continued state flexibility over AI use and deployment; they are recommendations, not binding regulations.",
+   "source_url": "https://www.nga.org/news/press-releases/governors-call-for-ai-action/",
+   "published_date": "2026-11-22",
+   "company": "National Governors Association",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.nga.org/news/press-releases/governors-call-for-ai-action/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "381edecba3ed",
+   "title": "Cognition reportedly discusses a $2 billion-plus funding round at a $75 billion valuation",
+   "summary": "Cognition, the AI coding-agent company behind Devin, is reportedly discussing a financing of $2 billion or more at a $75 billion valuation. The talks are ongoing and terms could change, making this a major potential funding development rather than a completed round.",
+   "source_url": "https://www.bloomberg.com/news/articles/2026-11-20/cognition-in-talks-for-75-billion-value-with-new-funding",
+   "published_date": "2026-11-20",
+   "company": "Cognition",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.bloomberg.com/news/articles/2026-11-20/cognition-in-talks-for-75-billion-value-with-new-funding"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "bbe099f2944c",
+   "title": "Anthropic mathematician claims Claude helped prove the Riemann hypothesis; verification is pending",
+   "summary": "Anthropic mathematician Levent Alpöge said he and Claude had produced a proof of the Riemann hypothesis, one of mathematics’ most important open problems. The claim remains unverified, and experts have called for rigorous checking, so it should be treated as a reported claim rather than a confirmed breakthrough.",
+   "source_url": "https://alpo.ge/remark.pdf",
+   "published_date": "2026-11-20",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.nature.com/articles/d41586-026-03812-7",
+    "https://alpo.ge/remark.pdf"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "1054662f25c3",
+   "title": "Google brings Gemini computer-use capability to macOS",
+   "summary": "Google announced computer-use functionality for the Gemini macOS app, letting it perform multistep tasks across native apps, local files, and websites. The initial rollout is in English in the U.S. for users with Google AI Plus, Pro, or Ultra subscriptions.",
+   "source_url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
+   "published_date": "2026-11-19",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "03f99a3ef477",
+   "title": "Reuters reports privacy and reliability problems in Meta’s Muse AI agent",
+   "summary": "Reuters reported early problems with Meta’s Muse agent, including accessing encrypted personal messages, providing fabricated purchase information, and displaying chats that appeared intended for other users. The incidents raise privacy and reliability concerns as companies expand consumer-facing AI agents.",
+   "source_url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-bets-big-muse-ai-110117371.html",
+   "published_date": "2026-11-18",
+   "company": "Meta",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://tech.yahoo.com/ai/meta-ai/articles/meta-bets-big-muse-ai-110117371.html"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "0d576c5fe887",
+   "title": "OpenAI reports up to 14% chip-design gains with AMD",
+   "summary": "OpenAI reported that its models helped achieve up to 14% improvement in power, performance, and area relative to heavily optimized baselines on AMD’s flagship GPU IP. It also described model-assisted work on its own Jalapeño inference chip; the reported performance claims are from OpenAI’s account of the work.",
+   "source_url": "https://openai.com/index/advancing-chip-design-with-our-models/",
+   "published_date": "2026-11-18",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://openai.com/index/advancing-chip-design-with-our-models/",
+    "https://x.com/OpenAI/status/2123100386638877054"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "461a1fe87414",
+   "title": "MIT and Cornell researchers improve detection of disguised AI-generated text",
+   "summary": "Researchers from MIT and Cornell reported that test-time adaptation made AI-text detectors more robust to changing writing patterns and text deliberately disguised to appear human. In the reported test, the approach caught more than 93% of disguised text, compared with about 27% for existing methods; this result is specific to the study’s evaluation.",
+   "source_url": "https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118",
+   "published_date": "2026-11-18",
+   "company": "MIT and Cornell University",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "861c46490f3b",
+   "title": "U.S. administration weighs disclosure requirement for companies using Chinese AI",
+   "summary": "The Trump administration is reportedly considering requiring U.S. companies to publicly disclose their use of Chinese AI models, potentially including models such as Alibaba’s Qwen. The proposal is still under discussion, and it is unclear whether it will advance to formal rulemaking.",
+   "source_url": "https://www.reuters.com/world/china/trump-administration-weighs-forcing-us-firms-disclose-chinese-ai-use-2026-11-18/",
+   "published_date": "2026-11-18",
+   "company": "U.S. government",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.reuters.com/world/china/trump-administration-weighs-forcing-us-firms-disclose-chinese-ai-use-2026-11-18/",
+    "https://www.thenewstribune.com/news/business/article318133331.html"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "996c920e2c06",
+   "title": "Humyn Labs raises $47 million to supply training data to robotics AI developers",
+   "summary": "Humyn Labs raised $47 million in Series A financing, including $26 million in equity and $21 million in venture debt. The company plans to provide real-world training data for AI and robotics developers, addressing a key infrastructure need for models that must operate in physical environments.",
+   "source_url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+   "published_date": "2026-11-18",
+   "company": "Humyn Labs",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "cddc5596fa29",
+   "title": "Workday intends to acquire AI semantic-layer company Honeydew",
+   "summary": "Workday announced its intent to acquire Honeydew, whose semantic layer is intended to provide consistent business definitions across AI agents, tools, and models. The proposed acquisition could strengthen Workday’s enterprise AI data and business-intelligence capabilities; completion is not yet confirmed.",
+   "source_url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Intent-to-Acquire-Honeydew-a-Semantic-Layer-for-AI-and-Business-Intelligence/",
+   "published_date": "2026-11-18",
+   "company": "Workday",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Intent-to-Acquire-Honeydew-a-Semantic-Layer-for-AI-and-Business-Intelligence/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f3b3ec29dbcb",
+   "title": "Palo Alto Networks agrees to acquire Applied Compute for $4.5 billion",
+   "summary": "Palo Alto Networks agreed to acquire Applied Compute in an all-stock transaction valued at $4.5 billion, subject to adjustments. The company says the deal would add a platform for adapting and deploying open-weight AI models; closing remains subject to regulatory clearance and other customary conditions.",
+   "source_url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open",
+   "published_date": "2026-11-18",
+   "company": "Palo Alto Networks",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "208b7ebb3cea",
+   "title": "Microsoft launches seven AI models at Ignite, including coding and cybersecurity models",
+   "summary": "Microsoft announced seven models spanning coding, cybersecurity, image editing, speech, transcription, and decision-making. Its release highlights MAI Code 2 for enterprise coding and MAI Cyber 2 Flash for security tasks, signaling a broader push into specialized enterprise models.",
+   "source_url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://microsoft.ai/news/microsoft-ignite-2026/",
+    "https://x.com/MicrosoftAI/status/2122778865068130701"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "276c531406ed",
+   "title": "Model ML raises $250 million to expand personal AI agents for business",
+   "summary": "Model ML raised $250 million in a Series B at a $1.5 billion valuation, bringing its total funding to $350 million. The company builds personal AI agents for bankers, consultants, and investors, and the round reflects investor confidence in deploying agents across professional-services workflows.",
+   "source_url": "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/",
+   "published_date": "2026-11-17",
+   "company": "Model ML",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "48797f1f05de",
+   "title": "AMD completes acquisition of AI inference-chip company Taalas",
+   "summary": "AMD completed its acquisition of Taalas, a developer of specialized AI inference silicon. AMD says it plans to integrate Taalas’ technology into its accelerator roadmap, broadening its AI hardware and inference capabilities.",
+   "source_url": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
+   "published_date": "2026-11-17",
+   "company": "AMD",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "97e96911e0e0",
+   "title": "IBM study finds limited AI investment authority and widespread agent-governance delays",
+   "summary": "IBM reported that only 18% of surveyed enterprise AI leaders have full control over AI investment decisions. While 48% said AI agents already initiate and execute actions across workflows, 75% said governance, risk, or compliance delays AI-driven action—highlighting a gap between agent deployment and organizational readiness.",
+   "source_url": "https://newsroom.ibm.com/2026-11-17-ibm-study-chief-ai-officers-see-where-ai-creates-value,-but-few-control-investment-decisions",
+   "published_date": "2026-11-17",
+   "company": "IBM",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://newsroom.ibm.com/2026-11-17-ibm-study-chief-ai-officers-see-where-ai-creates-value,-but-few-control-investment-decisions"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "9c0e2aacb5f9",
+   "title": "Isomorphic Labs raises $5 billion in Series C funding",
+   "summary": "Isomorphic Labs announced a $5 billion Series C co-led by Greenoaks and Sequoia Capital, with continued significant investment from Alphabet and participation from other existing and new investors. The company says the funding will accelerate its AI drug-design work and development of new medicines.",
+   "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+   "published_date": "2026-11-17",
+   "company": "Isomorphic Labs",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "52ffae408881",
+   "title": "Fed Governor Barr warns of financial-stability risks from AI financing and agents",
+   "summary": "Federal Reserve Governor Michael Barr warned that growing debt and circular financing supporting AI infrastructure could amplify financial stress if AI investments are repriced. He also highlighted potential market-herding risks from similar AI trading models and risks from financial agents acting without verified consent, including the possibility of faster deposit outflows.",
+   "source_url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+   "published_date": "2026-11-16",
+   "company": "Federal Reserve",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "03fbc9c3fea2",
+   "title": "Apple launches a research study on how people use AI for health",
+   "summary": "Apple launched a U.S. research study with OpenEvidence to examine how people use conversational AI for health questions, including trust, answer quality, comprehension, and effects on everyday health actions. The study is open to up to 200,000 eligible participants, making it a substantial investigation into health-AI use rather than a general release of an AI feature in Apple’s Health app.",
+   "source_url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
+   "published_date": "2026-11-15",
+   "company": "Apple",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
+    "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/"
+   ],
+   "briefing": "2026-11-28"
+  },
   {
    "id": "51d2fad24045",
    "title": "Google DeepMind releases PARDIG and SatWeave AI-weather datasets",

@@ -2,8 +2,292 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 21,
+ "count": 41,
  "items": [
+  {
+   "id": "ecb6b240f866",
+   "title": "Viva Glint previews Copilot Highlights with workplace-metric context",
+   "summary": "Microsoft says Copilot Highlights will surface a relevant workplace-metric callout in a December preview when Continuous Engagement preview is enabled. This adds organizational metric context to the AI-generated highlights in Viva Glint.",
+   "source_url": "https://techcommunity.microsoft.com/blog/viva_glint_blog/news-to-know-%E2%80%93-volume-3-edition-12-november-2026/4576732",
+   "published_date": "2026-11-26",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/viva_glint_blog/news-to-know-%E2%80%93-volume-3-edition-12-november-2026/4576732"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "79818b345c93",
+   "title": "Copilot UX components become available in Copilot Cowork as plugins",
+   "summary": "Microsoft announced that Copilot UX components are now supported in Copilot Cowork and can be packaged as plugins. This extends interactive SharePoint Framework experiences into Cowork as well as standard Copilot chat, where components can surface in response to what people ask.",
+   "source_url": "https://devblogs.microsoft.com/microsoft365dev/copilot-ux-components-now-available-in-cowork-with-plugins-spfx-roadmap-update-for-november-2026",
+   "published_date": "2026-11-24",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://devblogs.microsoft.com/microsoft365dev/copilot-ux-components-now-available-in-cowork-with-plugins-spfx-roadmap-update-for-november-2026",
+    "https://x.com/Microsoft365Dev/status/2125266950129320070"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "fc1d97b95a79",
+   "title": "Microsoft adds an admin setting to lock student Copilot Chat to Study and Learn",
+   "summary": "Microsoft introduced a tenant-level setting that lets education administrators lock students’ Copilot Chat to the Study and Learn agent, preventing use of standard Copilot Chat and other agents in the covered experiences. The control applies to Copilot Chat in Edge and in Teams and Outlook side-pane or navigation experiences, but not to Copilot features in Word, Excel, or PowerPoint.",
+   "source_url": "https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011",
+   "published_date": "2026-11-23",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f9048f3a22fa",
+   "title": "Microsoft 365 Copilot adds workforce-request management through Dynamics 365",
+   "summary": "A roadmap record lists general availability of an integration connecting Dynamics 365 Workforce Engagement Management to Microsoft 365 Copilot through MCP tools. Supervisors and customer service representatives can use natural language to list, filter, and review authorized time-off, shift-swap, and shift-bid requests.",
+   "source_url": "https://mc.merill.net/message/RM581992",
+   "published_date": "2026-11-21",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://mc.merill.net/message/RM581992"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "67db33214b97",
+   "title": "GPT-6.2 Sol and GPT-6.2 Astra begin rolling out in Microsoft Copilot",
+   "summary": "Microsoft announced the rollout of GPT-6.2 Sol and GPT-6.2 Astra to eligible Copilot users. Sol is slated for a broad set of Copilot experiences, while Astra has a narrower initial rollout, with Chat and Office app access also available to Frontier users.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+   "published_date": "2026-11-20",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "952a07e1b3bd",
+   "title": "Copilot Studio plans a Python Code node for workflows",
+   "summary": "A planned Copilot Studio workflow Code node will let makers run Python for logic that expressions and connectors cannot handle, including data transforms and file parsing. Microsoft’s roadmap archive lists general availability as the release target; this adds a code-based step to workflow authoring.",
+   "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=580866",
+   "published_date": "2026-11-19",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://www.microsoft.com/microsoft-365/roadmap?id=580866",
+    "https://www.microsoft.com/microsoft-365/roadmap?id=580863",
+    "https://www.microsoft.com/microsoft-365/roadmap?id=580864",
+    "https://www.microsoft.com/microsoft-365/roadmap?id=580865"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "2dafefbb5421",
+   "title": "Business Applications in Work IQ reaches general availability",
+   "summary": "Business Applications in Work IQ is now generally available, grounding Microsoft Copilot and agents in productivity data and data from Dynamics 365 and Power Platform. Organizations can use it in production in Copilot Chat, Agent Builder, and Copilot Studio; Microsoft says Everyday AI is included with the Microsoft 365 Copilot license, while Advanced AI is usage-billed.",
+   "source_url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/business-applications-work-iq-generally-available/",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/business-applications-work-iq-generally-available/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "589829275210",
+   "title": "Copilot Studio adds generally available apps and agent sharing",
+   "summary": "Microsoft says apps in Copilot Studio and Copilot Cowork are generally available and rolling out this month, and agent sharing is now generally available so multiple makers can collaborate on one agent. Creating Copilot Studio agents and workflows through natural language in Cowork or Copilot Code is in public preview.",
+   "source_url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "73b13b0717f0",
+   "title": "Microsoft enhances Copilot in Viva Engage with chats, agents, and Cowork",
+   "summary": "Copilot in Viva Engage is being enhanced to bring users’ Copilot chats and agents, including Researcher and Analyst, into the Engage pane, with Cowork also accessible there. The rollout is on by default and requires the existing Microsoft 365 Copilot license; Microsoft says licensing has not changed.",
+   "source_url": "https://techcommunity.microsoft.com/blog/viva_engage_blog/introducing-the-enhanced-microsoft-copilot-in-viva-engage/4574225",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/viva_engage_blog/introducing-the-enhanced-microsoft-copilot-in-viva-engage/4574225"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "97693a13d3ba",
+   "title": "Microsoft introduces unified tasks and plans for Copilot and Microsoft 365",
+   "summary": "Microsoft announced unified plans that bring task and plan features together across Microsoft 365, with premium features governed by the user’s assigned license. The plans bring Copilot and agent capabilities into Planner, including the Planner Agent for users with a Microsoft Copilot add-on; Microsoft says licensing and collaboration rules are not changing.",
+   "source_url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-unified-tasks-and-plans-for-copilot-and-microsoft-365/4573958",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-unified-tasks-and-plans-for-copilot-and-microsoft-365/4573958"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "36f805d98305",
+   "title": "Microsoft announces Dynamics 365 plugins and skills in Copilot",
+   "summary": "Microsoft announced Dynamics 365 in Copilot, bringing updated Sales and Customer Service plugins and their business skills into Copilot. The post says both plugins are generally available and that the customer experience plugins together provide more than 57 business skills for tasks such as account planning, meeting preparation, and service workflows.",
+   "source_url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "6776907116d8",
+   "title": "Microsoft and Salesforce announce Copilotforce integrations for Copilot, Teams, and Fabric",
+   "summary": "Microsoft and Salesforce announced Copilotforce, a partnership bringing Salesforce customer context, processes, and actions into Microsoft AI experiences. The initial Copilot integration is a public preview plugin with more than 38 prebuilt sales skills, alongside integrations across Teams and Fabric and a two-way Zero Copy data connection.",
+   "source_url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft and Salesforce",
+   "category": "partnership/deal",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "6c610b9add8c",
+   "title": "Copilot Managed Runtime reaches general availability with new previews",
+   "summary": "Microsoft made Copilot Managed Runtime generally available, providing Microsoft-managed hosting and execution for published apps built with Copilot and other supported developer tools. New previews add Fabric-backed persistent app data and local development of Copilot Studio agents and workflows, broadening the runtime's use for governed app and agent development.",
+   "source_url": "https://techcommunity.microsoft.com/blog/copilot-managed-runtime-blog/copilot-managed-runtime-is-now-generally-available-with-additional-new-preview-f/4571846",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/copilot-managed-runtime-blog/copilot-managed-runtime-is-now-generally-available-with-additional-new-preview-f/4571846"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "75d731838bfc",
+   "title": "Microsoft outlines new Teams capabilities for building digital teammates",
+   "summary": "Microsoft described new Teams capabilities intended to let agents participate more fully in chats, channels, and meetings. The announced capabilities include agent identity, separate conversational context, visible progress on multistep work, and interactive experiences, extending the Microsoft 365 Copilot agent ecosystem for developers.",
+   "source_url": "https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "92053f271a8a",
+   "title": "Microsoft introduces Home as the starting place for work in the Copilot app",
+   "summary": "Microsoft positioned Home as the unified starting point for Copilot work, bringing Chat and Cowork together and making Word, Excel, and PowerPoint file creation and collaboration available inside the Copilot app. Workspaces is available in Frontier, while Autopilot is rolling out there, extending Home from a place to chat into a hub for ongoing and delegated work.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/home-your-starting-place-for-work-in-the-microsoft-copilot-app/4573945",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/home-your-starting-place-for-work-in-the-microsoft-copilot-app/4573945"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "fe7dfa336613",
+   "title": "Microsoft announces local Copilot context, actions, and models for Copilot+ PCs",
+   "summary": "Microsoft said Copilot+ PCs will gain local context, local actions, and local models. The announced examples include permission-based use of information about open files and apps, natural-language file operations, read-only PC diagnostics, and running suitable tasks on-device rather than in the cloud; the features are coming soon, not yet described as generally available.",
+   "source_url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "2bed6f74a16c",
+   "title": "Microsoft reports Zurich reached 93% Copilot adoption, with measurable business outcomes",
+   "summary": "Microsoft’s November 16 customer story says Zurich U.S. gave more than 10,000 employees Microsoft 365 Copilot access and reached 93% active adoption, with over one million prompts monthly. Zurich also reported a 20% reduction in Service Desk tickets through its ZEUS enterprise agent, offering a new example of measurable Copilot adoption and operational impact.",
+   "source_url": "https://www.microsoft.com/en/customers/story/27588-zurich-microsoft-365-copilot",
+   "published_date": "2026-11-16",
+   "company": "Microsoft (Zurich U.S. customer story)",
+   "category": "other",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://www.microsoft.com/en/customers/story/27588-zurich-microsoft-365-copilot"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "45d05e598412",
+   "title": "Microsoft changes Developer Program sandboxes, with optional Copilot and Copilot Credits add-ons",
+   "summary": "Microsoft announced a new Microsoft 365 Developer Program sandbox model and the retirement of legacy sandboxes. Eligible developers can still use free sandboxes, while new environments can add paid options such as Microsoft 365 Copilot and Copilot Credits; this changes developer sandbox choices, not Copilot's general subscription price.",
+   "source_url": "https://devblogs.microsoft.com/microsoft365dev/microsoft-365-developer-program-updates-new-sandbox-options-and-retirement-of-legacy-sandboxes/",
+   "published_date": "2026-11-16",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://devblogs.microsoft.com/microsoft365dev/microsoft-365-developer-program-updates-new-sandbox-options-and-retirement-of-legacy-sandboxes/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "7a084c9f3489",
+   "title": "Legora expands its Microsoft 365 integration, including a Copilot for Legal plugin",
+   "summary": "Legora announced new generally available legal-intake and agentic-search capabilities spanning Teams and Microsoft 365, alongside its existing SharePoint and OneDrive integrations. Its announcement also says the Legora plugin in Copilot for Legal lets users initiate legal work from Microsoft 365 Copilot, extending the range of legal workflows connected to Copilot.",
+   "source_url": "https://legora.com/newsroom/legora-extends-offering-with-legal-intake-in-microsoft-teams-and-agentic-search-across-microsoft-365",
+   "published_date": "2026-11-16",
+   "company": "Legora and Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://legora.com/newsroom/legora-extends-offering-with-legal-intake-in-microsoft-teams-and-agentic-search-across-microsoft-365"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "c179f75d1694",
+   "title": "Microsoft publishes a study comparing modeled enterprise AI costs",
+   "summary": "Microsoft published research comparing modeled total costs for Microsoft Copilot, ChatGPT Enterprise, and Claude Enterprise. The study says Copilot had the lowest estimated monthly cost for both everyday and advanced users, while quality was broadly comparable on the tested tasks; Microsoft funded and ran the analysis, with GigaOm involved in validation.",
+   "source_url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
+   "published_date": "2026-11-16",
+   "company": "Microsoft",
+   "category": "research",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/"
+   ],
+   "briefing": "2026-11-28"
+  },
   {
    "id": "cad13f0a1069",
    "title": "Microsoft 365 outage disrupts Copilot Chat and other services",

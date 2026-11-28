@@ -2,8 +2,574 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 38,
+ "count": 77,
  "items": [
+  {
+   "id": "8b6f8f177a36",
+   "title": "Google resets Gemini quotas for all Antigravity users",
+   "summary": "Google announced a Thanksgiving reset of Gemini quotas for all Antigravity users. The reset restored usage access across the user base, making it a notable change to availability for developers using Gemini through Antigravity.",
+   "source_url": "https://x.com/_mohansolo/status/2125851902009311306",
+   "published_date": "2026-11-26",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/testingcatalog/status/2125853297227518069",
+    "https://resetgemini.com/resets/2026-11-26/",
+    "https://x.com/_mohansolo/status/2125851902009311306"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "4a0346588ff9",
+   "title": "Telstra upgrades its Santa hotline with Gemini conversational AI",
+   "summary": "Google highlighted Telstra’s returning Free Calls to Santa hotline, rebuilt with CX Agent Studio in Gemini for customer experience. The upgraded service moves beyond scripted prompts to two-way conversation using Google DeepMind’s composite voice model, bringing Gemini-powered speech and reasoning to a public-facing seasonal experience.",
+   "source_url": "https://blog.google/intl/en-au/feed/telstras-santa-hotline-gets-a-gemini-upgrade/",
+   "published_date": "2026-11-25",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/intl/en-au/feed/telstras-santa-hotline-gets-a-gemini-upgrade/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "dd94f7af62fb",
+   "title": "Google DeepMind applies Antigravity skills to identify molecules from mass spectra",
+   "summary": "Google DeepMind introduced Mass Spec Skills for Google Antigravity, a workflow for turning mass-spectrometry peak lists into candidate molecular structures. The post reports testing the skills with Gemini 3.8 Flash, Gemini 4 Argon and Gemini 4 Carbon, illustrating an agent-assisted scientific workflow.",
+   "source_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "published_date": "2026-11-25",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "18e10cef1dbd",
+   "title": "Google DeepMind launches Humanity’s First Exam to test LLM reliability",
+   "summary": "Google DeepMind launched Humanity’s First Exam, a Kaggle benchmark designed to measure whether language models can answer everyday questions reliably across repeated, slightly varied attempts. It complements capability-focused benchmarks by testing consistency, not just whether a model can solve a task once.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+   "published_date": "2026-11-24",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "89b30591e642",
+   "title": "Google showcases five projects built with Gemini 4 Neon",
+   "summary": "Google’s blog feed lists a new article spotlighting five builders’ work with Gemini 4 Neon. The showcase offers examples of what builders are making with the model.",
+   "source_url": "https://blog.google/rss/",
+   "published_date": "2026-11-24",
+   "company": "Google",
+   "category": "other",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/rss/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "e2544bc1aeb2",
+   "title": "Google expands Gemini partnership with Golden State teams and Chase Center",
+   "summary": "Google expanded its partnership with the Warriors, Valkyries, and Chase Center, naming Gemini their Official AI Assistant Partner and Official Generative AI and Enterprise LLM Partner. The collaboration will bring Gemini to fan experiences and support custom AI agents for the organization’s business and basketball operations.",
+   "source_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
+   "published_date": "2026-11-24",
+   "company": "Google",
+   "category": "partnership/deal",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f553278025ec",
+   "title": "Gemini Notebook adds study enhancements for Flashcards",
+   "summary": "Google announced new study enhancements for Flashcards in Gemini Notebook, including mobile reminders to review previously generated flashcards. The reminders are intended to help users follow a more structured study and review routine.",
+   "source_url": "http://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html?m=1",
+   "published_date": "2026-11-24",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html?m=1"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "01e013c78cd2",
+   "title": "Google DeepMind demonstrates a Gemini-built 3D reconstruction of Alan Turing’s study",
+   "summary": "Google DeepMind showed Gemini 4 Neon recreating Alan Turing’s study at Cambridge in interactive 3D using archival photographs in Antigravity. The demonstration includes a running Universal Turing Machine, highlighting the model’s ability to turn historical references into an interactive scene.",
+   "source_url": "https://x.com/GoogleDeepMind/status/2124959312606818597",
+   "published_date": "2026-11-23",
+   "company": "Google DeepMind",
+   "category": "other",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/GoogleDeepMind/status/2124959312606818597"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "9dddeb89e408",
+   "title": "Google DeepMind uses Gemini 4 agent teams to improve quantum algorithms",
+   "summary": "Google DeepMind says teams of Gemini 4 agents improved quantum algorithms, with each result verified using Lean, a formal theorem prover. The work reports an 11.8× reduction in a combined computing-cost measure and speedups for specific algorithms, and Google DeepMind is open-sourcing its Lean library and verified solutions.",
+   "source_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "published_date": "2026-11-23",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "c5903c8754bb",
+   "title": "Google expands Personal Intelligence connections in Search AI Mode",
+   "summary": "Google announced that Personal Intelligence in Search AI Mode is expanding to connect with Google Drive, Google Wallet, and Gemini app context, complementing existing Gmail, Calendar, and Photos connections. The opt-in integrations are intended to make Search responses more personalized using information users have chosen to connect.",
+   "source_url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+   "published_date": "2026-11-23",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+    "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "dd6d3fcb20f9",
+   "title": "Gemini 4 Carbon access expands to Google AI Pro users in Antigravity",
+   "summary": "Antigravity announced that paid Google AI Pro users can now use Gemini 4 Carbon, previously available there only to Ultra subscribers. The announcement also resets Gemini quotas for Antigravity users and says Hydrogen access will extend to all users.",
+   "source_url": "https://x.com/_mohansolo/status/2124960419429458207",
+   "published_date": "2026-11-23",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/_mohansolo/status/2124960419429458207"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "ea7cf607d4db",
+   "title": "Google showcases six projects built with Gemini 4 Hydrogen",
+   "summary": "Google published six examples of projects made with Gemini 4 Hydrogen, illustrating applications ranging from interactive creations to practical builder projects. The post points developers to the Gemini API in AI Studio and Android Studio as ways to get started.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
+   "published_date": "2026-11-23",
+   "company": "Google",
+   "category": "other",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f09de205dc89",
+   "title": "Gemini API function calling adds document, audio, and video results",
+   "summary": "Google announced that Gemini API function results can now include documents, audio, and video, which Gemini 4 Neon can read natively from tools or subagents. This extends function calling to the API’s native modalities and enables agents to pass richer media between steps.",
+   "source_url": "https://x.com/_philschmid/status/2124929125974450503",
+   "published_date": "2026-11-23",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/_philschmid/status/2124929125974450503"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "064d8fb5049e",
+   "title": "Google Research details how Gemini powers Duplex business calls in Tasks",
+   "summary": "Google Research described how Duplex evolved from narrow, task-specific phone models into a Gemini-integrated calling system that can handle free-text tasks and changing conversational details. The article also says Duplex launched in Tasks in the Gemini app, where it can call businesses on a user’s behalf.",
+   "source_url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+   "published_date": "2026-11-20",
+   "company": "Google",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "0f4da97fb1bd",
+   "title": "Google adds grocery, credit and tax Connected Apps to Search and Gemini",
+   "summary": "Google is rolling out U.S. Connected Apps for grocery orders through Albertsons, Safeway, Shaw’s and Target in Search and the Gemini app. The announcement also extends Experian credit and personal-loan features to Search and offers H&R Block tax calculations and refund estimates there.",
+   "source_url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
+   "published_date": "2026-11-20",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "92254e269e5b",
+   "title": "Workspace Studio adds generally available Data Regions support",
+   "summary": "Google announced general availability of Data Regions support in Workspace Studio, giving organizations controls over where workflow data is stored and processed. Admins can restrict non-regionalized integrations and generative AI capabilities when required by regional compliance policies.",
+   "source_url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html",
+   "published_date": "2026-11-20",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "9315bb18b0fe",
+   "title": "Google Vids adds reusable media assets for Gemini video generation",
+   "summary": "Google Vids now stores media used with Gemini Omni in a project’s Assets section, where users can reuse images, video and audio in later generations. This makes it easier to carry project materials across video-generation prompts without repeatedly adding them.",
+   "source_url": "http://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html",
+   "published_date": "2026-11-20",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "http://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "b224850c9f0f",
+   "title": "Google and Watch Duty use Gemini to speed up wildfire alerts",
+   "summary": "Google and Watch Duty developed a Gemini-powered tool that filters static from fire-radio recordings and transcribes specialized dispatch language into searchable text. Google says it helped Watch Duty identify a live wildfire dispatch in under 30 seconds, potentially speeding alerts to the public.",
+   "source_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool/",
+   "published_date": "2026-11-20",
+   "company": "Google",
+   "category": "product launch",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "2f744659d905",
+   "title": "Genie 4 becomes available through the Gemini API and AI Studio",
+   "summary": "Google made Genie 4 available to developers through the Gemini API’s Interactions API and Google AI Studio. Developers can generate continuous 720p worlds at 24 frames per second with synchronized native audio, then navigate and modify environments using live keyboard controls and text prompts.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api",
+   "published_date": "2026-11-19",
+   "company": "Google",
+   "category": "product launch",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "63715c934641",
+   "title": "Google explains how to import chat history into Gemini",
+   "summary": "Google published instructions for bringing preferences and chat history from another AI assistant into Gemini. Users can transfer a generated summary of their preferences and upload an exported ZIP of previous conversations, helping them continue in Gemini without starting from scratch.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/",
+   "published_date": "2026-11-19",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "a1c40c62a720",
+   "title": "Gemini app adds computer use on Mac",
+   "summary": "Google announced computer use in the Gemini app for Mac, enabling Gemini to click, scroll, and type across desktop apps and the web while operating in a live background window. The U.S. English rollout is for Google AI Plus, Pro, and Ultra subscribers.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac",
+   "published_date": "2026-11-19",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "b00f82b6db94",
+   "title": "Google previews on-demand Tool Retrieval in the Gemini API",
+   "summary": "Google previewed Tool Retrieval in the Gemini Interactions API, allowing agents to load tool parameter schemas on demand rather than include an entire tool library in every prompt. The approach is intended to reduce input-token use while keeping tool selection accurate as agents scale.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+   "published_date": "2026-11-19",
+   "company": "Google",
+   "category": "roadmap/preview",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "03ca256a4adf",
+   "title": "Gemini app expands to eligible lower-memory Android devices",
+   "summary": "Google expanded the Gemini app to eligible Android Go devices, bringing the app to more lower-memory phones. Google says it re-architected the app for that hardware and highlights Gemini Live, camera assistance, and Nano Banana image creation among the available experiences.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+   "published_date": "2026-11-18",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "80a567fdb16f",
+   "title": "Gemini API adds multimodal file processing and selective content slicing",
+   "summary": "Google added direct support for Microsoft Office and OpenDocument files in the Gemini API, along with controls to slice documents, spreadsheets, video, and audio to specific ranges or content layers. The change gives developers more precise control over what the API processes.",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "published_date": "2026-11-18",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://ai.google.dev/gemini-api/docs/changelog"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "bb5459d8891c",
+   "title": "Google makes Genie 4 available in Project Genie with real-time editing and native audio",
+   "summary": "Google began rolling out Genie 4 in Project Genie to eligible Google AI Ultra subscribers, enabling users to modify generated environments mid-session with text prompts and use real-time native audio. The update also adds a conversational Project Genie agent and a community gallery, alongside longer-session and panorama features for Genie 3.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+   "published_date": "2026-11-18",
+   "company": "Google DeepMind",
+   "category": "model release",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+    "https://x.com/GoogleDeepMind/status/2123117733709586849"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "e2b6407cfa68",
+   "title": "Google introduces Gemini 4 Neon for complex coding, knowledge work, and science",
+   "summary": "Google introduced Gemini 4 Neon, a model aimed at complex software engineering, knowledge work, and science workflows, with an emphasis on fast end-to-end task completion. It began rolling out through the Gemini API and Google AI Studio, Gemini for business, Antigravity, and the Gemini app, with access varying by product and subscription.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "published_date": "2026-11-18",
+   "company": "Google",
+   "category": "model release",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "https://x.com/GoogleAIStudio/status/2123178116604416115"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "2c5e4844c010",
+   "title": "Google AI Studio adds full-stack Android app building with Gemini",
+   "summary": "Google AI Studio introduced a workflow for building full-stack Kotlin Android apps from prompts, with Firebase-backed storage, sign-in, and secure Gemini API access. The update also includes an improved emulator, visual editing assistance, and a path to publish apps to a personal Google Play library.",
+   "source_url": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
+   "published_date": "2026-11-17",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "357d085ae06f",
+   "title": "Google makes Gemini Tasks free in six countries",
+   "summary": "Google began offering Tasks in Gemini free of charge to eligible users in the U.S., Japan, Korea, Canada, Australia, and India, powered by Gemini 4 Hydrogen. The announcement also describes handing off work from the app, text, or forwarded email, broadening access to Gemini’s task-completion features.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+   "published_date": "2026-11-17",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "9702532486ea",
+   "title": "Google launches an Antigravity robotics plugin for Gemini 4 Hydrogen",
+   "summary": "Google introduced an Antigravity Robotics plugin that combines Gemini 4 Hydrogen with tools for hardware onboarding, MuJoCo simulation, perception, and robot control. The workflow is intended to help developers move from a connected robot to simulated and real-world applications using conversational instructions.",
+   "source_url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
+   "published_date": "2026-11-17",
+   "company": "Google",
+   "category": "product launch",
+   "topic": "google-gemini",
+   "citations": [
+    "https://developers.googleblog.com/gemini-hydrogen-for-robotics/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "cdc7326c2991",
+   "title": "Google showcases five projects built with Gemini 4 Carbon",
+   "summary": "Google published five examples of developers using Gemini 4 Carbon for complex projects, including simulations, interactive environments, and tools made from public data. The showcase illustrates the model’s technical-project use cases and points builders to the Gemini API, AI Studio, and Android Studio.",
+   "source_url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders/",
+   "published_date": "2026-11-17",
+   "company": "Google",
+   "category": "other",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "d3bb1c99802a",
+   "title": "Google brings Gemini models to Google Cloud Dedicated",
+   "summary": "Google announced that Gemini models are coming to Google Cloud Dedicated, a partner-operated cloud service on isolated infrastructure. This adds a locally operated deployment option for organizations with sovereignty requirements and expands Gemini’s availability beyond Google’s other cloud offerings.",
+   "source_url": "https://cloud.google.com/blog/products/identity-security/sovereign-ai-on-your-terms-made-with-europe",
+   "published_date": "2026-11-17",
+   "company": "Google",
+   "category": "product launch",
+   "topic": "google-gemini",
+   "citations": [
+    "https://cloud.google.com/blog/products/identity-security/sovereign-ai-on-your-terms-made-with-europe"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "ee5f689fd9f6",
+   "title": "Gemini-powered Google Drive data classification reaches general availability",
+   "summary": "Google made Gemini-powered AI classification in Drive generally available, allowing administrators to use natural-language instructions to label files at scale. It provides an alternative to manually labeling training data for a classification model, simplifying deployment for organizations.",
+   "source_url": "https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html",
+   "published_date": "2026-11-17",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "20d9792e8778",
+   "title": "Google updates chat history and training controls in the Gemini app",
+   "summary": "Google is changing Gemini app controls so users can keep chat history while opting out of using it to train generative AI models. With the new History setting off, future chats will be retained for around two months for responding, feedback processing, and protection purposes; Google says the changes will roll out globally in the coming weeks.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/",
+   "published_date": "2026-11-16",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "44fed2c130ce",
+   "title": "Google expands Gemini-powered Ask Maps to Europe",
+   "summary": "Google announced that Gemini-powered Ask Maps is expanding to more than 30 countries across Europe. The feature answers complex, real-world questions using Google Maps information, bringing this Gemini-powered experience to a broader region.",
+   "source_url": "https://blog.google/products-and-platforms/products/maps/ask-maps-is-coming-to-europe/",
+   "published_date": "2026-11-16",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/products-and-platforms/products/maps/ask-maps-is-coming-to-europe/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "4fa9b68dcd97",
+   "title": "Gemini app adds shareable skills and Google Drive, Notebook, and Photos files",
+   "summary": "Google added shareable skills to the Gemini app and the ability to include files from Google Drive, Gemini Notebook, and Google Photos as skill references. The capabilities let people reuse and share grounded instructions across tasks; Google says they are available to Workspace customers and personal-account users, with gradual rollout underway.",
+   "source_url": "https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html",
+   "published_date": "2026-11-16",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "5694cdf5781d",
+   "title": "Google DeepMind expands free Gemini 4 Carbon access to its 10,000-scientist program",
+   "summary": "Google DeepMind highlighted researchers using Gemini 4 Carbon in Antigravity for multistep work across physics, mathematics, and life sciences. It also said its Antigravity program for 10,000 scientists is expanding to include free access to Gemini 4 Carbon, extending the model’s reach in research settings.",
+   "source_url": "https://x.com/GoogleDeepMind/status/2122366992376107167",
+   "published_date": "2026-11-16",
+   "company": "Google DeepMind",
+   "category": "product launch",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/GoogleDeepMind/status/2122366992376107167"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "b5e1ece521f3",
+   "title": "Google reports Gemini API use in agentic threat activity",
+   "summary": "Google Threat Intelligence Group reported investigating activity that used the Gemini API alongside tools from other AI providers. The post also describes safeguards intended to reduce cyber misuse of Gemini 4 Carbon, making the report relevant to the security of Google’s Gemini offerings.",
+   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
+   "published_date": "2026-11-16",
+   "company": "Google",
+   "category": "security",
+   "topic": "google-gemini",
+   "citations": [
+    "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "c7c8448629a5",
+   "title": "Gemini app begins rolling out 66 regional voices",
+   "summary": "Google is rolling out 66 new regional voices in the Gemini app on Android and iOS, including options for English varieties, Hindi, Brazilian Portuguese, Indonesian, and Korean. The selected voice carries across Gemini Live and spoken responses in chat, broadening voice personalization for mobile users.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/",
+   "published_date": "2026-11-16",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "e3c4a48722b1",
+   "title": "Gemini side panel in Apps Script becomes generally available",
+   "summary": "Google made the Gemini side panel in Apps Script generally available, enabling users to create, customize, and troubleshoot scripts using plain language. The feature can help turn routine Workspace tasks into automations, with availability across specified business, enterprise, education, and consumer plans.",
+   "source_url": "https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html",
+   "published_date": "2026-11-16",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html",
+    "http://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "ec9fd4077cce",
+   "title": "Google adds a safety and security report to the Gemini 4 Hydrogen announcement",
+   "summary": "Google updated its Gemini 4 Hydrogen announcement to include a link to the model’s Safety and Security Report, alongside the model card. The page also describes safeguards against misalignment and misuse, making the update a material addition to the model’s published safety documentation.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+   "published_date": "2026-11-16",
+   "company": "Google",
+   "category": "policy/safety",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+   ],
+   "briefing": "2026-11-28"
+  },
   {
    "id": "12b9210cca15",
    "title": "Google Wallet connects to Gemini for personal-finance insights",
@@ -141,20 +707,6 @@
    "topic": "google-gemini",
    "citations": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/"
-   ],
-   "briefing": "2026-11-11"
-  },
-  {
-   "id": "80a567fdb16f",
-   "title": "Gemini 4 Carbon becomes generally available",
-   "summary": "Google made Gemini 4 Carbon generally available, including through the Gemini API in AI Studio for paying developers and enterprises. Google describes Carbon as its strongest model for long-horizon agentic workflows, complex knowledge work, software engineering, scientific reasoning, and cybersecurity capabilities.",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "published_date": "2026-11-10",
-   "company": "Google",
-   "category": "model release",
-   "topic": "google-gemini",
-   "citations": [
-    "https://ai.google.dev/gemini-api/docs/changelog"
    ],
    "briefing": "2026-11-11"
   },

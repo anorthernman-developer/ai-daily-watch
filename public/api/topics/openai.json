@@ -2,8 +2,348 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 39,
+ "count": 63,
  "items": [
+  {
+   "id": "86f63d291a84",
+   "title": "OpenAI corrects GPT-6.2 usage metering after a launch billing error",
+   "summary": "OpenAI said it fixed a launch billing mistake that had incorrectly discounted GPT-6.2 Astra and Sol usage for most users. After the correction, the same work uses more of subscribers’ allowances, with limits reached 40% faster on Astra and 25% faster on Sol than the previous week; OpenAI said it would not charge retroactively for the difference.",
+   "source_url": "https://x.com/thsottiaux/status/2125784147889393806",
+   "published_date": "2026-11-26",
+   "company": "OpenAI",
+   "category": "pricing/licensing",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/thsottiaux/status/2125784147889393806"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "448a7478fb36",
+   "title": "Fujitsu joins OpenAI’s Daybreak Defense Network and launches a security assessment service",
+   "summary": "Fujitsu expanded its collaboration with OpenAI by joining the Daybreak Defense Network, OpenAI’s cyber defense partner program. Fujitsu announced a related vulnerability assessment service using OpenAI Daybreak capabilities, extending the partnership into customer-facing cybersecurity services.",
+   "source_url": "https://global.fujitsu/en-global/pr/news/2026/11/25-01",
+   "published_date": "2026-11-25",
+   "company": "OpenAI and Fujitsu",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://global.fujitsu/en-global/pr/news/2026/11/25-01"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "8c8527ff58b2",
+   "title": "OpenAI reports elevated errors across ChatGPT, ChatGPT Work, and Codex Cloud",
+   "summary": "OpenAI’s status page reported elevated conversation errors affecting ChatGPT, ChatGPT Work, and Codex Cloud on November 25, then marked the incident resolved. The disruption affected several core OpenAI products at once.",
+   "source_url": "https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8",
+   "published_date": "2026-11-25",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "bd7f491f7ee6",
+   "title": "OpenAI reports a Codex GitHub reviews and pull-request disruption",
+   "summary": "OpenAI reported elevated errors affecting Codex GitHub reviews and pull-request merges beginning November 25, and marked the disruption resolved on November 26. The incident interrupted Codex’s automated GitHub workflows.",
+   "source_url": "https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H",
+   "published_date": "2026-11-25",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "ce0bee161855",
+   "title": "OpenAI begins customer testing of Private Inference",
+   "summary": "OpenAI began testing Private Inference, an offering within OpenAI Private Intelligence, with a small group of customers. Sam Altman said the initiative is intended to strengthen privacy protections so frontier AI can be useful for more business work.",
+   "source_url": "https://x.com/sama/status/2125638790593274259",
+   "published_date": "2026-11-25",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/sama/status/2125638790593274259"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "4530af1ba6c2",
+   "title": "OpenAI reports GPT-6 models’ protein-design capabilities in laboratory tests",
+   "summary": "OpenAI published research describing protein-design capabilities in its GPT-6 models, including laboratory tests conducted with research partner Onava. OpenAI reports that proteins based on GPT-6.2 designs showed binding evidence across five targets; the announcement presents this as a proof of concept and notes that specialized models supported parts of the workflow.",
+   "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+   "published_date": "2026-11-24",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "1d0c151fefed",
+   "title": "OpenAI and Cisco launch Shirudo, an open-source Linux security project",
+   "summary": "OpenAI and Cisco introduced Shirudo, an open-source project intended to help protect running Linux systems while operators deploy permanent fixes. The announcement presents it as a collaborative security effort that uses AI agents while leaving people in control of boundaries.",
+   "source_url": "https://openai.com/index/introducing-shirudo",
+   "published_date": "2026-11-23",
+   "company": "OpenAI and Cisco",
+   "category": "security",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/introducing-shirudo",
+    "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "GPT-6.2 begins rolling out in ChatGPT’s chat tab",
+   "summary": "OpenAI began rolling out a GPT-6.2 version optimized for the ChatGPT chat tab to Plus, Pro, Business, and Enterprise users. OpenAI says the models used in Work and Codex are unchanged by this ChatGPT rollout.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-11-23",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "b0ef78d25e98",
+   "title": "OpenAI chief scientist proposes shared AI development limits tied to perplexity",
+   "summary": "OpenAI Chief Scientist Jakub Pachocki proposed that frontier-model developers adopt shared evaluation, red-teaming, and transparency norms, plus common development limits based on perplexity and other measurements. The limits would remain in place until researchers reach a concrete milestone in understanding and monitoring AI behavior; CEO Sam Altman publicly supported the proposal.",
+   "source_url": "https://openai.com/index/perplexity-and-intelligence/",
+   "published_date": "2026-11-22",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/perplexity-and-intelligence/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "3186386788f0",
+   "title": "Codex CLI 0.171.0 enables the TUI workspace by default",
+   "summary": "Codex CLI 0.171.0 enables its TUI workspace by default, with searchable document and image previews plus subagent transcripts alongside the main conversation. The release also adds GPT-6.2 Sol and Astra to model catalogs, with Sol selected by default.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
+   "published_date": "2026-11-20",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/codex/releases/tag/rust-v0.171.0"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "3ea993db7e3c",
+   "title": "OpenAI details safeguards against adversarial model distillation",
+   "summary": "OpenAI detailed layered defenses against attempts to extract protected reasoning and transfer frontier capabilities to less-safeguarded models. It described model and classifier safeguards, API protections, and enforcement against coordinated campaigns; its adaptive black-box tests found extraction success below 1% for each tested attack type against GPT-6.2 Astra with updated safeguards.",
+   "source_url": "https://openai.com/index/combatting-adversarial-distillation",
+   "published_date": "2026-11-20",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/combatting-adversarial-distillation"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "d15c45643214",
+   "title": "Hebbia reports GPT-6 Astra gains in financial research tests",
+   "summary": "OpenAI profiled Hebbia’s financial-research tests of GPT-6 Astra in its Matrix product. The case study describes the model selecting supporting documents and producing structured PowerPoint slides; Hebbia tested a prerelease build on financial-research cases using criteria written or audited by domain experts.",
+   "source_url": "https://openai.com/business/customer-stories/hebbia",
+   "published_date": "2026-11-20",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/business/customer-stories/hebbia"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f4784c304003",
+   "title": "OpenAI introduces MedChemBench for medicinal-chemistry AI",
+   "summary": "OpenAI introduced MedChemBench, a benchmark for evaluating whether AI models can interpret molecular structures, reason from experimental findings, and select compounds in medicinal-chemistry research. The company cautions that the results do not establish that models can discover new drugs or improve laboratory decisions.",
+   "source_url": "https://openai.com/index/introducing-medchembench",
+   "published_date": "2026-11-20",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/introducing-medchembench"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "1a2dbe383263",
+   "title": "OpenAI details its Codex-powered Performance Factory for ChatGPT reliability",
+   "summary": "OpenAI described an internal Performance Factory that coordinates Codex-powered agents to investigate ChatGPT performance regressions, propose fixes for engineers to review, and check whether fixes work in production. OpenAI Developers said its workflow tracked more than 1,700 investigations and identified root causes in over 600 cases.",
+   "source_url": "https://x.com/OpenAIDevs/status/2123471880292299171",
+   "published_date": "2026-11-19",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAIDevs/status/2123471880292299171"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "8df210d9ed18",
+   "title": "GPT-Live-1.1 becomes available in the OpenAI API",
+   "summary": "OpenAI made GPT-Live-1.1 available in its API, reporting more consistent accents across languages and more reliable task completion. The release also adds a standby option intended to lower costs during idle periods.",
+   "source_url": "https://x.com/OpenAIDevs/status/2123506733524136446",
+   "published_date": "2026-11-19",
+   "company": "OpenAI",
+   "category": "model release",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAIDevs/status/2123506733524136446"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "6cab9c8cd383",
+   "title": "OpenAI and Le Groupe Figaro partner to bring journalism to ChatGPT",
+   "summary": "OpenAI and Le Groupe Figaro announced a partnership to make Le Figaro’s current and archived reporting discoverable in ChatGPT through summaries and excerpts linking to the original stories. Le Figaro also plans to introduce ChatGPT Enterprise across various teams, extending the agreement beyond content discovery.",
+   "source_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+   "published_date": "2026-11-18",
+   "company": "OpenAI",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "73843e71864b",
+   "title": "ChatGPT adds Live Dictation with real-time transcription",
+   "summary": "ChatGPT’s Live Dictation now displays speech as text while users are talking, rather than making them wait for transcription to finish. An OpenAI voice-team member also said the update removes the previous 10-minute dictation limit.",
+   "source_url": "https://x.com/ChatGPT/status/2123114715257946334",
+   "published_date": "2026-11-18",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/ChatGPT/status/2123114715257946334",
+    "https://9to5mac.com/2026/11/18/chatgpt-app-gains-enhanced-live-dictation-streaming-without-10-minute-limit/",
+    "https://x.com/athyuttamre/status/2123117316930224352"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "4f470fad9183",
+   "title": "OpenAI adds discounted background-completion windows to the Responses API",
+   "summary": "OpenAI’s Responses API public beta added two-hour and eight-hour background-completion windows. The changelog states that token rates are 30% below Standard for the two-hour window and 40% below Standard for the eight-hour window, offering lower-cost options for tasks that can run asynchronously.",
+   "source_url": "https://developers.openai.com/api/docs/changelog/",
+   "published_date": "2026-11-17",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://developers.openai.com/api/docs/changelog/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "590cb0b9c5dd",
+   "title": "OpenAI expands AI cybersecurity work with NATO and allied governments",
+   "summary": "OpenAI announced that it is working with NATO’s Communications and Information Agency to provide NATO institutions access to advanced cybersecurity models for protecting Allied networks. The post also describes support for allied governments’ defensive cybersecurity work, including Ukraine, as part of OpenAI’s Daybreak efforts.",
+   "source_url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+   "published_date": "2026-11-17",
+   "company": "OpenAI",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "fa2b308d4ed0",
+   "title": "OpenAI launches partnership with the Government of Chile",
+   "summary": "OpenAI announced a partnership with the Government of Chile, led by its Ministry of Science, Technology, Knowledge and Innovation, to support responsible AI use in public administration, develop civil servants’ AI skills, and help local startups. The partners say they will explore training, technical guidance, and other activities, with specific plans to be agreed separately.",
+   "source_url": "https://openai.com/index/introducing-openai-for-chile/",
+   "published_date": "2026-11-17",
+   "company": "OpenAI",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/introducing-openai-for-chile/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "6531ea1e9bc3",
+   "title": "OpenAI and The King’s Trust launch £1m AI-skills partnership",
+   "summary": "OpenAI and The King’s Trust launched a £1 million partnership to help up to 25,000 young people in the UK build practical AI skills for work over the next 18 months. The program prioritizes young people not in education, employment, or training and is intended to support routes into education and employment.",
+   "source_url": "https://openai.com/index/the-kings-trust-and-openai/",
+   "published_date": "2026-11-16",
+   "company": "OpenAI",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/the-kings-trust-and-openai/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "ea9854719a88",
+   "title": "ChatGPT for Healthcare adds clinical-search improvements and 20+ plugins",
+   "summary": "OpenAI announced improved trusted clinical search and more than 20 healthcare plugins for ChatGPT for Healthcare, bringing clinical evidence and tools from healthcare software into a single conversation. The plugins support workflows such as reviewing records, coordinating outreach, and checking insurance eligibility; the announcement says they are available to ChatGPT for Healthcare customers.",
+   "source_url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/",
+   "published_date": "2026-11-16",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f9f203e06799",
+   "title": "OpenAI expands computer-use agents for healthcare workflows",
+   "summary": "OpenAI announced computer-use agents designed to navigate existing healthcare software and perform multi-step clinical and administrative workflows. OpenAI says healthcare teams, developers, and clinicians can access the capabilities through its API, ChatGPT for Healthcare, and ChatGPT for Clinicians, with examples including document handling and referrals.",
+   "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
+   "published_date": "2026-11-16",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/advancing-computer-use-for-healthcare-teams/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "fc90feb29356",
+   "title": "OpenAI partners with LVMH’s Media Division on journalism and ChatGPT",
+   "summary": "OpenAI and LVMH Group’s Media Division announced a strategic partnership to use AI across the division’s publications and make its journalism more accessible through ChatGPT. The agreement includes deploying OpenAI tools and ChatGPT Enterprise for teams, while relevant ChatGPT responses can surface publication excerpts, summaries, sources, and links.",
+   "source_url": "https://openai.com/index/lvmh-media-division-partnership/",
+   "published_date": "2026-11-16",
+   "company": "OpenAI",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/lvmh-media-division-partnership/"
+   ],
+   "briefing": "2026-11-28"
+  },
   {
    "id": "91992ed9f82d",
    "title": "Codex CLI 0.169.0 adds side-chat tabs and custom model providers",

@@ -2,8 +2,181 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 23,
+ "count": 34,
  "items": [
+  {
+   "id": "9cf662ac4638",
+   "title": "Microsoft confirms redesigned Windows Search will support vertical taskbars",
+   "summary": "Microsoft confirmed that the redesigned Windows 11 Search experience will support additional taskbar positions, including vertical taskbars, beyond the standard bottom layout. This extends the placement options for the new Search experience; Windows Central reported the confirmation on November 24.",
+   "source_url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-will-bring-the-new-windows-11-search-to-vertical-taskbars",
+   "published_date": "2026-11-24",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://www.windowscentral.com/microsoft",
+    "https://www.windowscentral.com/microsoft/windows-11/microsoft-will-bring-the-new-windows-11-search-to-vertical-taskbars"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "3e0b0c7a4141",
+   "title": "Intune updates web-based enrollment for personal iOS and iPadOS devices",
+   "summary": "Microsoft highlighted the updated web-based device enrollment experience as the recommended enrollment method for personal iOS and iPadOS BYOD scenarios in Intune. The post says the updated experience makes the enrollment path clearer from start to finish.",
+   "source_url": "https://techcommunity.microsoft.com/blog/intunecustomersuccess/use-web-based-device-enrollment-for-byod-enrollment-on-iosipados/4576027",
+   "published_date": "2026-11-23",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/intunecustomersuccess/use-web-based-device-enrollment-for-byod-enrollment-on-iosipados/4576027"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "2ac449cfe0bf",
+   "title": "Windows ML Experimental release adds an MLIR-based DX CGC backend",
+   "summary": "Microsoft released Windows ML 2.9.42 Experimental, beginning support for an MLIR-based backend using the DirectX Compute Graph Compiler (DX CGC). The change expands Windows-native local AI inference capabilities and is relevant to developers building AI workloads for Windows PCs.",
+   "source_url": "https://devblogs.microsoft.com/foundry-on-windows/winml-cgc/",
+   "published_date": "2026-11-20",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry-on-windows/winml-cgc/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "97ba7657c11d",
+   "title": "Microsoft releases new Windows 11 Insider builds, including build 26340.10032",
+   "summary": "Microsoft released new Windows 11 Insider Preview builds for the Beta and Experimental channels. Experimental build 26340.10032 adds a People widget and improves Bluetooth LE Audio so supported devices can maintain full-range stereo playback while their microphone is active.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/",
+   "published_date": "2026-11-20",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/",
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental/preview-build-26340-10032"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "3a6bcf25cc05",
+   "title": "Microsoft brings Aion Instruct to Edge and opens Prompt API origin trial",
+   "summary": "Microsoft made Aion Instruct generally available as Edge’s built-in small language model, replacing Phi-4-mini, and opened an origin trial for the Prompt API; an experimental Decisions API is also in developer preview. The post says Aion is coming to Windows later in 2026, laying groundwork for on-device AI experiences across Windows and Copilot+ PCs.",
+   "source_url": "https://blogs.windows.com/msedgedev/2026/11/19/hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-microsoft-edge/",
+   "published_date": "2026-11-19",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/msedgedev/2026/11/19/hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-microsoft-edge/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "bbdbcb826815",
+   "title": "Microsoft releases Windows 11 KB5132057 preview update for 25H2 and 26H2",
+   "summary": "Microsoft released KB5132057, a non-security preview update for Windows 11 25H2 and 26H2, with a gradual rollout of new features and quality improvements. Highlights include an option for Windows Hello facial recognition to brighten the screen in dim conditions and a Magnifier keyboard shortcut; Microsoft also says the second-half December preview update will be skipped.",
+   "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update",
+   "published_date": "2026-11-19",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update",
+    "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "7f6d4c242304",
+   "title": "Intune details improvements to speed device management",
+   "summary": "Microsoft described Intune improvements aimed at reducing delays in enrollment, app and policy delivery, device sync, reporting, and app-inventory updates. Among the changes, completing Windows Autopilot device preparation prompts an immediate check for remaining required app assignments, helping devices receive their assigned apps sooner.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoftintuneblog/intune%E2%80%99s-journey-to-faster-device-management/4574234",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoftintuneblog/intune%E2%80%99s-journey-to-faster-device-management/4574234"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "f758e443dbd2",
+   "title": "Microsoft expands automatic Windows 11 26H2 rollout to eligible unmanaged devices",
+   "summary": "Microsoft began gradually expanding automatic Windows 11 version 26H2 delivery on November 18, starting with eligible Windows 11 24H2 and 25H2 devices that are not managed by IT. This removes the need for those users to manually check for or initiate the update, although availability depends on Windows Update settings and the phased rollout.",
+   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+   "published_date": "2026-11-18",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "06fb32c0c31b",
+   "title": "Intune previews a more transparent Windows Autopilot device-preparation experience",
+   "summary": "Microsoft announced a more transparent Windows Autopilot device-preparation experience in limited public preview. The Intune Ignite post also covers preview capabilities for device-level app inventory, software compliance policies, and vulnerability remediation.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-at-ignite/4570003",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-at-ignite/4570003"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "13ece7e9c240",
+   "title": "Windows endpoint security platform reaches general availability on Windows 11",
+   "summary": "Microsoft announced general availability of the Windows endpoint security platform on Windows 11, giving security partners a way to deliver protections while reducing reliance on kernel-mode components. The initial release supports monitoring and blocking activities across several system areas and includes recovery mechanisms for certain startup problems.",
+   "source_url": "https://techcommunity.microsoft.com/blog/Windows-ITPro-blog/whats-next-windows-endpoint-security-platform-and-driver-quality/4572663",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/Windows-ITPro-blog/whats-next-windows-endpoint-security-platform-and-driver-quality/4572663"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "292f704b3c29",
+   "title": "Intune service release 2611 adds Windows maintenance windows and endpoint-management updates",
+   "summary": "Intune service release 2611 adds maintenance windows to schedule Windows operating-system and driver update activity, including a configurable start time, duration, and repeat schedule. It also adds configurable custom-compliance evaluation intervals for Windows and macOS and expands Windows Autopatch reporting with remediation guidance and configuration guardrails.",
+   "source_url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+   "published_date": "2026-11-16",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/intune/whats-new/"
+   ],
+   "briefing": "2026-11-28"
+  },
+  {
+   "id": "71361c244452",
+   "title": "Windows 11 Insider builds add FIDO2 passkey management and Intune Remote Lock",
+   "summary": "Microsoft released Windows 11 Insider Preview builds 26320.10003 (Beta) and 26340.10013 (Experimental). The Experimental build adds individual FIDO2 passkey management and Intune Remote Lock without wiping a device; the Beta build lets standard users on managed devices set a BitLocker preboot PIN.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/11/16/announcing-new-builds-for-16-november-2026/",
+   "published_date": "2026-11-16",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/11/16/announcing-new-builds-for-16-november-2026/",
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental/preview-build-26340-10013",
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/beta/preview-build-26320-10003"
+   ],
+   "briefing": "2026-11-28"
+  },
   {
    "id": "3e36a801491a",
    "title": "Microsoft releases an out-of-band update for Windows licensing and activation errors",
@@ -61,20 +234,6 @@
     "https://learn.microsoft.com/en-us/windows-insider/release-notes/release-preview-26h1/build-28000-3612"
    ],
    "briefing": "2026-11-15"
-  },
-  {
-   "id": "f758e443dbd2",
-   "title": "Microsoft confirms Windows updates can leave SQL Server linked-server connections open",
-   "summary": "Microsoft confirmed that Windows updates released October 13, 2026, and later can leave some SQL Server linked-server connections open after queries finish. The connections can accumulate and degrade performance over time; Microsoft says an out-of-band update is planned.",
-   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
-   "published_date": "2026-11-12",
-   "company": "Microsoft",
-   "category": "other",
-   "topic": "windows-autopilot-intune",
-   "citations": [
-    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
-   ],
-   "briefing": "2026-11-14"
   },
   {
    "id": "8d70322a9a76",
