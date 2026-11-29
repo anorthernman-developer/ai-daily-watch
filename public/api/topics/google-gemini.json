@@ -5,6 +5,21 @@
  "count": 77,
  "items": [
   {
+   "id": "d7861e62ecc7",
+   "title": "Google fixes a Gemini-related high RAM usage issue in Chrome",
+   "summary": "9to5Google reported that Google fixed an issue causing excessive RAM use for Gemini users in Chrome. The report describes a software fix affecting the Gemini experience in the browser.",
+   "source_url": "https://9to5google.com/2026/11/27/google-gemini-chrome-ram-usage-error/",
+   "published_date": "2026-11-27",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://9to5google.com/",
+    "https://9to5google.com/2026/11/27/google-gemini-chrome-ram-usage-error/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
    "id": "8b6f8f177a36",
    "title": "Google resets Gemini quotas for all Antigravity users",
    "summary": "Google announced a Thanksgiving reset of Gemini quotas for all Antigravity users. The reset restored usage access across the user base, making it a notable change to availability for developers using Gemini through Antigravity.",
@@ -355,21 +370,6 @@
    "citations": [
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
     "https://x.com/GoogleDeepMind/status/2123117733709586849"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "e2b6407cfa68",
-   "title": "Google introduces Gemini 4 Neon for complex coding, knowledge work, and science",
-   "summary": "Google introduced Gemini 4 Neon, a model aimed at complex software engineering, knowledge work, and science workflows, with an emphasis on fast end-to-end task completion. It began rolling out through the Gemini API and Google AI Studio, Gemini for business, Antigravity, and the Gemini app, with access varying by product and subscription.",
-   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-   "published_date": "2026-11-18",
-   "company": "Google",
-   "category": "model release",
-   "topic": "google-gemini",
-   "citations": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-    "https://x.com/GoogleAIStudio/status/2123178116604416115"
    ],
    "briefing": "2026-11-28"
   },

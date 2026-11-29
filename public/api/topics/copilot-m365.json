@@ -2,7 +2,7 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 41,
+ "count": 39,
  "items": [
   {
    "id": "ecb6b240f866",
@@ -191,20 +191,6 @@
    "briefing": "2026-11-28"
   },
   {
-   "id": "75d731838bfc",
-   "title": "Microsoft outlines new Teams capabilities for building digital teammates",
-   "summary": "Microsoft described new Teams capabilities intended to let agents participate more fully in chats, channels, and meetings. The announced capabilities include agent identity, separate conversational context, visible progress on multistep work, and interactive experiences, extending the Microsoft 365 Copilot agent ecosystem for developers.",
-   "source_url": "https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/",
-   "published_date": "2026-11-17",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "copilot-m365",
-   "citations": [
-    "https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
    "id": "92053f271a8a",
    "title": "Microsoft introduces Home as the starting place for work in the Copilot app",
    "summary": "Microsoft positioned Home as the unified starting point for Copilot work, bringing Chat and Cowork together and making Word, Excel, and PowerPoint file creation and collaboration available inside the Copilot app. Workspaces is available in Frontier, while Autopilot is rolling out there, extending Home from a place to chat into a hub for ongoing and delegated work.",
@@ -215,20 +201,6 @@
    "topic": "copilot-m365",
    "citations": [
     "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/home-your-starting-place-for-work-in-the-microsoft-copilot-app/4573945"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "fe7dfa336613",
-   "title": "Microsoft announces local Copilot context, actions, and models for Copilot+ PCs",
-   "summary": "Microsoft said Copilot+ PCs will gain local context, local actions, and local models. The announced examples include permission-based use of information about open files and apps, natural-language file operations, read-only PC diagnostics, and running suitable tasks on-device rather than in the cloud; the features are coming soon, not yet described as generally available.",
-   "source_url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
-   "published_date": "2026-11-17",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "copilot-m365",
-   "citations": [
-    "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/"
    ],
    "briefing": "2026-11-28"
   },

@@ -2,8 +2,37 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 126,
+ "count": 128,
  "items": [
+  {
+   "id": "c8ba592271d9",
+   "title": "GitHub Copilot CLI 1.0.117 adds sandbox trust and custom-agent tool controls",
+   "summary": "GitHub published Copilot CLI 1.0.117 on November 27, adding a setting to trust custom CA certificates for sandboxed commands that pass through TLS-intercepting proxies. The release also lets custom agents explicitly opt in to tools, giving users more control over sandbox connectivity and agent capabilities.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.117",
+   "published_date": "2026-11-27",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases",
+    "https://www.gradually.ai/en/changelogs/github-copilot-cli/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "75d731838bfc",
+   "title": "Microsoft announces new Teams capabilities for building digital teammates",
+   "summary": "Microsoft announced seven Teams developer capabilities for agents, including agent identities, threaded replies, visible plans and steps, streaming responses, richer Markdown, interactive HTML widgets, and socket mode for local testing. Several are in public preview, while streaming and extended Markdown are available now; preview socket mode removes the need for a public endpoint during development and testing, but production agents still require HTTPS endpoints.",
+   "source_url": "https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/"
+   ],
+   "briefing": "2026-11-29"
+  },
   {
    "id": "c293c2d7f4ea",
    "title": "GitHub schedules Copilot Day for December 15",

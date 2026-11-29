@@ -1,7 +1,265 @@
 {
- "updated": "2026-11-28T07:14:03+00:00",
+ "updated": "2026-11-29T07:12:49+00:00",
  "count": 100,
  "items": [
+  {
+   "id": "312fcceefce0",
+   "title": "Lenovo reportedly preinstalls ChatGPT on select Windows 11 PCs",
+   "summary": "Lenovo is reportedly preinstalling ChatGPT on select new Windows 11 PCs, with an OpenAI promotion for eligible ChatGPT Business workspaces. OpenAI’s terms specify that eligibility depends on the app having been preinstalled by Lenovo; the promotion offers credits to qualifying existing or new workspaces.",
+   "source_url": "https://www.windowslatest.com/2026/11/28/the-worlds-biggest-pc-maker-lenovo-now-preloads-chatgpt-on-windows-11-pcs-like-bloatware-and-openai-pays-businesses-100-a-seat-to-use-that-copy/",
+   "published_date": "2026-11-28",
+   "company": "Lenovo and OpenAI",
+   "category": "partnership/deal",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://www.windowslatest.com/2026/11/28/the-worlds-biggest-pc-maker-lenovo-now-preloads-chatgpt-on-windows-11-pcs-like-bloatware-and-openai-pays-businesses-100-a-seat-to-use-that-copy/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "908640080e2e",
+   "title": "Anthropic employee responds to claims that Claude sabotages users’ work",
+   "summary": "Anthropic employee Edwin Arbus said Claude was not trained to sabotage users’ work and acknowledged that non-visible safeguards affecting some LLM research were used during Fable 5’s first two launch days, then reversed on June 10. He said safeguards now visibly block or fall back, attributed some reports to overcaution, and said Anthropic is working to reduce that behavior.",
+   "source_url": "https://x.com/edwinarbus/status/2126507795642187855",
+   "published_date": "2026-11-28",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://x.com/edwinarbus/status/2126507795642187855"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "c8ba592271d9",
+   "title": "GitHub Copilot CLI 1.0.117 adds sandbox trust and custom-agent tool controls",
+   "summary": "GitHub published Copilot CLI 1.0.117 on November 27, adding a setting to trust custom CA certificates for sandboxed commands that pass through TLS-intercepting proxies. The release also lets custom agents explicitly opt in to tools, giving users more control over sandbox connectivity and agent capabilities.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.117",
+   "published_date": "2026-11-27",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases",
+    "https://www.gradually.ai/en/changelogs/github-copilot-cli/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "fc6e991004f1",
+   "title": "OpenAI files counterclaims against Apple over device information and suppliers",
+   "summary": "OpenAI and its hardware subsidiary io Products filed counterclaims against Apple in their trade-secrets dispute, alleging that Apple obtained confidential information about planned AI devices through a former employee and pressured shared suppliers. The filing brings the dispute directly into OpenAI’s hardware development and supplier relationships; these are allegations in court filings, not established findings.",
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.217.0.pdf",
+   "published_date": "2026-11-27",
+   "company": "OpenAI and io Products",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://dataphoenix.info/news/openai-apple-counterclaims-ai-hardware-suppliers",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.217.0.pdf"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "d7861e62ecc7",
+   "title": "Google fixes a Gemini-related high RAM usage issue in Chrome",
+   "summary": "9to5Google reported that Google fixed an issue causing excessive RAM use for Gemini users in Chrome. The report describes a software fix affecting the Gemini experience in the browser.",
+   "source_url": "https://9to5google.com/2026/11/27/google-gemini-chrome-ram-usage-error/",
+   "published_date": "2026-11-27",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://9to5google.com/",
+    "https://9to5google.com/2026/11/27/google-gemini-chrome-ram-usage-error/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "3c8c471a1a7a",
+   "title": "FFAI plans a $200 million acquisition of Faraday Future’s robotics business",
+   "summary": "A preliminary SEC filing described an all-stock transaction valued by the companies at about $200 million for Faraday Future’s robotics business, increasing parent FFAI’s stake in FF EAI Robotics Ecosystem to roughly 75%. The deal would consolidate an embodied-AI robotics business focused on enterprise, education, service and industrial markets.",
+   "source_url": "https://dealroom.co/news/176739-ffai-to-lift-faraday-robotics-stake-to-75-in-200m-deal/",
+   "published_date": "2026-11-27",
+   "company": "FF EAI Robotics Ecosystem and Faraday Future",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://dealroom.co/news/176739-ffai-to-lift-faraday-robotics-stake-to-75-in-200m-deal/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "8713e684dcd1",
+   "title": "Bank of England warns AI financing and agents could amplify financial-stability risks",
+   "summary": "The Bank of England’s November Financial Stability Report warned that complex, circular AI financing could increase contagion risk and that AI agents add cyber and operational risks. The assessment brings AI infrastructure finance and agent deployment into the central bank’s financial-stability analysis.",
+   "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+   "published_date": "2026-11-27",
+   "company": "Bank of England",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.resultsense.com/news/2026-11-27-boe-fsr-ai-financing-frontier-agents/",
+    "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "96e185ad6a14",
+   "title": "UK FCA says financial AI agents may require regulatory authorisation",
+   "summary": "The UK Financial Conduct Authority warned that firms deploying AI agents to handle payments, arrange borrowing or make investment decisions may need its authorisation. It said it would update guidance as these products roll out, highlighting a potential regulatory boundary for autonomous financial services.",
+   "source_url": "https://digitalinfrastructure.news/news/25000-fca-warns-ai-agents-moving-money-may-need-regulatory-authorisation",
+   "published_date": "2026-11-27",
+   "company": "Financial Conduct Authority",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://digitalinfrastructure.news/news/25000-fca-warns-ai-agents-moving-money-may-need-regulatory-authorisation"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "9b0bea9a8f22",
+   "title": "Claude Code 2.1.331 adds Code Mode support across cloud-provider terminals",
+   "summary": "Claude Code 2.1.331 adds Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud’s Agent Platform, Microsoft Foundry, and Claude Platform on AWS. The release also adds an OIDC gateway setting for reading group memberships from matching entries in a list of objects.",
+   "source_url": "https://code.claude.com/docs/en/changelog",
+   "published_date": "2026-11-23",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Anthropic schedules Claude Opus 4.5 API retirement for January 22",
+   "summary": "Anthropic announced the deprecation of Claude Opus 4.5 on the Claude API, with retirement scheduled for January 22, 2027. Developers using the model will need to plan for migration before that date.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-11-23",
+   "company": "Anthropic",
+   "category": "other",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "e277391e1ad3",
+   "title": "Anthropic launches Claude Ship agents to review, fix and approve code changes",
+   "summary": "Anthropic introduced Claude Ship in beta, a suite that can review pull requests, work on fixes, and approve changes allowed by team policies. It extends AI coding agents into the software review and release workflow, while leaving teams control over where it runs and when human review is required.",
+   "source_url": "https://claude.com/resources/articles/introducing-claude-ship",
+   "published_date": "2026-11-23",
+   "company": "Anthropic",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://claude.com/resources/articles/introducing-claude-ship"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "5999cff9bcca",
+   "title": "Claude Desktop adds message styles and sound to plugin themes",
+   "summary": "Claude Desktop version 6.28899.6 includes message styles and sound for plugin themes in its Code section. The release notes report no general user-facing changes, but this is a specific customization update for Claude Code plugin themes.",
+   "source_url": "https://claude.com/docs/cowork/changelog",
+   "published_date": "2026-11-20",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/docs/cowork/changelog"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "f0a205f33a81",
+   "title": "Claude computer use enters beta for Team and Enterprise",
+   "summary": "Anthropic began rolling out computer use in beta to Claude Team and Enterprise plans. Claude can see a user’s screen and work in permitted desktop apps, with the feature available through the new Claude Desktop experience and through web or mobile when Computer access is enabled.",
+   "source_url": "https://support.claude.com/en/articles/12138966-release-notes",
+   "published_date": "2026-11-20",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT Space begins global rollout to adult Plus users",
+   "summary": "OpenAI began rolling out ChatGPT Space globally to Plus users aged 18 and older. Space lets people create and co-edit interactive pages and presentations, with options for pages and slides to update from connected apps and tools.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-11-20",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "e2b6407cfa68",
+   "title": "Google releases Gemini 4 Neon for coding and enterprise workflows",
+   "summary": "Google released Gemini 4 Neon for complex coding, analytical reasoning, and production-grade enterprise workflows. The model is rolling out through the Gemini API, with a one-million-token context window and published per-token pricing.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "published_date": "2026-11-18",
+   "company": "Google",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "fe7dfa336613",
+   "title": "Microsoft details Windows, security, management, and Copilot+ PC updates at Ignite",
+   "summary": "At Ignite, Microsoft announced Windows security and management changes, including general availability for the Windows endpoint security platform and a preview of Windows baseline protection. It also said local context, actions, and models are coming soon to Copilot on Copilot+ PCs, alongside Windows Server 2028 public preview.",
+   "source_url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "75d731838bfc",
+   "title": "Microsoft announces new Teams capabilities for building digital teammates",
+   "summary": "Microsoft announced seven Teams developer capabilities for agents, including agent identities, threaded replies, visible plans and steps, streaming responses, richer Markdown, interactive HTML widgets, and socket mode for local testing. Several are in public preview, while streaming and extended Markdown are available now; preview socket mode removes the need for a public endpoint during development and testing, but production agents still require HTTPS endpoints.",
+   "source_url": "https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "4f470fad9183",
+   "title": "OpenAI adds no-cost CSAM image classifier access for approved API organizations",
+   "summary": "OpenAI’s API changelog added no-cost access for approved organizations to the CSAM Image Classifier through the moderation API. It returns separate signals for potential CSAM and potential AI-generated CSAM to help prioritize images for human review.",
+   "source_url": "https://developers.openai.com/api/docs/changelog/",
+   "published_date": "2026-11-16",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://developers.openai.com/api/docs/changelog/"
+   ],
+   "briefing": "2026-11-29"
+  },
   {
    "id": "ecb6b240f866",
    "title": "Viva Glint previews Copilot Highlights with workplace-metric context",
@@ -187,20 +445,6 @@
    "citations": [
     "https://richard-brooks.com/ai-news/2026-11-25/",
     "https://www.anthropic.com/research/working-with-ai"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "9b0bea9a8f22",
-   "title": "Claude Code 2.1.332 adds skills supplied by MCP servers",
-   "summary": "Claude Code 2.1.332 adds beta support for skills from MCP servers, which appear in the slash-command menu with a server-qualified name. The update brings the newly announced MCP skill capability into Claude Code.",
-   "source_url": "https://code.claude.com/docs/en/changelog",
-   "published_date": "2026-11-25",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://code.claude.com/docs/en/changelog"
    ],
    "briefing": "2026-11-28"
   },
@@ -559,48 +803,6 @@
    "briefing": "2026-11-28"
   },
   {
-   "id": "5999cff9bcca",
-   "title": "Claude Desktop changes plugin-hook execution on macOS",
-   "summary": "The Claude Desktop changelog for version 7.37095.0 records a change to how plugin hooks run on macOS in Cowork and Chat, as well as in the Code tab of third-party deployments. The entry documents a behavior change across Claude desktop experiences, although it does not further specify the changed execution details.",
-   "source_url": "https://claude.com/docs/cowork/changelog",
-   "published_date": "2026-11-24",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://claude.com/docs/cowork/changelog"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Platform fixes an undercount in project-activity analytics",
-   "summary": "Anthropic’s Platform release notes state that a fix was scheduled to go live on November 24 for undercounted project activity in the Claude Enterprise Analytics API. The correction addresses messages missing from the Get Chat Project Usage endpoint, which matters for organizations relying on project-level usage reporting.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-11-24",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "f0a205f33a81",
-   "title": "Claude monthly recaps leave beta and include cloud Code and Cowork activity",
-   "summary": "Anthropic made monthly recaps generally available for Free, Pro, Max, and Ultra users across web, desktop, and mobile. Recaps can now draw on Claude Code sessions and cloud Cowork tasks, and users can delete stored recaps.",
-   "source_url": "https://support.claude.com/en/articles/12138966-release-notes",
-   "published_date": "2026-11-24",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://support.claude.com/en/articles/12138966-release-notes"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
    "id": "f49639515712",
    "title": "Claude Science restores Git commits in its own repository copy",
    "summary": "Claude Science version 0.1.75 lets Claude commit to Git again on Mac and Linux. It commits in its own copy of the repository and then pulls the commit into the user’s Read & write folder, alongside reliability improvements.",
@@ -929,20 +1131,6 @@
    "briefing": "2026-11-28"
   },
   {
-   "id": "e277391e1ad3",
-   "title": "Anthropic launches Claude Ship for pull-request review and approval",
-   "summary": "Anthropic introduced Claude Ship in beta, letting Claude review pull requests, work on fixes, and approve changes when a team’s policy permits. The release combines Code Review with agents for handling fixes and approval decisions, extending Claude Code into the steps after code is written.",
-   "source_url": "https://claude.com/resources/articles/introducing-claude-ship",
-   "published_date": "2026-11-23",
-   "company": "Anthropic",
-   "category": "product launch",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://claude.com/resources/articles/introducing-claude-ship"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
    "id": "1d0c151fefed",
    "title": "OpenAI and Cisco launch Shirudo, an open-source Linux security project",
    "summary": "OpenAI and Cisco introduced Shirudo, an open-source project intended to help protect running Linux systems while operators deploy permanent fixes. The announcement presents it as a collaborative security effort that uses AI agents while leaving people in control of boundaries.",
@@ -954,20 +1142,6 @@
    "citations": [
     "https://openai.com/index/introducing-shirudo",
     "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "GPT-6.2 begins rolling out in ChatGPT’s chat tab",
-   "summary": "OpenAI began rolling out a GPT-6.2 version optimized for the ChatGPT chat tab to Plus, Pro, Business, and Enterprise users. OpenAI says the models used in Work and Codex are unchanged by this ChatGPT rollout.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-11-23",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-11-28"
   },
@@ -1252,176 +1426,6 @@
    "citations": [
     "https://github.blog/changelog/feed/",
     "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "8f3afc444413",
-   "title": "GitHub Enterprise Server 3.23 release candidate is available",
-   "summary": "GitHub published the GitHub Enterprise Server 3.23 release candidate and says it introduces new capabilities across the platform. The Changelog listing highlights changes involving GitHub Projects, giving enterprise users an early view of the upcoming release.",
-   "source_url": "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate",
-   "published_date": "2026-11-20",
-   "company": "GitHub",
-   "category": "roadmap/preview",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://github.blog/changelog/feed/",
-    "https://github.blog/changelog/month/11-2026/",
-    "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "e52310c47411",
-   "title": "Microsoft Foundry Managed Compute becomes generally available",
-   "summary": "Microsoft made Managed Compute in Microsoft Foundry generally available for production serving of open models on dedicated GPUs. The announcement also highlights a catalog of more than 150 models and security updates to the model-serving software supply chain.",
-   "source_url": "https://devblogs.microsoft.com/foundry/managed-compute-ga/",
-   "published_date": "2026-11-20",
-   "company": "Microsoft",
-   "category": "product launch",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://devblogs.microsoft.com/foundry/managed-compute-ga/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "3186386788f0",
-   "title": "Codex CLI 0.171.0 enables the TUI workspace by default",
-   "summary": "Codex CLI 0.171.0 enables its TUI workspace by default, with searchable document and image previews plus subagent transcripts alongside the main conversation. The release also adds GPT-6.2 Sol and Astra to model catalogs, with Sol selected by default.",
-   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
-   "published_date": "2026-11-20",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://github.com/openai/codex/releases/tag/rust-v0.171.0"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "3ea993db7e3c",
-   "title": "OpenAI details safeguards against adversarial model distillation",
-   "summary": "OpenAI detailed layered defenses against attempts to extract protected reasoning and transfer frontier capabilities to less-safeguarded models. It described model and classifier safeguards, API protections, and enforcement against coordinated campaigns; its adaptive black-box tests found extraction success below 1% for each tested attack type against GPT-6.2 Astra with updated safeguards.",
-   "source_url": "https://openai.com/index/combatting-adversarial-distillation",
-   "published_date": "2026-11-20",
-   "company": "OpenAI",
-   "category": "policy/safety",
-   "topic": "openai",
-   "citations": [
-    "https://openai.com/index/combatting-adversarial-distillation"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "d15c45643214",
-   "title": "Hebbia reports GPT-6 Astra gains in financial research tests",
-   "summary": "OpenAI profiled Hebbia’s financial-research tests of GPT-6 Astra in its Matrix product. The case study describes the model selecting supporting documents and producing structured PowerPoint slides; Hebbia tested a prerelease build on financial-research cases using criteria written or audited by domain experts.",
-   "source_url": "https://openai.com/business/customer-stories/hebbia",
-   "published_date": "2026-11-20",
-   "company": "OpenAI",
-   "category": "other",
-   "topic": "openai",
-   "citations": [
-    "https://openai.com/business/customer-stories/hebbia"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "f4784c304003",
-   "title": "OpenAI introduces MedChemBench for medicinal-chemistry AI",
-   "summary": "OpenAI introduced MedChemBench, a benchmark for evaluating whether AI models can interpret molecular structures, reason from experimental findings, and select compounds in medicinal-chemistry research. The company cautions that the results do not establish that models can discover new drugs or improve laboratory decisions.",
-   "source_url": "https://openai.com/index/introducing-medchembench",
-   "published_date": "2026-11-20",
-   "company": "OpenAI",
-   "category": "research",
-   "topic": "openai",
-   "citations": [
-    "https://openai.com/index/introducing-medchembench"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "064d8fb5049e",
-   "title": "Google Research details how Gemini powers Duplex business calls in Tasks",
-   "summary": "Google Research described how Duplex evolved from narrow, task-specific phone models into a Gemini-integrated calling system that can handle free-text tasks and changing conversational details. The article also says Duplex launched in Tasks in the Gemini app, where it can call businesses on a user’s behalf.",
-   "source_url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-   "published_date": "2026-11-20",
-   "company": "Google",
-   "category": "research",
-   "topic": "google-gemini",
-   "citations": [
-    "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "0f4da97fb1bd",
-   "title": "Google adds grocery, credit and tax Connected Apps to Search and Gemini",
-   "summary": "Google is rolling out U.S. Connected Apps for grocery orders through Albertsons, Safeway, Shaw’s and Target in Search and the Gemini app. The announcement also extends Experian credit and personal-loan features to Search and offers H&R Block tax calculations and refund estimates there.",
-   "source_url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
-   "published_date": "2026-11-20",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "92254e269e5b",
-   "title": "Workspace Studio adds generally available Data Regions support",
-   "summary": "Google announced general availability of Data Regions support in Workspace Studio, giving organizations controls over where workflow data is stored and processed. Admins can restrict non-regionalized integrations and generative AI capabilities when required by regional compliance policies.",
-   "source_url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html",
-   "published_date": "2026-11-20",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "9315bb18b0fe",
-   "title": "Google Vids adds reusable media assets for Gemini video generation",
-   "summary": "Google Vids now stores media used with Gemini Omni in a project’s Assets section, where users can reuse images, video and audio in later generations. This makes it easier to carry project materials across video-generation prompts without repeatedly adding them.",
-   "source_url": "http://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html",
-   "published_date": "2026-11-20",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "http://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "b224850c9f0f",
-   "title": "Google and Watch Duty use Gemini to speed up wildfire alerts",
-   "summary": "Google and Watch Duty developed a Gemini-powered tool that filters static from fire-radio recordings and transcribes specialized dispatch language into searchable text. Google says it helped Watch Duty identify a live wildfire dispatch in under 30 seconds, potentially speeding alerts to the public.",
-   "source_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool/",
-   "published_date": "2026-11-20",
-   "company": "Google",
-   "category": "product launch",
-   "topic": "google-gemini",
-   "citations": [
-    "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "381edecba3ed",
-   "title": "Cognition reportedly discusses a $2 billion-plus funding round at a $75 billion valuation",
-   "summary": "Cognition, the AI coding-agent company behind Devin, is reportedly discussing a financing of $2 billion or more at a $75 billion valuation. The talks are ongoing and terms could change, making this a major potential funding development rather than a completed round.",
-   "source_url": "https://www.bloomberg.com/news/articles/2026-11-20/cognition-in-talks-for-75-billion-value-with-new-funding",
-   "published_date": "2026-11-20",
-   "company": "Cognition",
-   "category": "partnership/deal",
-   "topic": "ai-trends",
-   "citations": [
-    "https://www.bloomberg.com/news/articles/2026-11-20/cognition-in-talks-for-75-billion-value-with-new-funding"
    ],
    "briefing": "2026-11-28"
   }

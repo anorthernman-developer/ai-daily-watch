@@ -2,8 +2,79 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 126,
+ "count": 131,
  "items": [
+  {
+   "id": "3c8c471a1a7a",
+   "title": "FFAI plans a $200 million acquisition of Faraday Future’s robotics business",
+   "summary": "A preliminary SEC filing described an all-stock transaction valued by the companies at about $200 million for Faraday Future’s robotics business, increasing parent FFAI’s stake in FF EAI Robotics Ecosystem to roughly 75%. The deal would consolidate an embodied-AI robotics business focused on enterprise, education, service and industrial markets.",
+   "source_url": "https://dealroom.co/news/176739-ffai-to-lift-faraday-robotics-stake-to-75-in-200m-deal/",
+   "published_date": "2026-11-27",
+   "company": "FF EAI Robotics Ecosystem and Faraday Future",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://dealroom.co/news/176739-ffai-to-lift-faraday-robotics-stake-to-75-in-200m-deal/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "8713e684dcd1",
+   "title": "Bank of England warns AI financing and agents could amplify financial-stability risks",
+   "summary": "The Bank of England’s November Financial Stability Report warned that complex, circular AI financing could increase contagion risk and that AI agents add cyber and operational risks. The assessment brings AI infrastructure finance and agent deployment into the central bank’s financial-stability analysis.",
+   "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+   "published_date": "2026-11-27",
+   "company": "Bank of England",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.resultsense.com/news/2026-11-27-boe-fsr-ai-financing-frontier-agents/",
+    "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "96e185ad6a14",
+   "title": "UK FCA says financial AI agents may require regulatory authorisation",
+   "summary": "The UK Financial Conduct Authority warned that firms deploying AI agents to handle payments, arrange borrowing or make investment decisions may need its authorisation. It said it would update guidance as these products roll out, highlighting a potential regulatory boundary for autonomous financial services.",
+   "source_url": "https://digitalinfrastructure.news/news/25000-fca-warns-ai-agents-moving-money-may-need-regulatory-authorisation",
+   "published_date": "2026-11-27",
+   "company": "Financial Conduct Authority",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://digitalinfrastructure.news/news/25000-fca-warns-ai-agents-moving-money-may-need-regulatory-authorisation"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "e277391e1ad3",
+   "title": "Anthropic launches Claude Ship agents to review, fix and approve code changes",
+   "summary": "Anthropic introduced Claude Ship in beta, a suite that can review pull requests, work on fixes, and approve changes allowed by team policies. It extends AI coding agents into the software review and release workflow, while leaving teams control over where it runs and when human review is required.",
+   "source_url": "https://claude.com/resources/articles/introducing-claude-ship",
+   "published_date": "2026-11-23",
+   "company": "Anthropic",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://claude.com/resources/articles/introducing-claude-ship"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "e2b6407cfa68",
+   "title": "Google releases Gemini 4 Neon for coding and enterprise workflows",
+   "summary": "Google released Gemini 4 Neon for complex coding, analytical reasoning, and production-grade enterprise workflows. The model is rolling out through the Gemini API, with a one-million-token context window and published per-token pricing.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "published_date": "2026-11-18",
+   "company": "Google",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+   ],
+   "briefing": "2026-11-29"
+  },
   {
    "id": "a1a6a208a7e2",
    "title": "UiPath Autopilot Agent becomes generally available",

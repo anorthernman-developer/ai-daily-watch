@@ -2,8 +2,36 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 34,
+ "count": 36,
  "items": [
+  {
+   "id": "312fcceefce0",
+   "title": "Lenovo reportedly preinstalls ChatGPT on select Windows 11 PCs",
+   "summary": "Lenovo is reportedly preinstalling ChatGPT on select new Windows 11 PCs, with an OpenAI promotion for eligible ChatGPT Business workspaces. OpenAI’s terms specify that eligibility depends on the app having been preinstalled by Lenovo; the promotion offers credits to qualifying existing or new workspaces.",
+   "source_url": "https://www.windowslatest.com/2026/11/28/the-worlds-biggest-pc-maker-lenovo-now-preloads-chatgpt-on-windows-11-pcs-like-bloatware-and-openai-pays-businesses-100-a-seat-to-use-that-copy/",
+   "published_date": "2026-11-28",
+   "company": "Lenovo and OpenAI",
+   "category": "partnership/deal",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://www.windowslatest.com/2026/11/28/the-worlds-biggest-pc-maker-lenovo-now-preloads-chatgpt-on-windows-11-pcs-like-bloatware-and-openai-pays-businesses-100-a-seat-to-use-that-copy/"
+   ],
+   "briefing": "2026-11-29"
+  },
+  {
+   "id": "fe7dfa336613",
+   "title": "Microsoft details Windows, security, management, and Copilot+ PC updates at Ignite",
+   "summary": "At Ignite, Microsoft announced Windows security and management changes, including general availability for the Windows endpoint security platform and a preview of Windows baseline protection. It also said local context, actions, and models are coming soon to Copilot on Copilot+ PCs, alongside Windows Server 2028 public preview.",
+   "source_url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+   "published_date": "2026-11-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/"
+   ],
+   "briefing": "2026-11-29"
+  },
   {
    "id": "9cf662ac4638",
    "title": "Microsoft confirms redesigned Windows Search will support vertical taskbars",
