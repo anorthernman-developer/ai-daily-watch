@@ -5,6 +5,20 @@
  "count": 64,
  "items": [
   {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT Health expands to Android, desktop, dots, and sites",
+   "summary": "OpenAI began rolling out Health to ChatGPT desktop, dots, sites, and Android. Android users can connect Health Connect to explore patterns in sleep, activity, and other health and fitness information.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-11-19",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
    "id": "fc6e991004f1",
    "title": "OpenAI files counterclaims against Apple over device information and suppliers",
    "summary": "OpenAI and its hardware subsidiary io Products filed counterclaims against Apple in their trade-secrets dispute, alleging that Apple obtained confidential information about planned AI devices through a former employee and pressured shared suppliers. The filing brings the dispute directly into OpenAI’s hardware development and supplier relationships; these are allegations in court filings, not established findings.",
@@ -17,20 +31,6 @@
     "https://dataphoenix.info/news/openai-apple-counterclaims-ai-hardware-suppliers",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5&hl=en-US&gl=US&ceid=US:en",
     "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.217.0.pdf"
-   ],
-   "briefing": "2026-11-29"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT Space begins global rollout to adult Plus users",
-   "summary": "OpenAI began rolling out ChatGPT Space globally to Plus users aged 18 and older. Space lets people create and co-edit interactive pages and presentations, with options for pages and slides to update from connected apps and tools.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-11-20",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-11-29"
   },

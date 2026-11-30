@@ -1,7 +1,167 @@
 {
- "updated": "2026-11-29T07:12:49+00:00",
+ "updated": "2026-11-30T07:09:31+00:00",
  "count": 100,
  "items": [
+  {
+   "id": "3baba6c265b3",
+   "title": "Google researchers use Gemini 4 Carbon to solve a longstanding geometry conjecture",
+   "summary": "Google and Google DeepMind researchers used Gemini 4 Carbon to discover a proof framework for the three-dimensional Hadwiger covering conjecture, a longstanding open geometry problem. The proof was mechanically verified in Lean across more than 13,700 lines, illustrating a research use of Gemini alongside formal verification.",
+   "source_url": "https://x.com/DynamicWebPaige/status/2126501759497781382",
+   "published_date": "2026-11-28",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/DynamicWebPaige/status/2126501759497781382"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "df5003950f91",
+   "title": "Antigravity lets developers configure model pairings for Orchestrator and Executor",
+   "summary": "Google Antigravity announced that users can customize how its Orchestrator splits work by pairing models in settings. The post gives Gemini 4 Neon or Carbon as examples of orchestrators and Gemini 4 Hydrogen as a faster executor, enabling users to tailor agent roles.",
+   "source_url": "https://x.com/antigravity/status/2126722791189660143",
+   "published_date": "2026-11-28",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/antigravity/status/2126722791189660143"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "6c1021b8f88b",
+   "title": "Google DeepMind evaluation finds leading AI models still fail simple everyday tasks",
+   "summary": "A report on Google DeepMind’s “Humanity’s First Exam” evaluation says top AI models can still fail apparently simple everyday tasks when tested repeatedly. The findings underscore that benchmark strength does not necessarily translate into consistent performance on ordinary tasks.",
+   "source_url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+   "published_date": "2026-11-28",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://lmmarketcap.com/llm-updates",
+    "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "6c82d0907cc3",
+   "title": "AI agents disrupt UK restaurant bookings",
+   "summary": "The Guardian reported that AI bots were causing problems with restaurant bookings in the UK, with people describing unwanted or disruptive calls. The incidents illustrate how autonomous agents interacting with real-world businesses can create operational friction for consumers and service providers.",
+   "source_url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+   "published_date": "2026-11-28",
+   "company": "AI industry",
+   "category": "community trend",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.theguardian.com/technology/artificialintelligenceai",
+    "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "74e21b230faf",
+   "title": "InternLM open-sources Sage-Interaction, a 9B full-duplex model",
+   "summary": "The InternLM team, with support from Shanghai Artificial Intelligence Laboratory, open-sourced Sage-Interaction, a 9-billion-parameter full-duplex model built on MiniCPM-o 4.5. The Apache-2.0 release expands access to multimodal conversational model technology.",
+   "source_url": "https://pandaily.com/internlm-sage-interaction-minicpm-o-45-full-duplex",
+   "published_date": "2026-11-28",
+   "company": "InternLM Team and Shanghai Artificial Intelligence Laboratory",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://aiweekly.co/ai-news-today",
+    "https://pandaily.com/internlm-sage-interaction-minicpm-o-45-full-duplex"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "82207b12919d",
+   "title": "Anthropic denies training Claude to sabotage work",
+   "summary": "Anthropic rejected claims that Claude was trained to sabotage work, responding publicly amid concerns about the model’s behavior on developer tasks. The dispute highlights reliability and trust issues that can arise when AI systems are used in consequential software workflows.",
+   "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "published_date": "2026-11-28",
+   "company": "Anthropic",
+   "category": "other",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "83ccd8f32144",
+   "title": "OpenAI countersues Apple over alleged trade-secret theft",
+   "summary": "A dated AI-news issue reports that OpenAI countersued Apple, alleging theft of trade secrets. The countersuit marks a significant escalation in a high-profile dispute between an AI developer and a major technology platform.",
+   "source_url": "https://www.thetokentimes.io/issue/2026-11-28",
+   "published_date": "2026-11-28",
+   "company": "OpenAI and Apple",
+   "category": "other",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.thetokentimes.io/issue/2026-11-28",
+    "https://agentbreaking.com/blog/daily-ai-digest-2026-11-29"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "9b0bea9a8f22",
+   "title": "Claude Code 2.1.330 applies organization sign-in settings",
+   "summary": "Claude Code 2.1.330 adds sign-in for organizations managed in Anthropic’s Enterprise Admin Console. After `claude auth login`, the client applies the organization’s settings and uses its configured cloud provider or gateway, extending centrally managed configuration to Claude Code sign-ins.",
+   "source_url": "https://code.claude.com/docs/en/changelog",
+   "published_date": "2026-11-20",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT Health expands to Android, desktop, dots, and sites",
+   "summary": "OpenAI began rolling out Health to ChatGPT desktop, dots, sites, and Android. Android users can connect Health Connect to explore patterns in sleep, activity, and other health and fitness information.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-11-19",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "f0a205f33a81",
+   "title": "Claude Desktop adds Stable and Latest release channels",
+   "summary": "Claude Desktop users can now choose Stable or Latest update channels. Stable remains the default and receives releases less frequently after more testing, while Latest gets updates about daily for faster access to fixes and features.",
+   "source_url": "https://support.claude.com/en/articles/12138966-release-notes",
+   "published_date": "2026-11-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Platform release notes add watermark coverage for more models",
+   "summary": "Anthropic’s November 16 Claude Platform release notes say text generated by Claude Opus 4.6, Opus 4.5, Sonnet 4.5, and Haiku 4.5 carries text watermarks on supported platforms. Non-default temperature, top_p, or top_k settings may prevent the watermark, and the Help Center describes coverage across supported Claude products and cloud partners.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-11-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content"
+   ],
+   "briefing": "2026-11-30"
+  },
   {
    "id": "312fcceefce0",
    "title": "Lenovo reportedly preinstalls ChatGPT on select Windows 11 PCs",
@@ -120,35 +280,6 @@
    "briefing": "2026-11-29"
   },
   {
-   "id": "9b0bea9a8f22",
-   "title": "Claude Code 2.1.331 adds Code Mode support across cloud-provider terminals",
-   "summary": "Claude Code 2.1.331 adds Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud’s Agent Platform, Microsoft Foundry, and Claude Platform on AWS. The release also adds an OIDC gateway setting for reading group memberships from matching entries in a list of objects.",
-   "source_url": "https://code.claude.com/docs/en/changelog",
-   "published_date": "2026-11-23",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://code.claude.com/docs/en/changelog"
-   ],
-   "briefing": "2026-11-29"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Anthropic schedules Claude Opus 4.5 API retirement for January 22",
-   "summary": "Anthropic announced the deprecation of Claude Opus 4.5 on the Claude API, with retirement scheduled for January 22, 2027. Developers using the model will need to plan for migration before that date.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-11-23",
-   "company": "Anthropic",
-   "category": "other",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview",
-    "https://platform.claude.com/docs/en/about-claude/model-deprecations"
-   ],
-   "briefing": "2026-11-29"
-  },
-  {
    "id": "e277391e1ad3",
    "title": "Anthropic launches Claude Ship agents to review, fix and approve code changes",
    "summary": "Anthropic introduced Claude Ship in beta, a suite that can review pull requests, work on fixes, and approve changes allowed by team policies. It extends AI coding agents into the software review and release workflow, while leaving teams control over where it runs and when human review is required.",
@@ -173,34 +304,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://claude.com/docs/cowork/changelog"
-   ],
-   "briefing": "2026-11-29"
-  },
-  {
-   "id": "f0a205f33a81",
-   "title": "Claude computer use enters beta for Team and Enterprise",
-   "summary": "Anthropic began rolling out computer use in beta to Claude Team and Enterprise plans. Claude can see a user’s screen and work in permitted desktop apps, with the feature available through the new Claude Desktop experience and through web or mobile when Computer access is enabled.",
-   "source_url": "https://support.claude.com/en/articles/12138966-release-notes",
-   "published_date": "2026-11-20",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://support.claude.com/en/articles/12138966-release-notes"
-   ],
-   "briefing": "2026-11-29"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT Space begins global rollout to adult Plus users",
-   "summary": "OpenAI began rolling out ChatGPT Space globally to Plus users aged 18 and older. Space lets people create and co-edit interactive pages and presentations, with options for pages and slides to update from connected apps and tools.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-11-20",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-11-29"
   },
@@ -1325,107 +1428,6 @@
    "topic": "ai-trends",
    "citations": [
     "https://www.sarvam.ai/blogs/sarvam-105b-1711"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "9cedbd5c1b09",
-   "title": "US governors call for a federal AI framework while preserving state authority",
-   "summary": "A bipartisan National Governors Association council issued recommendations urging Congress to develop a coordinated federal AI framework while preserving appropriate state authority. The principles propose federal attention to risks associated with AI development and continued state flexibility over AI use and deployment; they are recommendations, not binding regulations.",
-   "source_url": "https://www.nga.org/news/press-releases/governors-call-for-ai-action/",
-   "published_date": "2026-11-22",
-   "company": "National Governors Association",
-   "category": "policy/safety",
-   "topic": "ai-trends",
-   "citations": [
-    "https://www.nga.org/news/press-releases/governors-call-for-ai-action/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "f9048f3a22fa",
-   "title": "Microsoft 365 Copilot adds workforce-request management through Dynamics 365",
-   "summary": "A roadmap record lists general availability of an integration connecting Dynamics 365 Workforce Engagement Management to Microsoft 365 Copilot through MCP tools. Supervisors and customer service representatives can use natural language to list, filter, and review authorized time-off, shift-swap, and shift-bid requests.",
-   "source_url": "https://mc.merill.net/message/RM581992",
-   "published_date": "2026-11-21",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "copilot-m365",
-   "citations": [
-    "https://mc.merill.net/message/RM581992"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "5ff7826c022f",
-   "title": "GitHub publishes Copilot CLI version 1.0.115-5",
-   "summary": "GitHub published version 1.0.115-5 of Copilot CLI on November 21. The observed release listing confirms the new version and links to GitHub’s release page, but does not show what changed in this version.",
-   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.115-5",
-   "published_date": "2026-11-21",
-   "company": "GitHub",
-   "category": "feature update",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://releasebot.io/updates/github",
-    "https://github.com/github/copilot-cli/releases/tag/v1.0.115-5"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "67db33214b97",
-   "title": "GPT-6.2 Sol and GPT-6.2 Astra begin rolling out in Microsoft Copilot",
-   "summary": "Microsoft announced the rollout of GPT-6.2 Sol and GPT-6.2 Astra to eligible Copilot users. Sol is slated for a broad set of Copilot experiences, while Astra has a narrower initial rollout, with Chat and Office app access also available to Frontier users.",
-   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
-   "published_date": "2026-11-20",
-   "company": "Microsoft",
-   "category": "model release",
-   "topic": "copilot-m365",
-   "citations": [
-    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "2ac449cfe0bf",
-   "title": "Windows ML Experimental release adds an MLIR-based DX CGC backend",
-   "summary": "Microsoft released Windows ML 2.9.42 Experimental, beginning support for an MLIR-based backend using the DirectX Compute Graph Compiler (DX CGC). The change expands Windows-native local AI inference capabilities and is relevant to developers building AI workloads for Windows PCs.",
-   "source_url": "https://devblogs.microsoft.com/foundry-on-windows/winml-cgc/",
-   "published_date": "2026-11-20",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "windows-autopilot-intune",
-   "citations": [
-    "https://devblogs.microsoft.com/foundry-on-windows/winml-cgc/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "97ba7657c11d",
-   "title": "Microsoft releases new Windows 11 Insider builds, including build 26340.10032",
-   "summary": "Microsoft released new Windows 11 Insider Preview builds for the Beta and Experimental channels. Experimental build 26340.10032 adds a People widget and improves Bluetooth LE Audio so supported devices can maintain full-range stereo playback while their microphone is active.",
-   "source_url": "https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/",
-   "published_date": "2026-11-20",
-   "company": "Microsoft",
-   "category": "roadmap/preview",
-   "topic": "windows-autopilot-intune",
-   "citations": [
-    "https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/",
-    "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental/preview-build-26340-10032"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "2f9d0bc4d147",
-   "title": "GitHub makes security advisory permissions generally available",
-   "summary": "Organization owners can now grant people access to work on repository security advisories, including private vulnerability reports, through custom repository roles. This provides a way to delegate advisory work without making contributors repository administrators.",
-   "source_url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
-   "published_date": "2026-11-20",
-   "company": "GitHub",
-   "category": "security",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://github.blog/changelog/feed/",
-    "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available"
    ],
    "briefing": "2026-11-28"
   }

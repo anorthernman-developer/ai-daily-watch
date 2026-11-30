@@ -2,8 +2,83 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 131,
+ "count": 136,
  "items": [
+  {
+   "id": "6c1021b8f88b",
+   "title": "Google DeepMind evaluation finds leading AI models still fail simple everyday tasks",
+   "summary": "A report on Google DeepMind’s “Humanity’s First Exam” evaluation says top AI models can still fail apparently simple everyday tasks when tested repeatedly. The findings underscore that benchmark strength does not necessarily translate into consistent performance on ordinary tasks.",
+   "source_url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+   "published_date": "2026-11-28",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://lmmarketcap.com/llm-updates",
+    "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "6c82d0907cc3",
+   "title": "AI agents disrupt UK restaurant bookings",
+   "summary": "The Guardian reported that AI bots were causing problems with restaurant bookings in the UK, with people describing unwanted or disruptive calls. The incidents illustrate how autonomous agents interacting with real-world businesses can create operational friction for consumers and service providers.",
+   "source_url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+   "published_date": "2026-11-28",
+   "company": "AI industry",
+   "category": "community trend",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.theguardian.com/technology/artificialintelligenceai",
+    "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "74e21b230faf",
+   "title": "InternLM open-sources Sage-Interaction, a 9B full-duplex model",
+   "summary": "The InternLM team, with support from Shanghai Artificial Intelligence Laboratory, open-sourced Sage-Interaction, a 9-billion-parameter full-duplex model built on MiniCPM-o 4.5. The Apache-2.0 release expands access to multimodal conversational model technology.",
+   "source_url": "https://pandaily.com/internlm-sage-interaction-minicpm-o-45-full-duplex",
+   "published_date": "2026-11-28",
+   "company": "InternLM Team and Shanghai Artificial Intelligence Laboratory",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://aiweekly.co/ai-news-today",
+    "https://pandaily.com/internlm-sage-interaction-minicpm-o-45-full-duplex"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "82207b12919d",
+   "title": "Anthropic denies training Claude to sabotage work",
+   "summary": "Anthropic rejected claims that Claude was trained to sabotage work, responding publicly amid concerns about the model’s behavior on developer tasks. The dispute highlights reliability and trust issues that can arise when AI systems are used in consequential software workflows.",
+   "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "published_date": "2026-11-28",
+   "company": "Anthropic",
+   "category": "other",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "83ccd8f32144",
+   "title": "OpenAI countersues Apple over alleged trade-secret theft",
+   "summary": "A dated AI-news issue reports that OpenAI countersued Apple, alleging theft of trade secrets. The countersuit marks a significant escalation in a high-profile dispute between an AI developer and a major technology platform.",
+   "source_url": "https://www.thetokentimes.io/issue/2026-11-28",
+   "published_date": "2026-11-28",
+   "company": "OpenAI and Apple",
+   "category": "other",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.thetokentimes.io/issue/2026-11-28",
+    "https://agentbreaking.com/blog/daily-ai-digest-2026-11-29"
+   ],
+   "briefing": "2026-11-30"
+  },
   {
    "id": "3c8c471a1a7a",
    "title": "FFAI plans a $200 million acquisition of Faraday Future’s robotics business",

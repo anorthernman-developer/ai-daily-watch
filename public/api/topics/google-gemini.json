@@ -2,8 +2,36 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 77,
+ "count": 79,
  "items": [
+  {
+   "id": "3baba6c265b3",
+   "title": "Google researchers use Gemini 4 Carbon to solve a longstanding geometry conjecture",
+   "summary": "Google and Google DeepMind researchers used Gemini 4 Carbon to discover a proof framework for the three-dimensional Hadwiger covering conjecture, a longstanding open geometry problem. The proof was mechanically verified in Lean across more than 13,700 lines, illustrating a research use of Gemini alongside formal verification.",
+   "source_url": "https://x.com/DynamicWebPaige/status/2126501759497781382",
+   "published_date": "2026-11-28",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/DynamicWebPaige/status/2126501759497781382"
+   ],
+   "briefing": "2026-11-30"
+  },
+  {
+   "id": "df5003950f91",
+   "title": "Antigravity lets developers configure model pairings for Orchestrator and Executor",
+   "summary": "Google Antigravity announced that users can customize how its Orchestrator splits work by pairing models in settings. The post gives Gemini 4 Neon or Carbon as examples of orchestrators and Gemini 4 Hydrogen as a faster executor, enabling users to tailor agent roles.",
+   "source_url": "https://x.com/antigravity/status/2126722791189660143",
+   "published_date": "2026-11-28",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/antigravity/status/2126722791189660143"
+   ],
+   "briefing": "2026-11-30"
+  },
   {
    "id": "d7861e62ecc7",
    "title": "Google fixes a Gemini-related high RAM usage issue in Chrome",
