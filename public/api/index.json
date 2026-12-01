@@ -1,9 +1,9 @@
 {
  "name": "AI Daily Watch",
  "site": "https://anorthernman-developer.github.io/ai-daily-watch",
- "updated": "2026-11-30T07:09:31+00:00",
- "latest_briefing": "2026-11-30",
- "items_total": 585,
+ "updated": "2026-12-01T07:14:43+00:00",
+ "latest_briefing": "2026-12-01",
+ "items_total": 590,
  "topics": [
   {
    "key": "copilot-m365",
@@ -24,7 +24,7 @@
   {
    "key": "windows-autopilot-intune",
    "name": "Windows, Autopilot & Intune",
-   "count": 36,
+   "count": 37,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/windows-autopilot-intune.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/windows-autopilot-intune.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/windows-autopilot-intune/"
@@ -40,7 +40,7 @@
   {
    "key": "anthropic-claude",
    "name": "Anthropic & Claude",
-   "count": 74,
+   "count": 75,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/anthropic-claude.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/anthropic-claude.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/anthropic-claude/"
@@ -56,7 +56,7 @@
   {
    "key": "google-gemini",
    "name": "Google Gemini & DeepMind",
-   "count": 79,
+   "count": 80,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/google-gemini.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/google-gemini.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/google-gemini/"
@@ -64,13 +64,19 @@
   {
    "key": "ai-trends",
    "name": "AI news, innovation & trends",
-   "count": 136,
+   "count": 138,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/ai-trends.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/ai-trends.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/ai-trends/"
   }
  ],
  "briefings": [
+  {
+   "date": "2026-12-01",
+   "count": 6,
+   "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/digests/2026-12-01.json",
+   "page": "https://anorthernman-developer.github.io/ai-daily-watch/briefings/2026-12-01/"
+  },
   {
    "date": "2026-11-30",
    "count": 11,

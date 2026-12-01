@@ -2,8 +2,23 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 79,
+ "count": 80,
  "items": [
+  {
+   "id": "f411ba12a8bc",
+   "title": "Google DeepMind chief links recent Gemini advances to AI self-improvement",
+   "summary": "Google DeepMind chief Koray Kavukcuoglu told the Financial Times that advances in AI self-improvement contributed to the lab’s recent capability gains and faster model-release pace. The coverage ties this development to the recent run of Gemini model releases, making the role of AI-assisted research and development notable.",
+   "source_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+   "published_date": "2026-11-29",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+    "https://af.net/realtime/google-deepmind-says-ai-writes-75-of-code-for-4-gemini-4-models/"
+   ],
+   "briefing": "2026-12-01"
+  },
   {
    "id": "3baba6c265b3",
    "title": "Google researchers use Gemini 4 Carbon to solve a longstanding geometry conjecture",

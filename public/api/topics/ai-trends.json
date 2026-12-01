@@ -2,8 +2,36 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 136,
+ "count": 138,
  "items": [
+  {
+   "id": "f438b7a6968b",
+   "title": "PwC and AWS announce three-year enterprise agentic-AI collaboration",
+   "summary": "PwC and AWS announced a three-year collaboration to put agentic AI at the center of large-scale enterprise transformation, supported by a new PwC Intelligent Cloud Group. The group will initially launch in the United States, United Kingdom, Germany, Australia and India, with work spanning strategy, engineering, implementation and ongoing managed services.",
+   "source_url": "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-and-aws-to-accelerate-enterprise-scale-agentic-ai.html",
+   "published_date": "2026-11-30",
+   "company": "PwC and Amazon Web Services (AWS)",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-and-aws-to-accelerate-enterprise-scale-agentic-ai.html"
+   ],
+   "briefing": "2026-12-01"
+  },
+  {
+   "id": "f63296faf384",
+   "title": "Mistral opens Managed Agents and Agents SDK to public preview",
+   "summary": "Mistral AI put Managed Agents and its Agents SDK into public preview, positioning them for developers building and operating production agents. The company’s announcement emphasizes handling agents that fail silently and demonstrates building an agent with the SDK.",
+   "source_url": "https://x.com/MistralAI/status/2126964391413252367?lang=en",
+   "published_date": "2026-11-29",
+   "company": "Mistral AI",
+   "category": "roadmap/preview",
+   "topic": "ai-trends",
+   "citations": [
+    "https://x.com/MistralAI/status/2126964391413252367?lang=en"
+   ],
+   "briefing": "2026-12-01"
+  },
   {
    "id": "6c1021b8f88b",
    "title": "Google DeepMind evaluation finds leading AI models still fail simple everyday tasks",

@@ -6,6 +6,78 @@
  "language": "en-GB",
  "items": [
   {
+   "id": "aidw-da89410d8a19",
+   "url": "https://www.windowslatest.com/2026/11/30/microsoft-quietly-confirms-windows-11s-biggest-update-in-years-version-27h2-and-heres-when-to-expect-it",
+   "title": "Microsoft Learn guidance identifies Windows 27H2 as a PQC Secure Boot readiness milestone",
+   "content_text": "A November 30 report highlighted Microsoft Learn guidance identifying Windows 27H2 as a capability and readiness milestone for post-quantum cryptography in UEFI Secure Boot. The guidance says PQC Secure Boot is an optional hardware-manufacturer configuration in 27H2 and remains off by default, documenting preparation rather than a formal Windows 27H2 launch announcement.",
+   "date_published": "2026-11-30T07:00:00Z",
+   "tags": [
+    "Windows, Autopilot & Intune",
+    "Microsoft",
+    "roadmap/preview"
+   ]
+  },
+  {
+   "id": "aidw-74bd35bb1a96",
+   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "title": "Anthropic makes Claude Mythos available to verified U.S. public-sector defenders in AWS GovCloud",
+   "content_text": "Anthropic announced that verified U.S. public-sector security teams can use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US). Mythos is newly available in that region, including for approved ITAR workloads; access is restricted through Anthropic’s Cyber Verification Program and additional eligibility requirements.",
+   "date_published": "2026-11-30T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "product launch"
+   ]
+  },
+  {
+   "id": "aidw-f438b7a6968b",
+   "url": "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-and-aws-to-accelerate-enterprise-scale-agentic-ai.html",
+   "title": "PwC and AWS announce three-year enterprise agentic-AI collaboration",
+   "content_text": "PwC and AWS announced a three-year collaboration to put agentic AI at the center of large-scale enterprise transformation, supported by a new PwC Intelligent Cloud Group. The group will initially launch in the United States, United Kingdom, Germany, Australia and India, with work spanning strategy, engineering, implementation and ongoing managed services.",
+   "date_published": "2026-11-30T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "PwC and Amazon Web Services (AWS)",
+    "partnership/deal"
+   ]
+  },
+  {
+   "id": "aidw-f411ba12a8bc",
+   "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+   "title": "Google DeepMind chief links recent Gemini advances to AI self-improvement",
+   "content_text": "Google DeepMind chief Koray Kavukcuoglu told the Financial Times that advances in AI self-improvement contributed to the lab’s recent capability gains and faster model-release pace. The coverage ties this development to the recent run of Gemini model releases, making the role of AI-assisted research and development notable.",
+   "date_published": "2026-11-29T07:00:00Z",
+   "tags": [
+    "Google Gemini & DeepMind",
+    "Google DeepMind",
+    "research"
+   ]
+  },
+  {
+   "id": "aidw-f63296faf384",
+   "url": "https://x.com/MistralAI/status/2126964391413252367?lang=en",
+   "title": "Mistral opens Managed Agents and Agents SDK to public preview",
+   "content_text": "Mistral AI put Managed Agents and its Agents SDK into public preview, positioning them for developers building and operating production agents. The company’s announcement emphasizes handling agents that fail silently and demonstrates building an agent with the SDK.",
+   "date_published": "2026-11-29T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Mistral AI",
+    "roadmap/preview"
+   ]
+  },
+  {
+   "id": "aidw-9b0bea9a8f22",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "title": "Claude Code 2.1.328 adds auto mode for Opus 4.6 and Sonnet 4.6 on cloud platforms",
+   "content_text": "Claude Code 2.1.328 adds auto mode for Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud’s Agent Platform, Microsoft Foundry, and the Claude apps gateway. The release also adds an `onFailure: block` option for `mcp_tool` hooks, so an action is blocked when the hook call fails.",
+   "date_published": "2026-11-19T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
    "id": "aidw-3baba6c265b3",
    "url": "https://x.com/DynamicWebPaige/status/2126501759497781382",
    "title": "Google researchers use Gemini 4 Carbon to solve a longstanding geometry conjecture",
@@ -87,18 +159,6 @@
     "AI news, innovation & trends",
     "OpenAI and Apple",
     "other"
-   ]
-  },
-  {
-   "id": "aidw-9b0bea9a8f22",
-   "url": "https://code.claude.com/docs/en/changelog",
-   "title": "Claude Code 2.1.330 applies organization sign-in settings",
-   "content_text": "Claude Code 2.1.330 adds sign-in for organizations managed in Anthropic’s Enterprise Admin Console. After `claude auth login`, the client applies the organization’s settings and uses its configured cloud provider or gateway, extending centrally managed configuration to Claude Code sign-ins.",
-   "date_published": "2026-11-20T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
    ]
   },
   {
@@ -1142,66 +1202,6 @@
    "tags": [
     "AI news, innovation & trends",
     "Z.ai",
-    "model release"
-   ]
-  },
-  {
-   "id": "aidw-e0deb6726ead",
-   "url": "https://www.antgroup.com/en/news-media/press-releases/1795402800000",
-   "title": "Ant Group opens weights for LingSante medical AI models",
-   "content_text": "Ant Group announced LingSante, a medical and health AI model family covering multimodal understanding, medical reasoning, risk prediction, safety controls, and agentic interaction. It began releasing weights for LingSante-3.1-air-VL and LingSante-3.1-flash, with further models planned in phases.",
-   "date_published": "2026-11-23T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Ant Group",
-    "model release"
-   ]
-  },
-  {
-   "id": "aidw-e7fab70aadef",
-   "url": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
-   "title": "UK government funds back Agon’s $70 million defence-AI round",
-   "content_text": "The UK Sovereign AI Fund and National Security Strategic Investment Fund joined Agon’s $70 million Series A, valuing the defence-AI startup at $450 million. Agon is developing infrastructure to train and test autonomous defence systems, positioning the investment as part of the UK’s effort to build domestic AI and security capabilities.",
-   "date_published": "2026-11-23T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Agon",
-    "partnership/deal"
-   ]
-  },
-  {
-   "id": "aidw-f7c23c9fb216",
-   "url": "https://sierra.ai/blog/series-f-30b",
-   "title": "Sierra announces $1.75 billion Series F at a $30 billion valuation",
-   "content_text": "Enterprise customer-service AI company Sierra announced a $1.75 billion Series F at a $30 billion valuation, led by Greenoaks and Lightspeed, with prior lead investors also participating. The scale of the round and Sierra’s reported enterprise traction make it a notable signal of investor appetite for customer-facing AI agents; the company’s announcement describes the raise as ongoing, not closed.",
-   "date_published": "2026-11-23T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Sierra",
-    "partnership/deal"
-   ]
-  },
-  {
-   "id": "aidw-b0ef78d25e98",
-   "url": "https://openai.com/index/perplexity-and-intelligence/",
-   "title": "OpenAI chief scientist proposes shared AI development limits tied to perplexity",
-   "content_text": "OpenAI Chief Scientist Jakub Pachocki proposed that frontier-model developers adopt shared evaluation, red-teaming, and transparency norms, plus common development limits based on perplexity and other measurements. The limits would remain in place until researchers reach a concrete milestone in understanding and monitoring AI behavior; CEO Sam Altman publicly supported the proposal.",
-   "date_published": "2026-11-22T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "policy/safety"
-   ]
-  },
-  {
-   "id": "aidw-76ba398d1d47",
-   "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711",
-   "title": "Sarvam AI releases open-weight Sarvam-105B-1711 for enterprise agents",
-   "content_text": "Sarvam AI released Sarvam-105B-1711, an open-weight Flash-Lite checkpoint intended for high-volume customer support, voice-agent, and agentic workloads. The launch adds another open model targeting enterprise deployment and conversational agents.",
-   "date_published": "2026-11-22T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Sarvam AI",
     "model release"
    ]
   }

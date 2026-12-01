@@ -2,8 +2,23 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 36,
+ "count": 37,
  "items": [
+  {
+   "id": "da89410d8a19",
+   "title": "Microsoft Learn guidance identifies Windows 27H2 as a PQC Secure Boot readiness milestone",
+   "summary": "A November 30 report highlighted Microsoft Learn guidance identifying Windows 27H2 as a capability and readiness milestone for post-quantum cryptography in UEFI Secure Boot. The guidance says PQC Secure Boot is an optional hardware-manufacturer configuration in 27H2 and remains off by default, documenting preparation rather than a formal Windows 27H2 launch announcement.",
+   "source_url": "https://www.windowslatest.com/2026/11/30/microsoft-quietly-confirms-windows-11s-biggest-update-in-years-version-27h2-and-heres-when-to-expect-it",
+   "published_date": "2026-11-30",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/pqc-uefi-secure-boot-requirements-windows-devices?view=windows-10",
+    "https://www.windowslatest.com/2026/11/30/microsoft-quietly-confirms-windows-11s-biggest-update-in-years-version-27h2-and-heres-when-to-expect-it"
+   ],
+   "briefing": "2026-12-01"
+  },
   {
    "id": "312fcceefce0",
    "title": "Lenovo reportedly preinstalls ChatGPT on select Windows 11 PCs",

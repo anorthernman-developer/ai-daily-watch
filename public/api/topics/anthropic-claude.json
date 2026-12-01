@@ -2,21 +2,35 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 74,
+ "count": 75,
  "items": [
   {
+   "id": "74bd35bb1a96",
+   "title": "Anthropic makes Claude Mythos available to verified U.S. public-sector defenders in AWS GovCloud",
+   "summary": "Anthropic announced that verified U.S. public-sector security teams can use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US). Mythos is newly available in that region, including for approved ITAR workloads; access is restricted through Anthropic’s Cyber Verification Program and additional eligibility requirements.",
+   "source_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "product launch",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+   ],
+   "briefing": "2026-12-01"
+  },
+  {
    "id": "9b0bea9a8f22",
-   "title": "Claude Code 2.1.330 applies organization sign-in settings",
-   "summary": "Claude Code 2.1.330 adds sign-in for organizations managed in Anthropic’s Enterprise Admin Console. After `claude auth login`, the client applies the organization’s settings and uses its configured cloud provider or gateway, extending centrally managed configuration to Claude Code sign-ins.",
+   "title": "Claude Code 2.1.328 adds auto mode for Opus 4.6 and Sonnet 4.6 on cloud platforms",
+   "summary": "Claude Code 2.1.328 adds auto mode for Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud’s Agent Platform, Microsoft Foundry, and the Claude apps gateway. The release also adds an `onFailure: block` option for `mcp_tool` hooks, so an action is blocked when the hook call fails.",
    "source_url": "https://code.claude.com/docs/en/changelog",
-   "published_date": "2026-11-20",
+   "published_date": "2026-11-19",
    "company": "Anthropic",
    "category": "feature update",
    "topic": "anthropic-claude",
    "citations": [
     "https://code.claude.com/docs/en/changelog"
    ],
-   "briefing": "2026-11-30"
+   "briefing": "2026-12-01"
   },
   {
    "id": "f0a205f33a81",
