@@ -2,8 +2,22 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 39,
+ "count": 40,
  "items": [
+  {
+   "id": "791239960ac5",
+   "title": "Microsoft destaca actualizaciones de SharePoint y Workspaces en su resumen de Copilot de noviembre",
+   "summary": "El resumen de Microsoft, publicado el 30 de noviembre, destaca un widget de entrada de IA y una vista previa de contenido en Copilot en SharePoint. También indica que Copilot puede sugerir Workspaces relevantes según el trabajo actual y mostrar cambios recientes, asuntos pendientes y acciones; algunas funciones incluidas en el resumen se desplegaron primero en Frontier y llegarán a disponibilidad mundial en diciembre.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395",
+   "published_date": "2026-11-30",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395"
+   ],
+   "briefing": "2026-12-02"
+  },
   {
    "id": "ecb6b240f866",
    "title": "Viva Glint previews Copilot Highlights with workplace-metric context",

@@ -2,8 +2,93 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 128,
+ "count": 134,
  "items": [
+  {
+   "id": "052e2f95fb95",
+   "title": "GitHub Copilot Claude Opus 4.8 (fast)-ийг бүх туршлагаас хаслаа",
+   "summary": "GitHub 2026-11-30-нд Claude Opus 4.8 (fast)-ийг Copilot Chat, inline edits, ask/agent mode болон code completion зэрэг бүх Copilot хэрэглээнээс зогсоож, model picker-ээс хасав. Хэрэглэгчид дэмжигдсэн загвар руу шилжих шаардлагатай бөгөөд Business болон Enterprise-ийн анхдагч загварын бодлогоос хамааран санал болгосон хувилбар автоматаар идэвхтэй байж болно.",
+   "source_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+   "published_date": "2026-11-30",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "6e20707b5767",
+   "title": "npm staged package-уудыг нэг 2FA зөвшөөрлөөр бөөнөөр гаргах боломжтой боллоо",
+   "summary": "npm-ийн Staged Publishing Plans нь багцын maintainers-д хэд хэдэн staged хувилбарыг нэг grouped batch болгон нэг 2FA зөвшөөрлөөр гаргах боломж өглөө. Ингэснээр monorepo дахь холбогдох багцуудыг нэг дор гаргах үйл явц хялбаршиж, багц бүрийг тус тусад нь зөвшөөрөх шаардлага буурна.",
+   "source_url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+   "published_date": "2026-11-30",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+    "https://github.blog/changelog/feed/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "788dee234345",
+   "title": "Azure DevOps Enterprise Live Migrations ерөнхий хүртээмжид хүрлээ",
+   "summary": "Azure DevOps Enterprise Live Migrations одоо ерөнхий хүртээмжтэй болж, Azure Repos-оос GitHub Enterprise Cloud with data residency руу тасалдлыг багасган шилжүүлэх боломж олгож байна. GA хувилбарт Git LFS дэмжлэг нэмэгдэж, урьдчилан товлосон cutover-ийг орлуулан багууд анхны синхрончлолын дараа бэлэн үедээ cutover эхлүүлэх боломжтой боллоо.",
+   "source_url": "https://devblogs.microsoft.com/devops/elm/",
+   "published_date": "2026-11-30",
+   "company": "Microsoft",
+   "category": "product launch",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/devops/elm/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "a46b91539bc8",
+   "title": "GitHub Copilot for JetBrains-д хуваарьт автоматжуулалт болон нэмэлт загварууд орлоо",
+   "summary": "GitHub Copilot for JetBrains одоо давтамжтай хуваарьтай автомат даалгавар (Preview) үүсгэж, Microsoft Foundry болон Azure OpenAI загварыг Copilot agent-д ашиглах боломжтой боллоо. Нэмэлтээр JetBrains-ийн суурилуулсан MCP server-ийн интеграц ерөнхий хүртээмжид хүрч, IDE-ийн шинэ хувилбаруудын дэмжлэг болон харилцан ярианы найдвартай байдлыг сайжруулав.",
+   "source_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+   "published_date": "2026-11-30",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "a87e7ebc2e43",
+   "title": "GitHub Code Quality-ийн асаах/унтраах тохиргооны алдааг заслаа",
+   "summary": "GitHub Code Quality-ийн байгууллагын түвшний тохиргоо репозиториудад буруу хэрэгжихэд хүргэсэн алдааг зассанаа GitHub зарлав. Алдаанаас болж функц унтраасан ч ажиллаж, төлбөр үүсгэх эсвэл асаасан үед ажиллахгүй байх боломжтой байсан; засвар нь тохиргоонд нийцүүлэхэд чиглэжээ.",
+   "source_url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+   "published_date": "2026-11-30",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "a99e77b7ed54",
+   "title": "Visual Studio өргөтгөлүүдэд олон SDK хувилбарыг нэг Marketplace бүртгэлээр түгээх загвар гаргалаа",
+   "summary": "Microsoft Visual Studio 2026 version 18.12-д өргөтгөлүүдийн шинэ нийцлийн загвар нэвтрүүлэв. Хөгжүүлэгчид олон SDK-д зориулсан payload-уудыг нэг Marketplace бүртгэлээр нийтлэх боломжтой болж, Visual Studio хэрэглэгчийн IDE хувилбарт тохирох хувилбарыг автоматаар суулгана; ингэснээр шинэ API ашиглахын зэрэгцээ хуучин хувилбарын нийцлийг хадгална.",
+   "source_url": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
+   "published_date": "2026-11-30",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/"
+   ],
+   "briefing": "2026-12-02"
+  },
   {
    "id": "c8ba592271d9",
    "title": "GitHub Copilot CLI 1.0.117 adds sandbox trust and custom-agent tool controls",

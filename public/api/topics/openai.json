@@ -2,21 +2,81 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 64,
+ "count": 68,
  "items": [
   {
+   "id": "574d73863e27",
+   "title": "OpenAI and AWS expand their partnership at re:Invent",
+   "summary": "OpenAI and AWS announced an expansion of their partnership at AWS re:Invent. This is a new company-level collaboration announcement; the announcement listing does not provide further detail on the expanded terms.",
+   "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "published_date": "2026-12-01",
+   "company": "OpenAI and AWS",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/openai-aws-reinvent-2026"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "fb2803bb9eed",
+   "title": "OpenAI resolves an API usage-dashboard data-range error",
+   "summary": "OpenAI’s status feed reported errors affecting the API usage dashboard and Organization Usage API for date ranges that included December 1 (UTC), and marked the incident resolved. The disruption temporarily affected access to usage information through these tools.",
+   "source_url": "https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA",
+   "published_date": "2026-12-01",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://status.openai.com/feed.rss",
+    "https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "359d91d616d9",
+   "title": "OpenAI says people must remain in control of AI’s future",
+   "summary": "OpenAI published a statement arguing that AI should maximize human empowerment and keep people in control, while placing limits on superintelligence. It calls for shared standards and points to publishing perplexity progress as a step toward collective oversight.",
+   "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "published_date": "2026-11-30",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "https://x.com/OpenAI/status/2127474840118702200"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
    "id": "cb6abc3bd12f",
-   "title": "ChatGPT Health expands to Android, desktop, dots, and sites",
-   "summary": "OpenAI began rolling out Health to ChatGPT desktop, dots, sites, and Android. Android users can connect Health Connect to explore patterns in sleep, activity, and other health and fitness information.",
+   "title": "ChatGPT adds a way to find live events",
+   "summary": "ChatGPT’s release notes added “Find live events in ChatGPT” on November 30. The update introduces a live-event discovery feature within ChatGPT.",
    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-11-19",
+   "published_date": "2026-11-30",
    "company": "OpenAI",
    "category": "feature update",
    "topic": "openai",
    "citations": [
     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
-   "briefing": "2026-11-30"
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "ef02a02df904",
+   "title": "ChatGPT Work and Codex experience errors loading or resuming conversations",
+   "summary": "OpenAI reported elevated errors when loading or resuming conversations in ChatGPT Work and Codex on November 30. The incident disrupted access to conversation workflows across the two products.",
+   "source_url": "https://status.openai.com//incidents/01M8PEZ6ST0071XMVZ4067FTR0",
+   "published_date": "2026-11-30",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://status.openai.com/feed.rss",
+    "https://status.openai.com//incidents/01M8PEZ6ST0071XMVZ4067FTR0"
+   ],
+   "briefing": "2026-12-02"
   },
   {
    "id": "fc6e991004f1",

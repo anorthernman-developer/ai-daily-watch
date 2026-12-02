@@ -1,14 +1,14 @@
 {
  "name": "AI Daily Watch",
  "site": "https://anorthernman-developer.github.io/ai-daily-watch",
- "updated": "2026-12-01T07:14:43+00:00",
- "latest_briefing": "2026-12-01",
- "items_total": 590,
+ "updated": "2026-12-02T07:09:41+00:00",
+ "latest_briefing": "2026-12-02",
+ "items_total": 607,
  "topics": [
   {
    "key": "copilot-m365",
    "name": "Microsoft Copilot & Microsoft 365",
-   "count": 39,
+   "count": 40,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/copilot-m365.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/copilot-m365.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/copilot-m365/"
@@ -32,7 +32,7 @@
   {
    "key": "devtools-github-vscode",
    "name": "VS Code, GitHub & developer tools",
-   "count": 128,
+   "count": 134,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/devtools-github-vscode.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/devtools-github-vscode.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/devtools-github-vscode/"
@@ -40,7 +40,7 @@
   {
    "key": "anthropic-claude",
    "name": "Anthropic & Claude",
-   "count": 75,
+   "count": 78,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/anthropic-claude.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/anthropic-claude.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/anthropic-claude/"
@@ -48,7 +48,7 @@
   {
    "key": "openai",
    "name": "OpenAI",
-   "count": 64,
+   "count": 68,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/openai.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/openai.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/openai/"
@@ -64,13 +64,19 @@
   {
    "key": "ai-trends",
    "name": "AI news, innovation & trends",
-   "count": 138,
+   "count": 141,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/ai-trends.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/ai-trends.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/ai-trends/"
   }
  ],
  "briefings": [
+  {
+   "date": "2026-12-02",
+   "count": 20,
+   "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/digests/2026-12-02.json",
+   "page": "https://anorthernman-developer.github.io/ai-daily-watch/briefings/2026-12-02/"
+  },
   {
    "date": "2026-12-01",
    "count": 6,

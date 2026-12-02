@@ -1,7 +1,299 @@
 {
- "updated": "2026-12-01T07:14:43+00:00",
+ "updated": "2026-12-02T07:09:41+00:00",
  "count": 100,
  "items": [
+  {
+   "id": "574d73863e27",
+   "title": "OpenAI and AWS expand their partnership at re:Invent",
+   "summary": "OpenAI and AWS announced an expansion of their partnership at AWS re:Invent. This is a new company-level collaboration announcement; the announcement listing does not provide further detail on the expanded terms.",
+   "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "published_date": "2026-12-01",
+   "company": "OpenAI and AWS",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/openai-aws-reinvent-2026"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "fb2803bb9eed",
+   "title": "OpenAI resolves an API usage-dashboard data-range error",
+   "summary": "OpenAI’s status feed reported errors affecting the API usage dashboard and Organization Usage API for date ranges that included December 1 (UTC), and marked the incident resolved. The disruption temporarily affected access to usage information through these tools.",
+   "source_url": "https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA",
+   "published_date": "2026-12-01",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://status.openai.com/feed.rss",
+    "https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "791239960ac5",
+   "title": "Microsoft destaca actualizaciones de SharePoint y Workspaces en su resumen de Copilot de noviembre",
+   "summary": "El resumen de Microsoft, publicado el 30 de noviembre, destaca un widget de entrada de IA y una vista previa de contenido en Copilot en SharePoint. También indica que Copilot puede sugerir Workspaces relevantes según el trabajo actual y mostrar cambios recientes, asuntos pendientes y acciones; algunas funciones incluidas en el resumen se desplegaron primero en Frontier y llegarán a disponibilidad mundial en diciembre.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395",
+   "published_date": "2026-11-30",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "052e2f95fb95",
+   "title": "GitHub Copilot Claude Opus 4.8 (fast)-ийг бүх туршлагаас хаслаа",
+   "summary": "GitHub 2026-11-30-нд Claude Opus 4.8 (fast)-ийг Copilot Chat, inline edits, ask/agent mode болон code completion зэрэг бүх Copilot хэрэглээнээс зогсоож, model picker-ээс хасав. Хэрэглэгчид дэмжигдсэн загвар руу шилжих шаардлагатай бөгөөд Business болон Enterprise-ийн анхдагч загварын бодлогоос хамааран санал болгосон хувилбар автоматаар идэвхтэй байж болно.",
+   "source_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+   "published_date": "2026-11-30",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "6e20707b5767",
+   "title": "npm staged package-уудыг нэг 2FA зөвшөөрлөөр бөөнөөр гаргах боломжтой боллоо",
+   "summary": "npm-ийн Staged Publishing Plans нь багцын maintainers-д хэд хэдэн staged хувилбарыг нэг grouped batch болгон нэг 2FA зөвшөөрлөөр гаргах боломж өглөө. Ингэснээр monorepo дахь холбогдох багцуудыг нэг дор гаргах үйл явц хялбаршиж, багц бүрийг тус тусад нь зөвшөөрөх шаардлага буурна.",
+   "source_url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+   "published_date": "2026-11-30",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+    "https://github.blog/changelog/feed/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "788dee234345",
+   "title": "Azure DevOps Enterprise Live Migrations ерөнхий хүртээмжид хүрлээ",
+   "summary": "Azure DevOps Enterprise Live Migrations одоо ерөнхий хүртээмжтэй болж, Azure Repos-оос GitHub Enterprise Cloud with data residency руу тасалдлыг багасган шилжүүлэх боломж олгож байна. GA хувилбарт Git LFS дэмжлэг нэмэгдэж, урьдчилан товлосон cutover-ийг орлуулан багууд анхны синхрончлолын дараа бэлэн үедээ cutover эхлүүлэх боломжтой боллоо.",
+   "source_url": "https://devblogs.microsoft.com/devops/elm/",
+   "published_date": "2026-11-30",
+   "company": "Microsoft",
+   "category": "product launch",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/devops/elm/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "a46b91539bc8",
+   "title": "GitHub Copilot for JetBrains-д хуваарьт автоматжуулалт болон нэмэлт загварууд орлоо",
+   "summary": "GitHub Copilot for JetBrains одоо давтамжтай хуваарьтай автомат даалгавар (Preview) үүсгэж, Microsoft Foundry болон Azure OpenAI загварыг Copilot agent-д ашиглах боломжтой боллоо. Нэмэлтээр JetBrains-ийн суурилуулсан MCP server-ийн интеграц ерөнхий хүртээмжид хүрч, IDE-ийн шинэ хувилбаруудын дэмжлэг болон харилцан ярианы найдвартай байдлыг сайжруулав.",
+   "source_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+   "published_date": "2026-11-30",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "a87e7ebc2e43",
+   "title": "GitHub Code Quality-ийн асаах/унтраах тохиргооны алдааг заслаа",
+   "summary": "GitHub Code Quality-ийн байгууллагын түвшний тохиргоо репозиториудад буруу хэрэгжихэд хүргэсэн алдааг зассанаа GitHub зарлав. Алдаанаас болж функц унтраасан ч ажиллаж, төлбөр үүсгэх эсвэл асаасан үед ажиллахгүй байх боломжтой байсан; засвар нь тохиргоонд нийцүүлэхэд чиглэжээ.",
+   "source_url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+   "published_date": "2026-11-30",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "a99e77b7ed54",
+   "title": "Visual Studio өргөтгөлүүдэд олон SDK хувилбарыг нэг Marketplace бүртгэлээр түгээх загвар гаргалаа",
+   "summary": "Microsoft Visual Studio 2026 version 18.12-д өргөтгөлүүдийн шинэ нийцлийн загвар нэвтрүүлэв. Хөгжүүлэгчид олон SDK-д зориулсан payload-уудыг нэг Marketplace бүртгэлээр нийтлэх боломжтой болж, Visual Studio хэрэглэгчийн IDE хувилбарт тохирох хувилбарыг автоматаар суулгана; ингэснээр шинэ API ашиглахын зэрэгцээ хуучин хувилбарын нийцлийг хадгална.",
+   "source_url": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
+   "published_date": "2026-11-30",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "3d409542028f",
+   "title": "Claude Projects beta expands to Team and Enterprise",
+   "summary": "Anthropic opened the new Claude Projects experience in beta for Team and Enterprise plans. Users can give Claude related work in one conversation for parallel threads, and organization owners can enable the feature in settings.",
+   "source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/product-updates",
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "c13aec133dbe",
+   "title": "Claude Code 2.1.333 adds repository-aware reviews and workflow controls",
+   "summary": "Claude Code 2.1.333 added support for repository-level REVIEW.md guidance in local code reviews and lets Claude stop one running agent in a workflow while others continue. The release also includes a gateway error code for spend-limit responses and other changes.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog/rss.xml",
+    "https://code.claude.com/docs/en/changelog",
+    "https://github.com/jqueryscript/anthropic-claude-timeline",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Enterprise Analytics API adds daily usage reporting for Projects beta",
+   "summary": "The Claude Enterprise Analytics API now reports daily usage of the new Projects experience while it is in beta. This gives enterprise administrators API-level visibility into adoption and usage of the new project workflow.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "eddfebd56ea9",
+   "title": "Anthropic reports finding and fixing an 18-year-old server-firmware vulnerability",
+   "summary": "Anthropic’s Frontier Red Team described how an unreleased internal Claude research model identified a vulnerability in server firmware dating back 18 years. The report discusses the flaw’s discovery and coordinated remediation, highlighting the potential role of Claude in defensive security audits.",
+   "source_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "security",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/research/server-firmware-vulnerability"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "359d91d616d9",
+   "title": "OpenAI says people must remain in control of AI’s future",
+   "summary": "OpenAI published a statement arguing that AI should maximize human empowerment and keep people in control, while placing limits on superintelligence. It calls for shared standards and points to publishing perplexity progress as a step toward collective oversight.",
+   "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "published_date": "2026-11-30",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "https://x.com/OpenAI/status/2127474840118702200"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT adds a way to find live events",
+   "summary": "ChatGPT’s release notes added “Find live events in ChatGPT” on November 30. The update introduces a live-event discovery feature within ChatGPT.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-11-30",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "ef02a02df904",
+   "title": "ChatGPT Work and Codex experience errors loading or resuming conversations",
+   "summary": "OpenAI reported elevated errors when loading or resuming conversations in ChatGPT Work and Codex on November 30. The incident disrupted access to conversation workflows across the two products.",
+   "source_url": "https://status.openai.com//incidents/01M8PEZ6ST0071XMVZ4067FTR0",
+   "published_date": "2026-11-30",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://status.openai.com/feed.rss",
+    "https://status.openai.com//incidents/01M8PEZ6ST0071XMVZ4067FTR0"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "0cfad3f0695b",
+   "title": "Anthropic delays its next AI model and calls for laws to slow the frontier",
+   "summary": "Anthropic delayed pretraining of its next model by at least six weeks, moving the start from November to January, while it works to strengthen security. CEO Dario Amodei also called for laws to slow frontier AI development, making the delay a notable safety and policy intervention by a leading model developer.",
+   "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "2ba6e89eb1d1",
+   "title": "OpenAI echoes Anthropic’s call to pace AI development",
+   "summary": "OpenAI echoed Anthropic’s call to pace AI development, according to a November 30 TechCrunch report. The headline indicates that OpenAI offered no details, so this is a public alignment with the debate rather than evidence of a specific new policy or commitment.",
+   "source_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "published_date": "2026-11-30",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "5f7e63feb792",
+   "title": "Apple strikes publisher deals to make Siri AI more useful",
+   "summary": "Apple struck deals with news publishers to make Siri’s AI more useful. The announcement points to publisher content partnerships as one way Apple is improving Siri, although the available report listing does not identify the publishers or deal terms.",
+   "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "published_date": "2026-11-30",
+   "company": "Apple",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://aienews.org/digest/2026-11-30/",
+    "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "9b0bea9a8f22",
+   "title": "Claude Code 2.1.327 adds stdin-based MCP setup and safer workflow controls",
+   "summary": "Claude Code 2.1.327 adds an `claude mcp add-json` form that reads configuration from stdin, keeping tokens off the command line. The release also adds safeguards and diagnostics, including a confirmation before removing a worktree that may contain unsaved work.",
+   "source_url": "https://code.claude.com/docs/en/changelog",
+   "published_date": "2026-11-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog"
+   ],
+   "briefing": "2026-12-02"
+  },
   {
    "id": "da89410d8a19",
    "title": "Microsoft Learn guidance identifies Windows 27H2 as a PQC Secure Boot readiness milestone",
@@ -71,20 +363,6 @@
    "topic": "ai-trends",
    "citations": [
     "https://x.com/MistralAI/status/2126964391413252367?lang=en"
-   ],
-   "briefing": "2026-12-01"
-  },
-  {
-   "id": "9b0bea9a8f22",
-   "title": "Claude Code 2.1.328 adds auto mode for Opus 4.6 and Sonnet 4.6 on cloud platforms",
-   "summary": "Claude Code 2.1.328 adds auto mode for Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud’s Agent Platform, Microsoft Foundry, and the Claude apps gateway. The release also adds an `onFailure: block` option for `mcp_tool` hooks, so an action is blocked when the hook call fails.",
-   "source_url": "https://code.claude.com/docs/en/changelog",
-   "published_date": "2026-11-19",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://code.claude.com/docs/en/changelog"
    ],
    "briefing": "2026-12-01"
   },
@@ -192,20 +470,6 @@
    "briefing": "2026-11-30"
   },
   {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT Health expands to Android, desktop, dots, and sites",
-   "summary": "OpenAI began rolling out Health to ChatGPT desktop, dots, sites, and Android. Android users can connect Health Connect to explore patterns in sleep, activity, and other health and fitness information.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-11-19",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-   ],
-   "briefing": "2026-11-30"
-  },
-  {
    "id": "f0a205f33a81",
    "title": "Claude Desktop adds Stable and Latest release channels",
    "summary": "Claude Desktop users can now choose Stable or Latest update channels. Stable remains the default and receives releases less frequently after more testing, while Latest gets updates about daily for faster access to fixes and features.",
@@ -216,21 +480,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://support.claude.com/en/articles/12138966-release-notes"
-   ],
-   "briefing": "2026-11-30"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Platform release notes add watermark coverage for more models",
-   "summary": "Anthropic’s November 16 Claude Platform release notes say text generated by Claude Opus 4.6, Opus 4.5, Sonnet 4.5, and Haiku 4.5 carries text watermarks on supported platforms. Non-default temperature, top_p, or top_k settings may prevent the watermark, and the Help Center describes coverage across supported Claude products and cloud partners.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-11-16",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview",
-    "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content"
    ],
    "briefing": "2026-11-30"
   },
@@ -1187,249 +1436,6 @@
    "topic": "copilot-m365",
    "citations": [
     "https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "3e0b0c7a4141",
-   "title": "Intune updates web-based enrollment for personal iOS and iPadOS devices",
-   "summary": "Microsoft highlighted the updated web-based device enrollment experience as the recommended enrollment method for personal iOS and iPadOS BYOD scenarios in Intune. The post says the updated experience makes the enrollment path clearer from start to finish.",
-   "source_url": "https://techcommunity.microsoft.com/blog/intunecustomersuccess/use-web-based-device-enrollment-for-byod-enrollment-on-iosipados/4576027",
-   "published_date": "2026-11-23",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "windows-autopilot-intune",
-   "citations": [
-    "https://techcommunity.microsoft.com/blog/intunecustomersuccess/use-web-based-device-enrollment-for-byod-enrollment-on-iosipados/4576027"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "29bbd84b4572",
-   "title": "GitHub Copilot app v1.5.0 adds interactive charts and media galleries",
-   "summary": "GitHub Copilot app v1.5.0 adds inline interactive charts that can be saved to the Library, plus gallery browsing for images and videos in issue and pull-request conversations. The release also adds image previews and embedded GitHub code snippets, expanding the app’s working and review experience.",
-   "source_url": "https://github.com/github/app/releases/tag/v1.5.0",
-   "published_date": "2026-11-23",
-   "company": "GitHub",
-   "category": "product launch",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://github.com/github/app/releases/tag/v1.5.0"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "37c2ac34faba",
-   "title": "Secret scanning reduces false positives for Slack",
-   "summary": "GitHub updated secret scanning to exclude URLs that do not use Slack’s incoming-webhook URL format. This should reduce false-positive Slack secret alerts and make findings more actionable.",
-   "source_url": "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack/",
-   "published_date": "2026-11-23",
-   "company": "GitHub",
-   "category": "feature update",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack/",
-    "https://github.blog/changelog/feed/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "4faf9e4beca6",
-   "title": "Microsoft study finds coding agents handle documented non-REST APIs as well as REST",
-   "summary": "Microsoft published an evaluation finding that, when API documentation was available, tested coding agents performed similarly on REST, POST-only, and RPC-style APIs in success rate and cost. Without documentation, REST performed substantially better, underscoring the importance of making API documentation accessible to coding agents.",
-   "source_url": "https://developer.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
-   "published_date": "2026-11-23",
-   "company": "Microsoft",
-   "category": "research",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://developer.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "99733f056e90",
-   "title": "Issue statuses and repository boards enter public preview",
-   "summary": "GitHub put issue statuses and repository boards into public preview, enabling teams to track progress beyond open or closed and organize issues on boards. The update adds more flexible issue planning and progress visibility directly within GitHub.",
-   "source_url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/",
-   "published_date": "2026-11-23",
-   "company": "GitHub",
-   "category": "roadmap/preview",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/",
-    "https://x.com/GHchangelog/status/2124971275974017387"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "cbd75850d76c",
-   "title": "GitHub Code Quality flags invalid code coverage report formats",
-   "summary": "GitHub Code Quality’s `upload-code-coverage` action now checks that reports use Cobertura XML and fails with a clear error when the format is unsupported. It also tolerates minor structural issues in valid Cobertura reports and skips unusable individual lines instead of discarding the entire report.",
-   "source_url": "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
-   "published_date": "2026-11-23",
-   "company": "GitHub",
-   "category": "feature update",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "7f47a4932182",
-   "title": "Enterprise Frontier Safeguards beta adds zero-data-retention support",
-   "summary": "Anthropic announced that Enterprise Frontier Safeguards can provide automated detection of sophisticated misuse while remaining compatible with zero data retention. The beta is a notable safety and privacy development for business customers that need monitoring without Anthropic or cloud providers retaining their data.",
-   "source_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-   "published_date": "2026-11-23",
-   "company": "Anthropic",
-   "category": "policy/safety",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "825680097375",
-   "title": "Claude’s refreshed mobile app begins rolling out to all users",
-   "summary": "Anthropic said the refreshed Claude mobile app was beginning to roll out to all users, with updates across iOS and Android. The redesign includes a new tab bar and builds on the earlier gradual rollout documented in Claude’s release notes.",
-   "source_url": "https://x.com/mikeyk/status/2124874974561452397",
-   "published_date": "2026-11-23",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://x.com/mikeyk/status/2124874974561452397",
-    "https://support.claude.com/en/articles/12138966-release-notes"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "1d0c151fefed",
-   "title": "OpenAI and Cisco launch Shirudo, an open-source Linux security project",
-   "summary": "OpenAI and Cisco introduced Shirudo, an open-source project intended to help protect running Linux systems while operators deploy permanent fixes. The announcement presents it as a collaborative security effort that uses AI agents while leaving people in control of boundaries.",
-   "source_url": "https://openai.com/index/introducing-shirudo",
-   "published_date": "2026-11-23",
-   "company": "OpenAI and Cisco",
-   "category": "security",
-   "topic": "openai",
-   "citations": [
-    "https://openai.com/index/introducing-shirudo",
-    "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "01e013c78cd2",
-   "title": "Google DeepMind demonstrates a Gemini-built 3D reconstruction of Alan Turing’s study",
-   "summary": "Google DeepMind showed Gemini 4 Neon recreating Alan Turing’s study at Cambridge in interactive 3D using archival photographs in Antigravity. The demonstration includes a running Universal Turing Machine, highlighting the model’s ability to turn historical references into an interactive scene.",
-   "source_url": "https://x.com/GoogleDeepMind/status/2124959312606818597",
-   "published_date": "2026-11-23",
-   "company": "Google DeepMind",
-   "category": "other",
-   "topic": "google-gemini",
-   "citations": [
-    "https://x.com/GoogleDeepMind/status/2124959312606818597"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "9dddeb89e408",
-   "title": "Google DeepMind uses Gemini 4 agent teams to improve quantum algorithms",
-   "summary": "Google DeepMind says teams of Gemini 4 agents improved quantum algorithms, with each result verified using Lean, a formal theorem prover. The work reports an 11.8× reduction in a combined computing-cost measure and speedups for specific algorithms, and Google DeepMind is open-sourcing its Lean library and verified solutions.",
-   "source_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "published_date": "2026-11-23",
-   "company": "Google DeepMind",
-   "category": "research",
-   "topic": "google-gemini",
-   "citations": [
-    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "c5903c8754bb",
-   "title": "Google expands Personal Intelligence connections in Search AI Mode",
-   "summary": "Google announced that Personal Intelligence in Search AI Mode is expanding to connect with Google Drive, Google Wallet, and Gemini app context, complementing existing Gmail, Calendar, and Photos connections. The opt-in integrations are intended to make Search responses more personalized using information users have chosen to connect.",
-   "source_url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "published_date": "2026-11-23",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "dd6d3fcb20f9",
-   "title": "Gemini 4 Carbon access expands to Google AI Pro users in Antigravity",
-   "summary": "Antigravity announced that paid Google AI Pro users can now use Gemini 4 Carbon, previously available there only to Ultra subscribers. The announcement also resets Gemini quotas for Antigravity users and says Hydrogen access will extend to all users.",
-   "source_url": "https://x.com/_mohansolo/status/2124960419429458207",
-   "published_date": "2026-11-23",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://x.com/_mohansolo/status/2124960419429458207"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "ea7cf607d4db",
-   "title": "Google showcases six projects built with Gemini 4 Hydrogen",
-   "summary": "Google published six examples of projects made with Gemini 4 Hydrogen, illustrating applications ranging from interactive creations to practical builder projects. The post points developers to the Gemini API in AI Studio and Android Studio as ways to get started.",
-   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
-   "published_date": "2026-11-23",
-   "company": "Google",
-   "category": "other",
-   "topic": "google-gemini",
-   "citations": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "f09de205dc89",
-   "title": "Gemini API function calling adds document, audio, and video results",
-   "summary": "Google announced that Gemini API function results can now include documents, audio, and video, which Gemini 4 Neon can read natively from tools or subagents. This extends function calling to the API’s native modalities and enables agents to pass richer media between steps.",
-   "source_url": "https://x.com/_philschmid/status/2124929125974450503",
-   "published_date": "2026-11-23",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://x.com/_philschmid/status/2124929125974450503"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "0398e7bf11e1",
-   "title": "Workday completes C1.ai acquisition to govern access for people and AI agents",
-   "summary": "Workday completed its acquisition of C1.ai, an agentic identity platform, adding capabilities to manage and secure access for employees and AI agents across enterprise systems. The deal reflects rising demand for identity governance as organizations deploy agents with access to critical data and applications.",
-   "source_url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Completes-Acquisition-of-C1-ai/default.aspx",
-   "published_date": "2026-11-23",
-   "company": "Workday",
-   "category": "partnership/deal",
-   "topic": "ai-trends",
-   "citations": [
-    "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Completes-Acquisition-of-C1-ai/default.aspx"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "5094532b4e2e",
-   "title": "Z.ai releases GLM-5.4, its first flagship Loop Transformer model",
-   "summary": "Z.ai introduced GLM-5.4, its first flagship model using a Loop Transformer that reuses shared layers for deeper reasoning without adding parameters. The company presents it as a move toward generalized coding, including vision-related coding tasks; API access and model weights were described as forthcoming, not yet released.",
-   "source_url": "https://z.ai/blog/glm-5.4",
-   "published_date": "2026-11-23",
-   "company": "Z.ai",
-   "category": "model release",
-   "topic": "ai-trends",
-   "citations": [
-    "https://z.ai/blog/glm-5.4"
    ],
    "briefing": "2026-11-28"
   }

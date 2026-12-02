@@ -2,8 +2,83 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 75,
+ "count": 78,
  "items": [
+  {
+   "id": "3d409542028f",
+   "title": "Claude Projects beta expands to Team and Enterprise",
+   "summary": "Anthropic opened the new Claude Projects experience in beta for Team and Enterprise plans. Users can give Claude related work in one conversation for parallel threads, and organization owners can enable the feature in settings.",
+   "source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/product-updates",
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "c13aec133dbe",
+   "title": "Claude Code 2.1.333 adds repository-aware reviews and workflow controls",
+   "summary": "Claude Code 2.1.333 added support for repository-level REVIEW.md guidance in local code reviews and lets Claude stop one running agent in a workflow while others continue. The release also includes a gateway error code for spend-limit responses and other changes.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog/rss.xml",
+    "https://code.claude.com/docs/en/changelog",
+    "https://github.com/jqueryscript/anthropic-claude-timeline",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Enterprise Analytics API adds daily usage reporting for Projects beta",
+   "summary": "The Claude Enterprise Analytics API now reports daily usage of the new Projects experience while it is in beta. This gives enterprise administrators API-level visibility into adoption and usage of the new project workflow.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "eddfebd56ea9",
+   "title": "Anthropic reports finding and fixing an 18-year-old server-firmware vulnerability",
+   "summary": "Anthropic’s Frontier Red Team described how an unreleased internal Claude research model identified a vulnerability in server firmware dating back 18 years. The report discusses the flaw’s discovery and coordinated remediation, highlighting the potential role of Claude in defensive security audits.",
+   "source_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "security",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/research/server-firmware-vulnerability"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "9b0bea9a8f22",
+   "title": "Claude Code 2.1.327 adds stdin-based MCP setup and safer workflow controls",
+   "summary": "Claude Code 2.1.327 adds an `claude mcp add-json` form that reads configuration from stdin, keeping tokens off the command line. The release also adds safeguards and diagnostics, including a confirmation before removing a worktree that may contain unsaved work.",
+   "source_url": "https://code.claude.com/docs/en/changelog",
+   "published_date": "2026-11-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog"
+   ],
+   "briefing": "2026-12-02"
+  },
   {
    "id": "74bd35bb1a96",
    "title": "Anthropic makes Claude Mythos available to verified U.S. public-sector defenders in AWS GovCloud",
@@ -19,20 +94,6 @@
    "briefing": "2026-12-01"
   },
   {
-   "id": "9b0bea9a8f22",
-   "title": "Claude Code 2.1.328 adds auto mode for Opus 4.6 and Sonnet 4.6 on cloud platforms",
-   "summary": "Claude Code 2.1.328 adds auto mode for Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud’s Agent Platform, Microsoft Foundry, and the Claude apps gateway. The release also adds an `onFailure: block` option for `mcp_tool` hooks, so an action is blocked when the hook call fails.",
-   "source_url": "https://code.claude.com/docs/en/changelog",
-   "published_date": "2026-11-19",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://code.claude.com/docs/en/changelog"
-   ],
-   "briefing": "2026-12-01"
-  },
-  {
    "id": "f0a205f33a81",
    "title": "Claude Desktop adds Stable and Latest release channels",
    "summary": "Claude Desktop users can now choose Stable or Latest update channels. Stable remains the default and receives releases less frequently after more testing, while Latest gets updates about daily for faster access to fixes and features.",
@@ -43,21 +104,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://support.claude.com/en/articles/12138966-release-notes"
-   ],
-   "briefing": "2026-11-30"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Platform release notes add watermark coverage for more models",
-   "summary": "Anthropic’s November 16 Claude Platform release notes say text generated by Claude Opus 4.6, Opus 4.5, Sonnet 4.5, and Haiku 4.5 carries text watermarks on supported platforms. Non-default temperature, top_p, or top_k settings may prevent the watermark, and the Help Center describes coverage across supported Claude products and cloud partners.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-11-16",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview",
-    "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content"
    ],
    "briefing": "2026-11-30"
   },

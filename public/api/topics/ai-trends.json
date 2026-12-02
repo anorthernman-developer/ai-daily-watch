@@ -2,8 +2,52 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 138,
+ "count": 141,
  "items": [
+  {
+   "id": "0cfad3f0695b",
+   "title": "Anthropic delays its next AI model and calls for laws to slow the frontier",
+   "summary": "Anthropic delayed pretraining of its next model by at least six weeks, moving the start from November to January, while it works to strengthen security. CEO Dario Amodei also called for laws to slow frontier AI development, making the delay a notable safety and policy intervention by a leading model developer.",
+   "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+   "published_date": "2026-11-30",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "2ba6e89eb1d1",
+   "title": "OpenAI echoes Anthropic’s call to pace AI development",
+   "summary": "OpenAI echoed Anthropic’s call to pace AI development, according to a November 30 TechCrunch report. The headline indicates that OpenAI offered no details, so this is a public alignment with the debate rather than evidence of a specific new policy or commitment.",
+   "source_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "published_date": "2026-11-30",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+   ],
+   "briefing": "2026-12-02"
+  },
+  {
+   "id": "5f7e63feb792",
+   "title": "Apple strikes publisher deals to make Siri AI more useful",
+   "summary": "Apple struck deals with news publishers to make Siri’s AI more useful. The announcement points to publisher content partnerships as one way Apple is improving Siri, although the available report listing does not identify the publishers or deal terms.",
+   "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "published_date": "2026-11-30",
+   "company": "Apple",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://aienews.org/digest/2026-11-30/",
+    "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+   ],
+   "briefing": "2026-12-02"
+  },
   {
    "id": "f438b7a6968b",
    "title": "PwC and AWS announce three-year enterprise agentic-AI collaboration",
