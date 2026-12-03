@@ -2,8 +2,65 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 68,
+ "count": 71,
  "items": [
+  {
+   "id": "b6624dde2e23",
+   "title": "OpenAI announces GPT-6.2 Cyber and up to $25 million in AWS credits",
+   "summary": "OpenAI introduced GPT-6.2 Cyber, describing it as a cybersecurity model with stronger capabilities and more efficient token use. Eligible customers will receive early access through the OpenAI API, Codex, and Amazon Bedrock, and OpenAI is funding up to $25 million in AWS credits for cyber use cases in essential-services sectors.",
+   "source_url": "https://x.com/OpenAI/status/2127923202923860274",
+   "published_date": "2026-12-02",
+   "company": "OpenAI",
+   "category": "model release",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2127923202923860274"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "d0ab11a15d74",
+   "title": "Codex CLI 0.173.0 is released",
+   "summary": "The official Codex changelog records the release of Codex CLI 0.173.0 on December 2. This is a new developer-tool release; the available changelog listing identifies the version and date but provides limited detail about its changes.",
+   "source_url": "https://learn.chatgpt.com/docs/changelog?type=codex-app",
+   "published_date": "2026-12-02",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog?type=codex-app",
+    "https://github.com/openai/codex/releases"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "d6cd6a8c36e9",
+   "title": "OpenAI rolls out Dots worldwide and updates ChatGPT mobile",
+   "summary": "OpenAI said Dots are rolling out to Plus, Pro, Business, and Enterprise plans worldwide, including Europe and other previously named regions. The same post announced a refreshed mobile experience intended to make favorite features, Dots, and discovery easier to access.",
+   "source_url": "https://x.com/OpenAI/status/2128136924430991456",
+   "published_date": "2026-12-02",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2128136924430991456"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT adds movie and showtime discovery",
+   "summary": "OpenAI’s ChatGPT release notes announced a feature for finding movies and showtimes in ChatGPT. This adds entertainment discovery to the product; the release-notes listing does not provide further details.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-01",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-03"
+  },
   {
    "id": "574d73863e27",
    "title": "OpenAI and AWS expand their partnership at re:Invent",
@@ -46,20 +103,6 @@
    "citations": [
     "https://openai.com/index/people-must-remain-in-control-of-the-future/",
     "https://x.com/OpenAI/status/2127474840118702200"
-   ],
-   "briefing": "2026-12-02"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT adds a way to find live events",
-   "summary": "ChatGPT’s release notes added “Find live events in ChatGPT” on November 30. The update introduces a live-event discovery feature within ChatGPT.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-11-30",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-12-02"
   },

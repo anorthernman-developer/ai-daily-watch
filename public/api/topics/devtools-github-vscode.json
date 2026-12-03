@@ -2,8 +2,81 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 134,
+ "count": 139,
  "items": [
+  {
+   "id": "0e28fd2de1a6",
+   "title": "GitHub is ending its preview of targeted organization Copilot model rules",
+   "summary": "GitHub said it is closing the preview of targeted organization model rules for Copilot Business and Enterprise. The rules will stop accepting new users on December 1, 2026, and GitHub plans to migrate remaining rules and remove the feature on January 12, 2027.",
+   "source_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+   "published_date": "2026-12-01",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "7ac3b9b814c5",
+   "title": "GitHub makes its rebuilt command palette generally available",
+   "summary": "GitHub announced general availability of its rebuilt command palette after five years in feature preview. It brings keyboard-first navigation and search to everyone, while addressing accessibility barriers for screen-reader and keyboard-only users.",
+   "source_url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+   "published_date": "2026-12-01",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "7c50c99d9064",
+   "title": "GitHub Copilot CLI 1.0.118 adds transcript controls and process-spawn restrictions",
+   "summary": "GitHub published Copilot CLI 1.0.118 with concise-by-default tool-call transcripts, an SDK option to exclude session-owned extensions, and an environment variable that can prevent child-process launches. The release also includes several CLI behavior fixes, expanding both session controls and safety configuration.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118",
+   "published_date": "2026-12-01",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://www.gradually.ai/en/changelogs/github-copilot-cli/",
+    "https://github.com/github/copilot-cli/releases/tag/v1.0.118"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "9b625e8b5b12",
+   "title": "VS Code Insiders adds an agent-managed workspace API for extensions",
+   "summary": "The VS Code 1.150 Insiders notes say `workspace.isAgentManaged` is being finalized so extensions can detect when they are running in agent-managed workspaces. This gives extension authors a direct way to adapt behavior to agent-managed environments.",
+   "source_url": "https://code.visualstudio.com/updates/v1_150",
+   "published_date": "2026-12-01",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://code.visualstudio.com/updates/v1_150"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "a334cc14721f",
+   "title": "GitHub announces upcoming platform-limit changes to protect customer experience",
+   "summary": "GitHub published an announcement titled “Upcoming GitHub platform limits protect the customer experience.” The listing confirms a new December 1 Changelog item about upcoming platform-limit changes; the retrieved excerpt does not provide the specific limits or rollout details.",
+   "source_url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+   "published_date": "2026-12-01",
+   "company": "GitHub",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/feed/",
+    "https://blog.github.com/",
+    "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
+   ],
+   "briefing": "2026-12-03"
+  },
   {
    "id": "052e2f95fb95",
    "title": "GitHub Copilot Claude Opus 4.8 (fast)-ийг бүх туршлагаас хаслаа",

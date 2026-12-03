@@ -2,8 +2,52 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 80,
+ "count": 83,
  "items": [
+  {
+   "id": "1f3470b8b0bb",
+   "title": "Google DeepMind launches CellGemma for cancer research",
+   "summary": "Google DeepMind introduced CellGemma, an open biological foundation model built on Gemma 4 E4B that predicts how human cells respond to medicines. Google says researchers used it to prioritize candidate drugs that sensitized resistant tumor cells to CAR T therapy, illustrating a research application of Google’s model work.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "published_date": "2026-12-01",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "https://x.com/sundarpichai/status/2127810568619012413"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "96b3c4705de6",
+   "title": "Gemini on Android Auto adds hands-free email assistance",
+   "summary": "Google’s December Android Drop adds Gemini capabilities in Android Auto, letting drivers check their inbox, summarize long emails and star important messages by voice. The update brings more Gemini-assisted email handling into the in-car experience.",
+   "source_url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+   "published_date": "2026-12-01",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+    "https://x.com/Google/status/2127878417827725563"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "b0656e0f2b6d",
+   "title": "Google DeepMind launches Antigravity skills for scientific work",
+   "summary": "Google DeepMind announced Antigravity skills intended to help scientists curate data and verify scientific citations. The addition extends the lab’s Antigravity for Science workflow with reusable tools for research tasks.",
+   "source_url": "https://x.com/pushmeet/status/2127826656031027439",
+   "published_date": "2026-12-01",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/pushmeet/status/2127826656031027439"
+   ],
+   "briefing": "2026-12-03"
+  },
   {
    "id": "f411ba12a8bc",
    "title": "Google DeepMind chief links recent Gemini advances to AI self-improvement",

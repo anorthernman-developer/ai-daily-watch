@@ -2,8 +2,50 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 40,
+ "count": 43,
  "items": [
+  {
+   "id": "135c57d879b6",
+   "title": "Planner incorpora chat de Planner Agent en planes básicos",
+   "summary": "Las notas de Microsoft 365 Copilot del 1 de diciembre incluyen chat integrado de Planner Agent en los planes básicos de Planner, con preguntas en lenguaje natural, búsqueda inteligente de tareas y gestión de tareas dentro del plan. Microsoft presenta la mejora como acceso conversacional a Planner sin salir de la interfaz; la documentación agrupa las actualizaciones del 17 de noviembre al 1 de diciembre, así que no confirma el día exacto de despliegue de esta capacidad.",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all",
+   "published_date": "2026-12-01",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "76766895d8bd",
+   "title": "Microsoft relanza las SKU de Copilot para Educación sin requisitos previos y publica una corrección temporal de precios",
+   "summary": "Microsoft relanzó el 1 de diciembre las SKU Microsoft 365 Copilot EDU Faculty y Student sin requisitos previos. La página también advierte de un precio NET incorrecto de 18 USD en la lista de diciembre y establece una pauta temporal para las transacciones de clientes nuevos de licencias por volumen durante diciembre, mientras se corrige el problema; para clientes CSP nuevos o existentes, indica usar la lista y las SKU de diciembre.",
+   "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december",
+   "published_date": "2026-12-01",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "800fa403f7dc",
+   "title": "Microsoft permite comprar Copilot para empresas sin una suscripción de Microsoft 365",
+   "summary": "Microsoft amplió la compra de Copilot para empresas: desde el 1 de diciembre, ya no es necesario tener una suscripción de Microsoft 365 para adquirirlo. La oferta anunciada incluye chat, funciones de Office dentro de Copilot, acceso a Cowork, Code y Autopilot, seguridad empresarial y complementos para datos de Google Workspace; algunas capacidades contextuales y la integración con las aplicaciones de Microsoft siguen vinculadas a una licencia de Microsoft 365.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
+   "published_date": "2026-12-01",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077"
+   ],
+   "briefing": "2026-12-03"
+  },
   {
    "id": "791239960ac5",
    "title": "Microsoft destaca actualizaciones de SharePoint y Workspaces en su resumen de Copilot de noviembre",

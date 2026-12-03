@@ -2,8 +2,50 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 141,
+ "count": 144,
  "items": [
+  {
+   "id": "6ec213d85b0d",
+   "title": "Z.ai makes GLM-5.4 API available across its platform and partner ecosystems",
+   "summary": "Z.ai announced that GLM-5.4 API is now available through its own platform and partner ecosystems, highlighting its Loop Transformer architecture. This expands access to the model; the announcement describes API availability and does not establish an open-weight release.",
+   "source_url": "https://x.com/Zai_org/status/2127978422441767192",
+   "published_date": "2026-12-02",
+   "company": "Z.ai",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://x.com/Zai_org/status/2127978422441767192"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "8df84f0c1fda",
+   "title": "Celonis launches an enterprise AI platform built around business context and AI tools",
+   "summary": "Celonis introduced an Enterprise AI Platform at its Celosphere conference, combining its Context Model and Apollo, which are generally available, with a new family of specialized foundation models in private preview. The launch gives enterprise customers a platform for connecting business-operational context with AI tools and agents.",
+   "source_url": "https://www.celonis.com/news/press/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations",
+   "published_date": "2026-12-02",
+   "company": "Celonis",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.celonis.com/news/press/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "d50536a1dd26",
+   "title": "EU AI Act ban on AI nudification apps and specified abusive content starts applying",
+   "summary": "From December 2, the EU AI Act prohibits covered AI systems that generate or manipulate non-consensual intimate or sexually explicit material, as well as child sexual abuse material. The rules apply to placing such systems on the EU market and to using them for the prohibited purpose, making this a significant new AI-safety and compliance requirement.",
+   "source_url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+   "published_date": "2026-12-02",
+   "company": "European Union",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en"
+   ],
+   "briefing": "2026-12-03"
+  },
   {
    "id": "0cfad3f0695b",
    "title": "Anthropic delays its next AI model and calls for laws to slow the frontier",

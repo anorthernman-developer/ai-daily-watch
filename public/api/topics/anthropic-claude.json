@@ -2,8 +2,106 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 78,
+ "count": 82,
  "items": [
+  {
+   "id": "4715764458e0",
+   "title": "Claude becomes available on premises through AWS AI Factories",
+   "summary": "Enterprises can now run Claude models in their own data centers through AWS AI Factories, with Claude served through Amazon Bedrock on infrastructure deployed and operated by AWS. Anthropic says inference takes place inside the customer’s data center, keeping inputs and outputs on premises for regulated or sovereign workloads.",
+   "source_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "published_date": "2026-12-02",
+   "company": "Anthropic and AWS",
+   "category": "partnership/deal",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "dad086d7c4cb",
+   "title": "Claude Managed Agents for Amazon Bedrock enters public preview",
+   "summary": "Claude Managed Agents for Amazon Bedrock became available in public preview, allowing Bedrock customers to build autonomous agents with AWS-managed infrastructure and data processing. Access and billing run through customers’ AWS accounts, extending the service under AWS governance controls.",
+   "source_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+   "published_date": "2026-12-02",
+   "company": "Anthropic",
+   "category": "roadmap/preview",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "33cf1593c0e6",
+   "title": "Claude Code 2.1.334 adds search to the model selector",
+   "summary": "Claude Code 2.1.334 added a search box to `/model` when more than 25 models are listed, matching model names and IDs. The change makes large model lists easier for developers to navigate.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+   "published_date": "2026-12-01",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "715e57f83233",
+   "title": "Anthropic publishes Claude-assisted theoretical results in lattice cryptography",
+   "summary": "Anthropic released theoretical lattice-cryptography research based on results found using unreleased Claude models. Its post describes a quantum algorithm that could theoretically solve some mathematical problems underlying the ML-KEM and ML-DSA post-quantum standards faster than previously known methods, while stating that the results pose no practical consequences for today’s security systems.",
+   "source_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "published_date": "2026-12-01",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://x.com/AnthropicAI/status/2127538548119339339"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Managed Agents launches in beta on Amazon Bedrock",
+   "summary": "Anthropic launched Claude Managed Agents in beta on Amazon Bedrock, with AWS operating the service and billing usage while AWS IAM controls access. The launch brings managed Claude agent workflows to customers building on Bedrock.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-01",
+   "company": "Anthropic",
+   "category": "product launch",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "f0a205f33a81",
+   "title": "Claude monthly recaps add an estimate of time spent",
+   "summary": "Claude’s monthly recap now shows an estimate of time spent with Claude for days beginning November 22, 2026. The new metric appears on the Reflect page in Settings and gives users an additional way to review their usage.",
+   "source_url": "https://support.claude.com/en/articles/12138966-release-notes",
+   "published_date": "2026-12-01",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes"
+   ],
+   "briefing": "2026-12-03"
+  },
+  {
+   "id": "9b0bea9a8f22",
+   "title": "Claude Code 2.1.326 adds Code Mode support for agent teams",
+   "summary": "Claude Code version 2.1.326, dated November 16, adds support for enabling Code Mode while agent teams are active; sessions with teams start in Code Mode when it has already been enabled. The release also adds a startup warning for incomplete tool rules and several smaller status, plugin, and interface improvements.",
+   "source_url": "https://code.claude.com/docs/en/changelog",
+   "published_date": "2026-11-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog"
+   ],
+   "briefing": "2026-12-03"
+  },
   {
    "id": "3d409542028f",
    "title": "Claude Projects beta expands to Team and Enterprise",
@@ -38,20 +136,6 @@
    "briefing": "2026-12-02"
   },
   {
-   "id": "db8bf548d798",
-   "title": "Claude Enterprise Analytics API adds daily usage reporting for Projects beta",
-   "summary": "The Claude Enterprise Analytics API now reports daily usage of the new Projects experience while it is in beta. This gives enterprise administrators API-level visibility into adoption and usage of the new project workflow.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-11-30",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
-   ],
-   "briefing": "2026-12-02"
-  },
-  {
    "id": "eddfebd56ea9",
    "title": "Anthropic reports finding and fixing an 18-year-old server-firmware vulnerability",
    "summary": "Anthropic’s Frontier Red Team described how an unreleased internal Claude research model identified a vulnerability in server firmware dating back 18 years. The report discusses the flaw’s discovery and coordinated remediation, highlighting the potential role of Claude in defensive security audits.",
@@ -62,20 +146,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://www.anthropic.com/research/server-firmware-vulnerability"
-   ],
-   "briefing": "2026-12-02"
-  },
-  {
-   "id": "9b0bea9a8f22",
-   "title": "Claude Code 2.1.327 adds stdin-based MCP setup and safer workflow controls",
-   "summary": "Claude Code 2.1.327 adds an `claude mcp add-json` form that reads configuration from stdin, keeping tokens off the command line. The release also adds safeguards and diagnostics, including a confirmation before removing a worktree that may contain unsaved work.",
-   "source_url": "https://code.claude.com/docs/en/changelog",
-   "published_date": "2026-11-17",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://code.claude.com/docs/en/changelog"
    ],
    "briefing": "2026-12-02"
   },
@@ -92,20 +162,6 @@
     "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
    ],
    "briefing": "2026-12-01"
-  },
-  {
-   "id": "f0a205f33a81",
-   "title": "Claude Desktop adds Stable and Latest release channels",
-   "summary": "Claude Desktop users can now choose Stable or Latest update channels. Stable remains the default and receives releases less frequently after more testing, while Latest gets updates about daily for faster access to fixes and features.",
-   "source_url": "https://support.claude.com/en/articles/12138966-release-notes",
-   "published_date": "2026-11-17",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://support.claude.com/en/articles/12138966-release-notes"
-   ],
-   "briefing": "2026-11-30"
   },
   {
    "id": "908640080e2e",

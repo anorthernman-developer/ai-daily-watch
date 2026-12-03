@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T07:08:21+00:00",
+ "count": 25,
+ "items": [
+  {
+   "title": "Planner incorpora chat de Planner Agent en planes básicos",
+   "summary": "Las notas de Microsoft 365 Copilot del 1 de diciembre incluyen chat integrado de Planner Agent en los planes básicos de Planner, con preguntas en lenguaje natural, búsqueda inteligente de tareas y gestión de tareas dentro del plan. Microsoft presenta la mejora como acceso conversacional a Planner sin salir de la interfaz; la documentación agrupa las actualizaciones del 17 de noviembre al 1 de diciembre, así que no confirma el día exacto de despliegue de esta capacidad.",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all",
+   "published_date": "2026-12-01",
+   "company": "Microsoft",
+   "category": "feature update",
+   "citations": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all"
+   ],
+   "topic": "copilot-m365",
+   "event_date": "2026-12-02",
+   "id": "135c57d879b6"
+  },
+  {
+   "title": "Microsoft relanza las SKU de Copilot para Educación sin requisitos previos y publica una corrección temporal de precios",
+   "summary": "Microsoft relanzó el 1 de diciembre las SKU Microsoft 365 Copilot EDU Faculty y Student sin requisitos previos. La página también advierte de un precio NET incorrecto de 18 USD en la lista de diciembre y establece una pauta temporal para las transacciones de clientes nuevos de licencias por volumen durante diciembre, mientras se corrige el problema; para clientes CSP nuevos o existentes, indica usar la lista y las SKU de diciembre.",
+   "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december",
+   "published_date": "2026-12-01",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "citations": [
+    "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
+   ],
+   "topic": "copilot-m365",
+   "event_date": "2026-12-02",
+   "id": "76766895d8bd"
+  },
+  {
+   "title": "Microsoft permite comprar Copilot para empresas sin una suscripción de Microsoft 365",
+   "summary": "Microsoft amplió la compra de Copilot para empresas: desde el 1 de diciembre, ya no es necesario tener una suscripción de Microsoft 365 para adquirirlo. La oferta anunciada incluye chat, funciones de Office dentro de Copilot, acceso a Cowork, Code y Autopilot, seguridad empresarial y complementos para datos de Google Workspace; algunas capacidades contextuales y la integración con las aplicaciones de Microsoft siguen vinculadas a una licencia de Microsoft 365.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
+   "published_date": "2026-12-01",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077"
+   ],
+   "topic": "copilot-m365",
+   "event_date": "2026-12-02",
+   "id": "800fa403f7dc"
+  },
+  {
+   "title": "GitHub is ending its preview of targeted organization Copilot model rules",
+   "summary": "GitHub said it is closing the preview of targeted organization model rules for Copilot Business and Enterprise. The rules will stop accepting new users on December 1, 2026, and GitHub plans to migrate remaining rules and remove the feature on January 12, 2027.",
+   "source_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+   "published_date": "2026-12-01",
+   "company": "GitHub",
+   "category": "feature update",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-02",
+   "id": "0e28fd2de1a6"
+  },
+  {
+   "title": "GitHub makes its rebuilt command palette generally available",
+   "summary": "GitHub announced general availability of its rebuilt command palette after five years in feature preview. It brings keyboard-first navigation and search to everyone, while addressing accessibility barriers for screen-reader and keyboard-only users.",
+   "source_url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+   "published_date": "2026-12-01",
+   "company": "GitHub",
+   "category": "feature update",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-02",
+   "id": "7ac3b9b814c5"
+  },
+  {
+   "title": "GitHub Copilot CLI 1.0.118 adds transcript controls and process-spawn restrictions",
+   "summary": "GitHub published Copilot CLI 1.0.118 with concise-by-default tool-call transcripts, an SDK option to exclude session-owned extensions, and an environment variable that can prevent child-process launches. The release also includes several CLI behavior fixes, expanding both session controls and safety configuration.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118",
+   "published_date": "2026-12-01",
+   "company": "GitHub",
+   "category": "feature update",
+   "citations": [
+    "https://www.gradually.ai/en/changelogs/github-copilot-cli/",
+    "https://github.com/github/copilot-cli/releases/tag/v1.0.118"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-02",
+   "id": "7c50c99d9064"
+  },
+  {
+   "title": "VS Code Insiders adds an agent-managed workspace API for extensions",
+   "summary": "The VS Code 1.150 Insiders notes say `workspace.isAgentManaged` is being finalized so extensions can detect when they are running in agent-managed workspaces. This gives extension authors a direct way to adapt behavior to agent-managed environments.",
+   "source_url": "https://code.visualstudio.com/updates/v1_150",
+   "published_date": "2026-12-01",
+   "company": "Microsoft",
+   "category": "feature update",
+   "citations": [
+    "https://code.visualstudio.com/updates/v1_150"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-02",
+   "id": "9b625e8b5b12"
+  },
+  {
+   "title": "GitHub announces upcoming platform-limit changes to protect customer experience",
+   "summary": "GitHub published an announcement titled “Upcoming GitHub platform limits protect the customer experience.” The listing confirms a new December 1 Changelog item about upcoming platform-limit changes; the retrieved excerpt does not provide the specific limits or rollout details.",
+   "source_url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+   "published_date": "2026-12-01",
+   "company": "GitHub",
+   "category": "other",
+   "citations": [
+    "https://blog.github.com/changelog/feed/",
+    "https://blog.github.com/",
+    "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-02",
+   "id": "a334cc14721f"
+  },
+  {
+   "title": "Claude Code 2.1.326 adds Code Mode support for agent teams",
+   "summary": "Claude Code version 2.1.326, dated November 16, adds support for enabling Code Mode while agent teams are active; sessions with teams start in Code Mode when it has already been enabled. The release also adds a startup warning for incomplete tool rules and several smaller status, plugin, and interface improvements.",
+   "source_url": "https://code.claude.com/docs/en/changelog",
+   "published_date": "2026-11-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-11-17",
+   "id": "9b0bea9a8f22"
+  },
+  {
+   "title": "Claude Code 2.1.334 adds search to the model selector",
+   "summary": "Claude Code 2.1.334 added a search box to `/model` when more than 25 models are listed, matching model names and IDs. The change makes large model lists easier for developers to navigate.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+   "published_date": "2026-12-01",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-02",
+   "id": "33cf1593c0e6"
+  },
+  {
+   "title": "Anthropic publishes Claude-assisted theoretical results in lattice cryptography",
+   "summary": "Anthropic released theoretical lattice-cryptography research based on results found using unreleased Claude models. Its post describes a quantum algorithm that could theoretically solve some mathematical problems underlying the ML-KEM and ML-DSA post-quantum standards faster than previously known methods, while stating that the results pose no practical consequences for today’s security systems.",
+   "source_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "published_date": "2026-12-01",
+   "company": "Anthropic",
+   "category": "research",
+   "citations": [
+    "https://x.com/AnthropicAI/status/2127538548119339339"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-02",
+   "id": "715e57f83233"
+  },
+  {
+   "title": "Claude Managed Agents launches in beta on Amazon Bedrock",
+   "summary": "Anthropic launched Claude Managed Agents in beta on Amazon Bedrock, with AWS operating the service and billing usage while AWS IAM controls access. The launch brings managed Claude agent workflows to customers building on Bedrock.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-01",
+   "company": "Anthropic",
+   "category": "product launch",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-02",
+   "id": "db8bf548d798"
+  },
+  {
+   "title": "Claude monthly recaps add an estimate of time spent",
+   "summary": "Claude’s monthly recap now shows an estimate of time spent with Claude for days beginning November 22, 2026. The new metric appears on the Reflect page in Settings and gives users an additional way to review their usage.",
+   "source_url": "https://support.claude.com/en/articles/12138966-release-notes",
+   "published_date": "2026-12-01",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-02",
+   "id": "f0a205f33a81"
+  },
+  {
+   "title": "Claude becomes available on premises through AWS AI Factories",
+   "summary": "Enterprises can now run Claude models in their own data centers through AWS AI Factories, with Claude served through Amazon Bedrock on infrastructure deployed and operated by AWS. Anthropic says inference takes place inside the customer’s data center, keeping inputs and outputs on premises for regulated or sovereign workloads.",
+   "source_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "published_date": "2026-12-02",
+   "company": "Anthropic and AWS",
+   "category": "partnership/deal",
+   "citations": [
+    "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-02",
+   "id": "4715764458e0"
+  },
+  {
+   "title": "Claude Managed Agents for Amazon Bedrock enters public preview",
+   "summary": "Claude Managed Agents for Amazon Bedrock became available in public preview, allowing Bedrock customers to build autonomous agents with AWS-managed infrastructure and data processing. Access and billing run through customers’ AWS accounts, extending the service under AWS governance controls.",
+   "source_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+   "published_date": "2026-12-02",
+   "company": "Anthropic",
+   "category": "roadmap/preview",
+   "citations": [
+    "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-02",
+   "id": "dad086d7c4cb"
+  },
+  {
+   "title": "ChatGPT adds movie and showtime discovery",
+   "summary": "OpenAI’s ChatGPT release notes announced a feature for finding movies and showtimes in ChatGPT. This adds entertainment discovery to the product; the release-notes listing does not provide further details.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-01",
+   "company": "OpenAI",
+   "category": "feature update",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-02",
+   "id": "cb6abc3bd12f"
+  },
+  {
+   "title": "OpenAI announces GPT-6.2 Cyber and up to $25 million in AWS credits",
+   "summary": "OpenAI introduced GPT-6.2 Cyber, describing it as a cybersecurity model with stronger capabilities and more efficient token use. Eligible customers will receive early access through the OpenAI API, Codex, and Amazon Bedrock, and OpenAI is funding up to $25 million in AWS credits for cyber use cases in essential-services sectors.",
+   "source_url": "https://x.com/OpenAI/status/2127923202923860274",
+   "published_date": "2026-12-02",
+   "company": "OpenAI",
+   "category": "model release",
+   "citations": [
+    "https://x.com/OpenAI/status/2127923202923860274"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-02",
+   "id": "b6624dde2e23"
+  },
+  {
+   "title": "Codex CLI 0.173.0 is released",
+   "summary": "The official Codex changelog records the release of Codex CLI 0.173.0 on December 2. This is a new developer-tool release; the available changelog listing identifies the version and date but provides limited detail about its changes.",
+   "source_url": "https://learn.chatgpt.com/docs/changelog?type=codex-app",
+   "published_date": "2026-12-02",
+   "company": "OpenAI",
+   "category": "feature update",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog?type=codex-app",
+    "https://github.com/openai/codex/releases"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-02",
+   "id": "d0ab11a15d74"
+  },
+  {
+   "title": "OpenAI rolls out Dots worldwide and updates ChatGPT mobile",
+   "summary": "OpenAI said Dots are rolling out to Plus, Pro, Business, and Enterprise plans worldwide, including Europe and other previously named regions. The same post announced a refreshed mobile experience intended to make favorite features, Dots, and discovery easier to access.",
+   "source_url": "https://x.com/OpenAI/status/2128136924430991456",
+   "published_date": "2026-12-02",
+   "company": "OpenAI",
+   "category": "feature update",
+   "citations": [
+    "https://x.com/OpenAI/status/2128136924430991456"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-02",
+   "id": "d6cd6a8c36e9"
+  },
+  {
+   "title": "Google DeepMind launches CellGemma for cancer research",
+   "summary": "Google DeepMind introduced CellGemma, an open biological foundation model built on Gemma 4 E4B that predicts how human cells respond to medicines. Google says researchers used it to prioritize candidate drugs that sensitized resistant tumor cells to CAR T therapy, illustrating a research application of Google’s model work.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "published_date": "2026-12-01",
+   "company": "Google DeepMind",
+   "category": "research",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "https://x.com/sundarpichai/status/2127810568619012413"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-02",
+   "id": "1f3470b8b0bb"
+  },
+  {
+   "title": "Gemini on Android Auto adds hands-free email assistance",
+   "summary": "Google’s December Android Drop adds Gemini capabilities in Android Auto, letting drivers check their inbox, summarize long emails and star important messages by voice. The update brings more Gemini-assisted email handling into the in-car experience.",
+   "source_url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+   "published_date": "2026-12-01",
+   "company": "Google",
+   "category": "feature update",
+   "citations": [
+    "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+    "https://x.com/Google/status/2127878417827725563"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-02",
+   "id": "96b3c4705de6"
+  },
+  {
+   "title": "Google DeepMind launches Antigravity skills for scientific work",
+   "summary": "Google DeepMind announced Antigravity skills intended to help scientists curate data and verify scientific citations. The addition extends the lab’s Antigravity for Science workflow with reusable tools for research tasks.",
+   "source_url": "https://x.com/pushmeet/status/2127826656031027439",
+   "published_date": "2026-12-01",
+   "company": "Google DeepMind",
+   "category": "research",
+   "citations": [
+    "https://x.com/pushmeet/status/2127826656031027439"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-02",
+   "id": "b0656e0f2b6d"
+  },
+  {
+   "title": "Z.ai makes GLM-5.4 API available across its platform and partner ecosystems",
+   "summary": "Z.ai announced that GLM-5.4 API is now available through its own platform and partner ecosystems, highlighting its Loop Transformer architecture. This expands access to the model; the announcement describes API availability and does not establish an open-weight release.",
+   "source_url": "https://x.com/Zai_org/status/2127978422441767192",
+   "published_date": "2026-12-02",
+   "company": "Z.ai",
+   "category": "model release",
+   "citations": [
+    "https://x.com/Zai_org/status/2127978422441767192"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-02",
+   "id": "6ec213d85b0d"
+  },
+  {
+   "title": "Celonis launches an enterprise AI platform built around business context and AI tools",
+   "summary": "Celonis introduced an Enterprise AI Platform at its Celosphere conference, combining its Context Model and Apollo, which are generally available, with a new family of specialized foundation models in private preview. The launch gives enterprise customers a platform for connecting business-operational context with AI tools and agents.",
+   "source_url": "https://www.celonis.com/news/press/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations",
+   "published_date": "2026-12-02",
+   "company": "Celonis",
+   "category": "product launch",
+   "citations": [
+    "https://www.celonis.com/news/press/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-02",
+   "id": "8df84f0c1fda"
+  },
+  {
+   "title": "EU AI Act ban on AI nudification apps and specified abusive content starts applying",
+   "summary": "From December 2, the EU AI Act prohibits covered AI systems that generate or manipulate non-consensual intimate or sexually explicit material, as well as child sexual abuse material. The rules apply to placing such systems on the EU market and to using them for the prohibited purpose, making this a significant new AI-safety and compliance requirement.",
+   "source_url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+   "published_date": "2026-12-02",
+   "company": "European Union",
+   "category": "policy/safety",
+   "citations": [
+    "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-02",
+   "id": "d50536a1dd26"
+  }
+ ]
+}
