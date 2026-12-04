@@ -6,6 +6,306 @@
  "language": "en-GB",
  "items": [
   {
+   "id": "aidw-9b0bea9a8f22",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "title": "Claude Code 2.1.335 adds terminal setup for remote MCP connectors",
+   "content_text": "Claude Code 2.1.335 adds `claude mcp add --web`, allowing paid-plan users to register a remote MCP server as a claude.ai connector from the terminal. The release also reduces token use for subagent progress summaries in specified AWS-hosted sessions.",
+   "date_published": "2026-12-03T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-ccbf0b39057c",
+   "url": "https://x.com/claudeai/status/2128507514912407674",
+   "title": "Claude becomes available on Apple Watch",
+   "content_text": "Anthropic announced that Claude is now available on Apple Watch for all plans. Users can start a voice conversation from the watch or continue a recent one, with setup through the Claude iPhone app.",
+   "date_published": "2026-12-03T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "product launch"
+   ]
+  },
+  {
+   "id": "aidw-0f517d747c51",
+   "url": "https://x.com/OpenAI/status/2128337212819357795",
+   "title": "OpenAI joins major technology companies in supporting post-quantum cryptography migration",
+   "content_text": "OpenAI joined Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, and Oracle in a statement backing U.S. government guidance to move to NIST post-quantum cryptography standards as soon as possible. The companies said they are working to help organizations and governments implement the transition across the internet.",
+   "date_published": "2026-12-03T07:00:00Z",
+   "tags": [
+    "OpenAI",
+    "OpenAI and technology companies",
+    "security"
+   ]
+  },
+  {
+   "id": "aidw-500dccd76528",
+   "url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+   "title": "Google étend la gratuité de Tasks dans Gemini à la région MENA",
+   "content_text": "Google a annoncé que Tasks dans Gemini est désormais accessible sans frais aux utilisateurs de Gemini dans la région MENA. Cette extension régionale élargit l’accès à la fonction d’agent qui peut poursuivre des tâches dans le cloud après la fermeture du navigateur ou la mise en veille de l’ordinateur.",
+   "date_published": "2026-12-03T07:00:00Z",
+   "tags": [
+    "Google Gemini & DeepMind",
+    "Google",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-72ae3f3ec81d",
+   "url": "https://www.salesforce.com/news/stories/agent-identity-business-context",
+   "title": "Salesforce gives AI agents distinct identities and persistent business context",
+   "content_text": "Salesforce introduced Agent Identity and Agent Memory for enterprise agents. Identity assigns each agent scoped permissions, while memory provides shared business context, addressing access control and continuity as organizations deploy agents at scale.",
+   "date_published": "2026-12-03T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Salesforce",
+    "product launch"
+   ]
+  },
+  {
+   "id": "aidw-57f7856c73a5",
+   "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
+   "title": "Microsoft and Legal Services Corporation launch a one-year Copilot legal-aid pilot",
+   "content_text": "Microsoft and the Legal Services Corporation announced a one-year pilot for seven civil legal-aid organizations to test responsible uses of Microsoft 365 Copilot. Microsoft will provide $200,000 in grant funding, $80,000 in Azure sponsorship, licenses, training, and implementation support; some participants will also explore custom agents for specific use cases.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "Microsoft Copilot & Microsoft 365",
+    "Microsoft",
+    "partnership/deal"
+   ]
+  },
+  {
+   "id": "aidw-0b827df49183",
+   "url": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration/",
+   "title": "Snowflake expands Microsoft collaboration with Azure investment and Foundry integrations",
+   "content_text": "Snowflake and Microsoft announced an expanded multi-year collaboration, including a multi-billion-dollar Snowflake commitment to Azure infrastructure over approximately five years. The companies also described deeper Microsoft Foundry and Copilot integrations and broader OneLake interoperability, expanding joint options for agentic AI and data workloads.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "Azure AI & Microsoft Foundry",
+    "Microsoft",
+    "partnership/deal"
+   ]
+  },
+  {
+   "id": "aidw-63711d814a5d",
+   "url": "https://learn.microsoft.com/en-us/azure/databricks/release-notes/product/2026/december",
+   "title": "Azure Databricks AI Runtime adds general availability for RTX PRO 6000 GPUs",
+   "content_text": "Azure Databricks AI Runtime now supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory, as a generally available option. This adds a new GPU configuration for AI Runtime workloads on Azure Databricks.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "Azure AI & Microsoft Foundry",
+    "Microsoft",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-8e74481877e0",
+   "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026",
+   "title": "Azure announces Foundry Local GA and agent capabilities for sovereign, industrial deployments",
+   "content_text": "Microsoft announced that Foundry Local is generally available on Azure Local, enabling organizations to evaluate and run models alongside local data, including in supported disconnected environments. The same Ignite update introduced a preview of Foundry Agent Service for building and orchestrating agents in customers’ own environments, extending Azure AI options for sensitive and operationally constrained settings.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "Azure AI & Microsoft Foundry",
+    "Microsoft",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-2ba2953ad3a9",
+   "url": "https://blog.github.com/changelog/feed/",
+   "title": "GitHub adds per-model token breakdown to the AI usage REST API",
+   "content_text": "GitHub announced a per-model token breakdown for the AI usage REST API. This provides a model-level view of token usage in the API, helping developers and administrators distinguish usage across models.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-a7bb43451186",
+   "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+   "title": "GitHub Actions begins default blocking of pull_request_target in affected public repositories",
+   "content_text": "GitHub Actions began blocking pull_request_target workflows by default in affected public repositories on December 2, unless an applicable Actions event policy explicitly allows them. GitHub described the Changelog entry as a reminder of the previously announced enforcement date; the change is intended to reduce risks from running untrusted fork code with access to repository secrets.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "security"
+   ]
+  },
+  {
+   "id": "aidw-1dbc2172fa4a",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "title": "Anthropic reports findings from a longitudinal study of Claude users’ wellbeing",
+   "content_text": "Anthropic reported a paid observational study of about 2,000 Claude users, with roughly 600 followed up six months later. It found that usage volume was not strongly associated with wellbeing, while more intentional use tended to coincide with higher wellbeing; the study is observational and does not establish causation.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "research"
+   ]
+  },
+  {
+   "id": "aidw-276e5717eafe",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "title": "Anthropic joins industry statement urging a transition to post-quantum cryptography",
+   "content_text": "Anthropic joined Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle in supporting U.S. government guidance to migrate to NIST post-quantum cryptography standards. The companies said they are working to help organizations and governments implement the transition across the internet.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "security"
+   ]
+  },
+  {
+   "id": "aidw-5999cff9bcca",
+   "url": "https://claude.com/docs/cowork/changelog",
+   "title": "Claude Desktop changelog says Code Mode is coming to the Code tab",
+   "content_text": "The Claude Desktop changelog dated December 2 says experimental Code Mode is coming to the Code tab. The same entry also documents automatic updates for plugins in local Code sessions when their marketplaces have auto-update enabled.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "roadmap/preview"
+   ]
+  },
+  {
+   "id": "aidw-d50f661e3b80",
+   "url": "https://claude.com/docs/government/changelog",
+   "title": "Claude for Government changelog updates plugin-file restrictions and update checks",
+   "content_text": "The Claude for Government changelog entry 2026.12.02.1 changes the Plugins card to reject additional files in skills added individually. It also adds an optional check for updates from releases.claude.com for networks that block api.anthropic.com.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-3109528911a2",
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "title": "OpenAI reaches a new agreement with SpaceX to keep its models on Build",
+   "content_text": "OpenAI said it reached a new agreement with SpaceX that will keep OpenAI models, including Astra, available in Build, formerly Cursor. The companies said technical progress made the continued availability possible, preserving access to OpenAI models in a developer tool.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "OpenAI",
+    "OpenAI and SpaceX",
+    "partnership/deal"
+   ]
+  },
+  {
+   "id": "aidw-a7ba952ed867",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "title": "OpenAI and Salesforce expand partnership with ChatGPT and dots workflows",
+   "content_text": "OpenAI and Salesforce expanded their partnership with a beta Salesforce plugin that brings sales, marketing, and revenue-operations workflows into ChatGPT, including voice interactions and tasks delegated to dots. Salesforce also plans broader use of OpenAI products, extending the collaboration across both companies’ platforms.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "OpenAI",
+    "OpenAI and Salesforce",
+    "partnership/deal"
+   ]
+  },
+  {
+   "id": "aidw-aaac71966cd9",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "title": "Google lance Gemini 4 Live et Gemini 4 Live Translate",
+   "content_text": "Google a présenté deux nouveaux modèles audio : Gemini 4 Live pour des conversations vocales plus rapides et une assistance audiovisuelle en temps réel, et Gemini 4 Live Translate pour la traduction vocale en direct dans plus de 70 langues. Le déploiement concerne notamment Gemini Live, Search Live, Google Traduction, Google Meet, Google AI Studio et l’API Gemini Live.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "Google Gemini & DeepMind",
+    "Google",
+    "model release"
+   ]
+  },
+  {
+   "id": "aidw-1bedb229985b",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+   "title": "Berkeley researchers introduce FrontierCS 2 benchmark for AI research agents",
+   "content_text": "Berkeley AI Research introduced FrontierCS 2, a benchmark built around open-ended computer-science research tasks to test whether agents can improve actual research rather than only solve programming puzzles. The benchmark focuses attention on evaluating AI systems against research workflows and measurable improvements.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Berkeley AI Research",
+    "research"
+   ]
+  },
+  {
+   "id": "aidw-25611e051760",
+   "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+   "title": "Meta brings its Muse AI agent to a $299 pocket device",
+   "content_text": "Meta began selling the Muse Charm, a compact AI device built around its Muse agent, according to The Decoder’s report. The device brings agent access into dedicated hardware, with the report noting availability for U.S. buyers and a later, undated EU rollout.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Meta",
+    "product launch"
+   ]
+  },
+  {
+   "id": "aidw-35709a2b033c",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "title": "Google releases Gemini 4 Live and real-time translation capabilities",
+   "content_text": "Google’s Gemini API release notes announced Gemini 4 Live, alongside Gemini 4 Live Translate for real-time translation. The additions extend Google’s live voice-model offerings and developer access to conversational and translation capabilities.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Google",
+    "model release"
+   ]
+  },
+  {
+   "id": "aidw-3833997be95f",
+   "url": "https://allenai.org/blog/molmoweb2",
+   "title": "Ai2 releases MolmoWeb 2 open visual web agents and training data",
+   "content_text": "Ai2 released MolmoWeb 2, a family of visual web agents in three sizes, together with model weights and training data. The open release gives developers and researchers resources to build and study agents capable of long-horizon browsing tasks.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Allen Institute for AI (Ai2)",
+    "model release"
+   ]
+  },
+  {
+   "id": "aidw-de12db5f7806",
+   "url": "https://www.loyensloeff.com/insights/news--events/news/ai-act-transparency-obligations-from-rules-to-practical-implementation",
+   "title": "EU AI Act content-marking transition ends for generative systems already on the market",
+   "content_text": "The transitional period ended for providers of generative AI systems already placed on the market before August 2, 2026, requiring covered outputs to be marked as AI-generated or manipulated. This is a distinct transparency-compliance milestone from the separate AI Act prohibition that also began applying on December 2.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "European Union",
+    "policy/safety"
+   ]
+  },
+  {
+   "id": "aidw-f5ad9bb7de4a",
+   "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing",
+   "title": "Serve Robotics launches a foundation model for shared pedestrian spaces",
+   "content_text": "Serve Robotics introduced an end-to-end Shared-Space Foundation Model designed to help delivery robots navigate areas shared with pedestrians. The company says it will power its fleet’s autonomy system and reduce remote-supervisor interventions in crowded environments, extending foundation-model development into physical AI.",
+   "date_published": "2026-12-02T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Serve Robotics",
+    "model release"
+   ]
+  },
+  {
+   "id": "aidw-135c57d879b6",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all",
+   "title": "Los conectores federados de Copilot permiten crear, actualizar y eliminar contenido",
+   "content_text": "Los conectores federados de Copilot ahora pueden crear, actualizar y eliminar contenido en servicios de terceros desde Copilot Chat, no solo leerlo. Microsoft indica que cada acción requiere confirmación explícita del usuario y que los administradores pueden controlar o deshabilitar los conectores; las notas abarcan el 17 de noviembre al 1 de diciembre y no precisan cuándo se desplegó esta función exactamente.",
+   "date_published": "2026-12-01T07:00:00Z",
+   "tags": [
+    "Microsoft Copilot & Microsoft 365",
+    "Microsoft",
+    "feature update"
+   ]
+  },
+  {
    "id": "aidw-4715764458e0",
    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
    "title": "Claude becomes available on premises through AWS AI Factories",
@@ -99,18 +399,6 @@
     "AI news, innovation & trends",
     "European Union",
     "policy/safety"
-   ]
-  },
-  {
-   "id": "aidw-135c57d879b6",
-   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all",
-   "title": "Planner incorpora chat de Planner Agent en planes básicos",
-   "content_text": "Las notas de Microsoft 365 Copilot del 1 de diciembre incluyen chat integrado de Planner Agent en los planes básicos de Planner, con preguntas en lenguaje natural, búsqueda inteligente de tareas y gestión de tareas dentro del plan. Microsoft presenta la mejora como acceso conversacional a Planner sin salir de la interfaz; la documentación agrupa las actualizaciones del 17 de noviembre al 1 de diciembre, así que no confirma el día exacto de despliegue de esta capacidad.",
-   "date_published": "2026-12-01T07:00:00Z",
-   "tags": [
-    "Microsoft Copilot & Microsoft 365",
-    "Microsoft",
-    "feature update"
    ]
   },
   {
@@ -291,18 +579,6 @@
     "Google Gemini & DeepMind",
     "Google DeepMind",
     "research"
-   ]
-  },
-  {
-   "id": "aidw-9b0bea9a8f22",
-   "url": "https://code.claude.com/docs/en/changelog",
-   "title": "Claude Code 2.1.326 adds Code Mode support for agent teams",
-   "content_text": "Claude Code version 2.1.326, dated November 16, adds support for enabling Code Mode while agent teams are active; sessions with teams start in Code Mode when it has already been enabled. The release also adds a startup warning for incomplete tool rules and several smaller status, plugin, and interface improvements.",
-   "date_published": "2026-11-16T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
    ]
   },
   {
@@ -762,18 +1038,6 @@
    ]
   },
   {
-   "id": "aidw-5999cff9bcca",
-   "url": "https://claude.com/docs/cowork/changelog",
-   "title": "Claude Desktop adds message styles and sound to plugin themes",
-   "content_text": "Claude Desktop version 6.28899.6 includes message styles and sound for plugin themes in its Code section. The release notes report no general user-facing changes, but this is a specific customization update for Claude Code plugin themes.",
-   "date_published": "2026-11-20T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
    "id": "aidw-e2b6407cfa68",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
    "title": "Google releases Gemini 4 Neon for coding and enterprise workflows",
@@ -939,270 +1203,6 @@
     "VS Code, GitHub & developer tools",
     "GitHub",
     "pricing/licensing"
-   ]
-  },
-  {
-   "id": "aidw-c5907ec7c855",
-   "url": "https://devblogs.microsoft.com/microsoft365dev/action-required-update-app-only-permissions-for-sharepoint-tenant-app-catalog-writes/",
-   "title": "Microsoft calls for updated permissions for SharePoint tenant App Catalog writes",
-   "content_text": "Microsoft published an action-required notice about app-only permission changes for writes to the SharePoint tenant App Catalog. Developers and administrators with affected integrations are asked to review and update their permission setup.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "Microsoft",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-d65cdf0d4b4b",
-   "url": "https://x.com/Azure/status/2125635626644930838",
-   "title": "Microsoft Foundry adds GPT-6.2 models and new partner offerings",
-   "content_text": "Microsoft Azure announced that GPT-6.2 Astra and Sol are generally available in Foundry Models, alongside MAI coding models and offerings from fal, Meta Muse and Baseten. The additions broaden the model and inference options developers can access through Foundry.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "Microsoft",
-    "model release"
-   ]
-  },
-  {
-   "id": "aidw-07b4e95a0768",
-   "url": "https://www.anthropic.com/research/working-with-ai",
-   "title": "Anthropic reports findings from interviews with 58 enterprise customers about AI at work",
-   "content_text": "Anthropic published research drawing on interviews with 58 enterprise customers about how AI is changing their work. The reported findings suggest firms more often see AI increasing output than cutting costs, and are hiring less rather than laying people off, adding field evidence to discussions about AI’s workplace effects.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "research"
-   ]
-  },
-  {
-   "id": "aidw-9e640d54cb60",
-   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-   "title": "Anthropic migrates its Messages API from Python to Rust",
-   "content_text": "Anthropic migrated its Messages API, which serves customers and products including Claude Code and Cowork, from Python to Rust. The migration uses about 70% less CPU per request and reduces median time to first token by about 20%; Claude agents helped verify parity between the old and new services and address differences.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-448a7478fb36",
-   "url": "https://global.fujitsu/en-global/pr/news/2026/11/25-01",
-   "title": "Fujitsu joins OpenAI’s Daybreak Defense Network and launches a security assessment service",
-   "content_text": "Fujitsu expanded its collaboration with OpenAI by joining the Daybreak Defense Network, OpenAI’s cyber defense partner program. Fujitsu announced a related vulnerability assessment service using OpenAI Daybreak capabilities, extending the partnership into customer-facing cybersecurity services.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI and Fujitsu",
-    "partnership/deal"
-   ]
-  },
-  {
-   "id": "aidw-8c8527ff58b2",
-   "url": "https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8",
-   "title": "OpenAI reports elevated errors across ChatGPT, ChatGPT Work, and Codex Cloud",
-   "content_text": "OpenAI’s status page reported elevated conversation errors affecting ChatGPT, ChatGPT Work, and Codex Cloud on November 25, then marked the incident resolved. The disruption affected several core OpenAI products at once.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "other"
-   ]
-  },
-  {
-   "id": "aidw-bd7f491f7ee6",
-   "url": "https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H",
-   "title": "OpenAI reports a Codex GitHub reviews and pull-request disruption",
-   "content_text": "OpenAI reported elevated errors affecting Codex GitHub reviews and pull-request merges beginning November 25, and marked the disruption resolved on November 26. The incident interrupted Codex’s automated GitHub workflows.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "other"
-   ]
-  },
-  {
-   "id": "aidw-ce0bee161855",
-   "url": "https://x.com/sama/status/2125638790593274259",
-   "title": "OpenAI begins customer testing of Private Inference",
-   "content_text": "OpenAI began testing Private Inference, an offering within OpenAI Private Intelligence, with a small group of customers. Sam Altman said the initiative is intended to strengthen privacy protections so frontier AI can be useful for more business work.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "policy/safety"
-   ]
-  },
-  {
-   "id": "aidw-4a0346588ff9",
-   "url": "https://blog.google/intl/en-au/feed/telstras-santa-hotline-gets-a-gemini-upgrade/",
-   "title": "Telstra upgrades its Santa hotline with Gemini conversational AI",
-   "content_text": "Google highlighted Telstra’s returning Free Calls to Santa hotline, rebuilt with CX Agent Studio in Gemini for customer experience. The upgraded service moves beyond scripted prompts to two-way conversation using Google DeepMind’s composite voice model, bringing Gemini-powered speech and reasoning to a public-facing seasonal experience.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "Google Gemini & DeepMind",
-    "Google",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-dd94f7af62fb",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "title": "Google DeepMind applies Antigravity skills to identify molecules from mass spectra",
-   "content_text": "Google DeepMind introduced Mass Spec Skills for Google Antigravity, a workflow for turning mass-spectrometry peak lists into candidate molecular structures. The post reports testing the skills with Gemini 3.8 Flash, Gemini 4 Argon and Gemini 4 Carbon, illustrating an agent-assisted scientific workflow.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "Google Gemini & DeepMind",
-    "Google DeepMind",
-    "research"
-   ]
-  },
-  {
-   "id": "aidw-61cb6e1f95ec",
-   "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-   "title": "Amazon and Meta reportedly discuss access for Muse",
-   "content_text": "TechCrunch reports that Amazon and Meta are discussing a change to Amazon’s restrictions affecting Meta’s Muse AI agent. The talks are not a completed agreement, but a resolution could let Muse operate more directly in Amazon’s commerce environment and broaden the reach of agent-led shopping.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Amazon and Meta",
-    "partnership/deal"
-   ]
-  },
-  {
-   "id": "aidw-82010d5f2ced",
-   "url": "https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/",
-   "title": "Ant Group releases MIT-licensed Ling-3.2-air multimodal model",
-   "content_text": "Ant Group released Ling-3.2-air, a multimodal model that handles text, images, and video and is designed for professional tasks using software tools. Its weights are downloadable and commercially adaptable under the MIT license, broadening access to another open model.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Ant Group",
-    "model release"
-   ]
-  },
-  {
-   "id": "aidw-c13d21f174fd",
-   "url": "https://sixsixai.com/news/2026-11-25-ai-news/",
-   "title": "Baidu releases ERNIE 5.5 Flash Preview weights under Apache 2.0",
-   "content_text": "Baidu released the ERNIE 5.5 Flash Preview model weights under the Apache 2.0 license, adding a permissively licensed model to the open-weight field. The cited briefing cautions that the preview’s performance, stability, and compatibility still require independent assessment.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Baidu",
-    "model release"
-   ]
-  },
-  {
-   "id": "aidw-ceb154a1b093",
-   "url": "https://www.lemonde.fr/en/economy/article/2026/11/25/eu-plans-50-billion-investment-in-ai-and-quantum-computing_6788115_19.html",
-   "title": "EU plans a €50 billion fund for AI and quantum technologies",
-   "content_text": "The EU announced plans to build a fund targeting up to €50 billion to support AI and quantum computing. The proposal signals a substantial public-financing push to strengthen the bloc’s technology sector, though it is a plan rather than completed investment.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "European Union",
-    "partnership/deal"
-   ]
-  },
-  {
-   "id": "aidw-e564d5e07b4c",
-   "url": "https://www.nio.com/news/20261125001",
-   "title": "NIO unveils WorldModel 3.0 and NOMI Intelligence 4.0",
-   "content_text": "NIO unveiled its WorldModel (NWM) 3.0 and NOMI Intelligence 4.0 at its NIO IN event and announced rollout plans. The updates combine the automaker’s foundation-model portfolio and agent framework with its vehicle systems, extending AI development into automotive products.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "NIO",
-    "model release"
-   ]
-  },
-  {
-   "id": "aidw-e97fae54855e",
-   "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-   "title": "AI is taking on calculations that once occupied theoretical physicists for a day",
-   "content_text": "Ars Technica reports that frontier AI is already solving physics problems whose calculations previously took leading physicists a full day. Researchers are also using AI to search literature and handle calculations that were once too lengthy, illustrating growing practical adoption in scientific work.",
-   "date_published": "2026-11-25T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "AI research community",
-    "research"
-   ]
-  },
-  {
-   "id": "aidw-79818b345c93",
-   "url": "https://devblogs.microsoft.com/microsoft365dev/copilot-ux-components-now-available-in-cowork-with-plugins-spfx-roadmap-update-for-november-2026",
-   "title": "Copilot UX components become available in Copilot Cowork as plugins",
-   "content_text": "Microsoft announced that Copilot UX components are now supported in Copilot Cowork and can be packaged as plugins. This extends interactive SharePoint Framework experiences into Cowork as well as standard Copilot chat, where components can surface in response to what people ask.",
-   "date_published": "2026-11-24T07:00:00Z",
-   "tags": [
-    "Microsoft Copilot & Microsoft 365",
-    "Microsoft",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-9cf662ac4638",
-   "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-will-bring-the-new-windows-11-search-to-vertical-taskbars",
-   "title": "Microsoft confirms redesigned Windows Search will support vertical taskbars",
-   "content_text": "Microsoft confirmed that the redesigned Windows 11 Search experience will support additional taskbar positions, including vertical taskbars, beyond the standard bottom layout. This extends the placement options for the new Search experience; Windows Central reported the confirmation on November 24.",
-   "date_published": "2026-11-24T07:00:00Z",
-   "tags": [
-    "Windows, Autopilot & Intune",
-    "Microsoft",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-138f6789a511",
-   "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
-   "title": "Microsoft outlines new Microsoft Foundry capabilities at Ignite 2026",
-   "content_text": "Microsoft’s Ignite roundup lists the Foundry Dev Pack and Foundry CLI (`azd ai`) as generally available, alongside other updates to agents, evaluation and models. It also describes previews such as Programmed Training and capabilities for agent evaluation and optimization, giving developers new tooling and deployment options across the Foundry stack.",
-   "date_published": "2026-11-24T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "Microsoft",
-    "product launch"
-   ]
-  },
-  {
-   "id": "aidw-1dd6d5a7b8fd",
-   "url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
-   "title": "GitHub announces more predictable notifications on GitHub.com",
-   "content_text": "GitHub will change how notification subscriptions and reasons work, beginning December 1. Routine actions such as commenting will no longer resubscribe someone who manually unsubscribed, and reason ordering and email headers will change; users with filters or automations may need to review them.",
-   "date_published": "2026-11-24T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "GitHub",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-54e28abd078e",
-   "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.116-1",
-   "title": "GitHub Copilot CLI 1.0.116-1 adds MCP endpoint warnings and fixes",
-   "content_text": "GitHub published Copilot CLI prerelease 1.0.116-1 with a warning when a plugin and standalone MCP server use the same endpoint. It also fixes pending-prompt cancellation, idle-session display and Unix command cleanup, and reduces memory growth in long sessions.",
-   "date_published": "2026-11-24T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "GitHub",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-7c1976ade8ed",
-   "url": "https://x.com/code/status/2125258140249632951",
-   "title": "VS Code previews experimental chat view modes",
-   "content_text": "VS Code’s official account announced an experimental View Mode option for chat, letting users switch between Verbose, focused and Compact views without starting a new conversation. The change offers more control over how much detail appears in the chat interface.",
-   "date_published": "2026-11-24T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "Microsoft",
-    "feature update"
    ]
   }
  ]

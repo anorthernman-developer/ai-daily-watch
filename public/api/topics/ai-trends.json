@@ -2,8 +2,108 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 144,
+ "count": 151,
  "items": [
+  {
+   "id": "72ae3f3ec81d",
+   "title": "Salesforce gives AI agents distinct identities and persistent business context",
+   "summary": "Salesforce introduced Agent Identity and Agent Memory for enterprise agents. Identity assigns each agent scoped permissions, while memory provides shared business context, addressing access control and continuity as organizations deploy agents at scale.",
+   "source_url": "https://www.salesforce.com/news/stories/agent-identity-business-context",
+   "published_date": "2026-12-03",
+   "company": "Salesforce",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.salesforce.com/news/stories/agent-identity-business-context"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "1bedb229985b",
+   "title": "Berkeley researchers introduce FrontierCS 2 benchmark for AI research agents",
+   "summary": "Berkeley AI Research introduced FrontierCS 2, a benchmark built around open-ended computer-science research tasks to test whether agents can improve actual research rather than only solve programming puzzles. The benchmark focuses attention on evaluating AI systems against research workflows and measurable improvements.",
+   "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+   "published_date": "2026-12-02",
+   "company": "Berkeley AI Research",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/",
+    "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "25611e051760",
+   "title": "Meta brings its Muse AI agent to a $299 pocket device",
+   "summary": "Meta began selling the Muse Charm, a compact AI device built around its Muse agent, according to The Decoder’s report. The device brings agent access into dedicated hardware, with the report noting availability for U.S. buyers and a later, undated EU rollout.",
+   "source_url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+   "published_date": "2026-12-02",
+   "company": "Meta",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://aienews.org/digest/2026-12-02",
+    "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "35709a2b033c",
+   "title": "Google releases Gemini 4 Live and real-time translation capabilities",
+   "summary": "Google’s Gemini API release notes announced Gemini 4 Live, alongside Gemini 4 Live Translate for real-time translation. The additions extend Google’s live voice-model offerings and developer access to conversational and translation capabilities.",
+   "source_url": "https://aistudio.google.com/docs/changelog",
+   "published_date": "2026-12-02",
+   "company": "Google",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://aistudio.google.com/docs/changelog"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "3833997be95f",
+   "title": "Ai2 releases MolmoWeb 2 open visual web agents and training data",
+   "summary": "Ai2 released MolmoWeb 2, a family of visual web agents in three sizes, together with model weights and training data. The open release gives developers and researchers resources to build and study agents capable of long-horizon browsing tasks.",
+   "source_url": "https://allenai.org/blog/molmoweb2",
+   "published_date": "2026-12-02",
+   "company": "Allen Institute for AI (Ai2)",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://allenai.org/blog/molmoweb2"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "de12db5f7806",
+   "title": "EU AI Act content-marking transition ends for generative systems already on the market",
+   "summary": "The transitional period ended for providers of generative AI systems already placed on the market before August 2, 2026, requiring covered outputs to be marked as AI-generated or manipulated. This is a distinct transparency-compliance milestone from the separate AI Act prohibition that also began applying on December 2.",
+   "source_url": "https://www.loyensloeff.com/insights/news--events/news/ai-act-transparency-obligations-from-rules-to-practical-implementation",
+   "published_date": "2026-12-02",
+   "company": "European Union",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.loyensloeff.com/insights/news--events/news/ai-act-transparency-obligations-from-rules-to-practical-implementation"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "f5ad9bb7de4a",
+   "title": "Serve Robotics launches a foundation model for shared pedestrian spaces",
+   "summary": "Serve Robotics introduced an end-to-end Shared-Space Foundation Model designed to help delivery robots navigate areas shared with pedestrians. The company says it will power its fleet’s autonomy system and reduce remote-supervisor interventions in crowded environments, extending foundation-model development into physical AI.",
+   "source_url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing",
+   "published_date": "2026-12-02",
+   "company": "Serve Robotics",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing"
+   ],
+   "briefing": "2026-12-04"
+  },
   {
    "id": "6ec213d85b0d",
    "title": "Z.ai makes GLM-5.4 API available across its platform and partner ecosystems",

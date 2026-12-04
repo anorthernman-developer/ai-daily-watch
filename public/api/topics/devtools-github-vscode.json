@@ -2,8 +2,36 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 139,
+ "count": 141,
  "items": [
+  {
+   "id": "2ba2953ad3a9",
+   "title": "GitHub adds per-model token breakdown to the AI usage REST API",
+   "summary": "GitHub announced a per-model token breakdown for the AI usage REST API. This provides a model-level view of token usage in the API, helping developers and administrators distinguish usage across models.",
+   "source_url": "https://blog.github.com/changelog/feed/",
+   "published_date": "2026-12-02",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/feed/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "a7bb43451186",
+   "title": "GitHub Actions begins default blocking of pull_request_target in affected public repositories",
+   "summary": "GitHub Actions began blocking pull_request_target workflows by default in affected public repositories on December 2, unless an applicable Actions event policy explicitly allows them. GitHub described the Changelog entry as a reminder of the previously announced enforcement date; the change is intended to reduce risks from running untrusted fork code with access to repository secrets.",
+   "source_url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+   "published_date": "2026-12-02",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+   ],
+   "briefing": "2026-12-04"
+  },
   {
    "id": "0e28fd2de1a6",
    "title": "GitHub is ending its preview of targeted organization Copilot model rules",

@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T07:09:37+00:00",
+ "count": 25,
+ "items": [
+  {
+   "id": "135c57d879b6",
+   "title": "Los conectores federados de Copilot permiten crear, actualizar y eliminar contenido",
+   "summary": "Los conectores federados de Copilot ahora pueden crear, actualizar y eliminar contenido en servicios de terceros desde Copilot Chat, no solo leerlo. Microsoft indica que cada acción requiere confirmación explícita del usuario y que los administradores pueden controlar o deshabilitar los conectores; las notas abarcan el 17 de noviembre al 1 de diciembre y no precisan cuándo se desplegó esta función exactamente.",
+   "source_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all",
+   "published_date": "2026-12-01",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "57f7856c73a5",
+   "title": "Microsoft and Legal Services Corporation launch a one-year Copilot legal-aid pilot",
+   "summary": "Microsoft and the Legal Services Corporation announced a one-year pilot for seven civil legal-aid organizations to test responsible uses of Microsoft 365 Copilot. Microsoft will provide $200,000 in grant funding, $80,000 in Azure sponsorship, licenses, training, and implementation support; some participants will also explore custom agents for specific use cases.",
+   "source_url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
+   "published_date": "2026-12-02",
+   "company": "Microsoft",
+   "category": "partnership/deal",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "0b827df49183",
+   "title": "Snowflake expands Microsoft collaboration with Azure investment and Foundry integrations",
+   "summary": "Snowflake and Microsoft announced an expanded multi-year collaboration, including a multi-billion-dollar Snowflake commitment to Azure infrastructure over approximately five years. The companies also described deeper Microsoft Foundry and Copilot integrations and broader OneLake interoperability, expanding joint options for agentic AI and data workloads.",
+   "source_url": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration/",
+   "published_date": "2026-12-02",
+   "company": "Microsoft",
+   "category": "partnership/deal",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "63711d814a5d",
+   "title": "Azure Databricks AI Runtime adds general availability for RTX PRO 6000 GPUs",
+   "summary": "Azure Databricks AI Runtime now supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory, as a generally available option. This adds a new GPU configuration for AI Runtime workloads on Azure Databricks.",
+   "source_url": "https://learn.microsoft.com/en-us/azure/databricks/release-notes/product/2026/december",
+   "published_date": "2026-12-02",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://learn.microsoft.com/en-us/azure/databricks/release-notes/product/2026/december"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "8e74481877e0",
+   "title": "Azure announces Foundry Local GA and agent capabilities for sovereign, industrial deployments",
+   "summary": "Microsoft announced that Foundry Local is generally available on Azure Local, enabling organizations to evaluate and run models alongside local data, including in supported disconnected environments. The same Ignite update introduced a preview of Foundry Agent Service for building and orchestrating agents in customers’ own environments, extending Azure AI options for sensitive and operationally constrained settings.",
+   "source_url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026",
+   "published_date": "2026-12-02",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "2ba2953ad3a9",
+   "title": "GitHub adds per-model token breakdown to the AI usage REST API",
+   "summary": "GitHub announced a per-model token breakdown for the AI usage REST API. This provides a model-level view of token usage in the API, helping developers and administrators distinguish usage across models.",
+   "source_url": "https://blog.github.com/changelog/feed/",
+   "published_date": "2026-12-02",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/feed/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "a7bb43451186",
+   "title": "GitHub Actions begins default blocking of pull_request_target in affected public repositories",
+   "summary": "GitHub Actions began blocking pull_request_target workflows by default in affected public repositories on December 2, unless an applicable Actions event policy explicitly allows them. GitHub described the Changelog entry as a reminder of the previously announced enforcement date; the change is intended to reduce risks from running untrusted fork code with access to repository secrets.",
+   "source_url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+   "published_date": "2026-12-02",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "1dbc2172fa4a",
+   "title": "Anthropic reports findings from a longitudinal study of Claude users’ wellbeing",
+   "summary": "Anthropic reported a paid observational study of about 2,000 Claude users, with roughly 600 followed up six months later. It found that usage volume was not strongly associated with wellbeing, while more intentional use tended to coincide with higher wellbeing; the study is observational and does not establish causation.",
+   "source_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "published_date": "2026-12-02",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://theagenttimes.com/articles/anthropic-reports-modest-link-between-intentional-ai-use-and-4f6b9a15",
+    "https://theagenttimes.com/agents/article/anthropic-reports-modest-link-between-intentional-ai-use-and-4f6b9a15",
+    "https://www.anthropic.com/research/wellbeing-ai-use"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "276e5717eafe",
+   "title": "Anthropic joins industry statement urging a transition to post-quantum cryptography",
+   "summary": "Anthropic joined Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle in supporting U.S. government guidance to migrate to NIST post-quantum cryptography standards. The companies said they are working to help organizations and governments implement the transition across the internet.",
+   "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "published_date": "2026-12-02",
+   "company": "Anthropic",
+   "category": "security",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "5999cff9bcca",
+   "title": "Claude Desktop changelog says Code Mode is coming to the Code tab",
+   "summary": "The Claude Desktop changelog dated December 2 says experimental Code Mode is coming to the Code tab. The same entry also documents automatic updates for plugins in local Code sessions when their marketplaces have auto-update enabled.",
+   "source_url": "https://claude.com/docs/cowork/changelog",
+   "published_date": "2026-12-02",
+   "company": "Anthropic",
+   "category": "roadmap/preview",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/docs/cowork/changelog"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "d50f661e3b80",
+   "title": "Claude for Government changelog updates plugin-file restrictions and update checks",
+   "summary": "The Claude for Government changelog entry 2026.12.02.1 changes the Plugins card to reject additional files in skills added individually. It also adds an optional check for updates from releases.claude.com for networks that block api.anthropic.com.",
+   "source_url": "https://claude.com/docs/government/changelog",
+   "published_date": "2026-12-02",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/docs/government/changelog"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "9b0bea9a8f22",
+   "title": "Claude Code 2.1.335 adds terminal setup for remote MCP connectors",
+   "summary": "Claude Code 2.1.335 adds `claude mcp add --web`, allowing paid-plan users to register a remote MCP server as a claude.ai connector from the terminal. The release also reduces token use for subagent progress summaries in specified AWS-hosted sessions.",
+   "source_url": "https://code.claude.com/docs/en/changelog",
+   "published_date": "2026-12-03",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "ccbf0b39057c",
+   "title": "Claude becomes available on Apple Watch",
+   "summary": "Anthropic announced that Claude is now available on Apple Watch for all plans. Users can start a voice conversation from the watch or continue a recent one, with setup through the Claude iPhone app.",
+   "source_url": "https://x.com/claudeai/status/2128507514912407674",
+   "published_date": "2026-12-03",
+   "company": "Anthropic",
+   "category": "product launch",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://x.com/claudeai/status/2128507514912407674"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "3109528911a2",
+   "title": "OpenAI reaches a new agreement with SpaceX to keep its models on Build",
+   "summary": "OpenAI said it reached a new agreement with SpaceX that will keep OpenAI models, including Astra, available in Build, formerly Cursor. The companies said technical progress made the continued availability possible, preserving access to OpenAI models in a developer tool.",
+   "source_url": "https://x.com/OpenAI/status/2128275305320399293",
+   "published_date": "2026-12-02",
+   "company": "OpenAI and SpaceX",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2128275305320399293"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "a7ba952ed867",
+   "title": "OpenAI and Salesforce expand partnership with ChatGPT and dots workflows",
+   "summary": "OpenAI and Salesforce expanded their partnership with a beta Salesforce plugin that brings sales, marketing, and revenue-operations workflows into ChatGPT, including voice interactions and tasks delegated to dots. Salesforce also plans broader use of OpenAI products, extending the collaboration across both companies’ platforms.",
+   "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "published_date": "2026-12-02",
+   "company": "OpenAI and Salesforce",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/expanding-our-salesforce-partnership"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "0f517d747c51",
+   "title": "OpenAI joins major technology companies in supporting post-quantum cryptography migration",
+   "summary": "OpenAI joined Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, and Oracle in a statement backing U.S. government guidance to move to NIST post-quantum cryptography standards as soon as possible. The companies said they are working to help organizations and governments implement the transition across the internet.",
+   "source_url": "https://x.com/OpenAI/status/2128337212819357795",
+   "published_date": "2026-12-03",
+   "company": "OpenAI and technology companies",
+   "category": "security",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2128337212819357795"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "aaac71966cd9",
+   "title": "Google lance Gemini 4 Live et Gemini 4 Live Translate",
+   "summary": "Google a présenté deux nouveaux modèles audio : Gemini 4 Live pour des conversations vocales plus rapides et une assistance audiovisuelle en temps réel, et Gemini 4 Live Translate pour la traduction vocale en direct dans plus de 70 langues. Le déploiement concerne notamment Gemini Live, Search Live, Google Traduction, Google Meet, Google AI Studio et l’API Gemini Live.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "published_date": "2026-12-02",
+   "company": "Google",
+   "category": "model release",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "https://x.com/GoogleAI/status/2128176366466093527"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "500dccd76528",
+   "title": "Google étend la gratuité de Tasks dans Gemini à la région MENA",
+   "summary": "Google a annoncé que Tasks dans Gemini est désormais accessible sans frais aux utilisateurs de Gemini dans la région MENA. Cette extension régionale élargit l’accès à la fonction d’agent qui peut poursuivre des tâches dans le cloud après la fermeture du navigateur ou la mise en veille de l’ordinateur.",
+   "source_url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+   "published_date": "2026-12-03",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "1bedb229985b",
+   "title": "Berkeley researchers introduce FrontierCS 2 benchmark for AI research agents",
+   "summary": "Berkeley AI Research introduced FrontierCS 2, a benchmark built around open-ended computer-science research tasks to test whether agents can improve actual research rather than only solve programming puzzles. The benchmark focuses attention on evaluating AI systems against research workflows and measurable improvements.",
+   "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+   "published_date": "2026-12-02",
+   "company": "Berkeley AI Research",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/",
+    "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "25611e051760",
+   "title": "Meta brings its Muse AI agent to a $299 pocket device",
+   "summary": "Meta began selling the Muse Charm, a compact AI device built around its Muse agent, according to The Decoder’s report. The device brings agent access into dedicated hardware, with the report noting availability for U.S. buyers and a later, undated EU rollout.",
+   "source_url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+   "published_date": "2026-12-02",
+   "company": "Meta",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://aienews.org/digest/2026-12-02",
+    "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "35709a2b033c",
+   "title": "Google releases Gemini 4 Live and real-time translation capabilities",
+   "summary": "Google’s Gemini API release notes announced Gemini 4 Live, alongside Gemini 4 Live Translate for real-time translation. The additions extend Google’s live voice-model offerings and developer access to conversational and translation capabilities.",
+   "source_url": "https://aistudio.google.com/docs/changelog",
+   "published_date": "2026-12-02",
+   "company": "Google",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://aistudio.google.com/docs/changelog"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "3833997be95f",
+   "title": "Ai2 releases MolmoWeb 2 open visual web agents and training data",
+   "summary": "Ai2 released MolmoWeb 2, a family of visual web agents in three sizes, together with model weights and training data. The open release gives developers and researchers resources to build and study agents capable of long-horizon browsing tasks.",
+   "source_url": "https://allenai.org/blog/molmoweb2",
+   "published_date": "2026-12-02",
+   "company": "Allen Institute for AI (Ai2)",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://allenai.org/blog/molmoweb2"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "de12db5f7806",
+   "title": "EU AI Act content-marking transition ends for generative systems already on the market",
+   "summary": "The transitional period ended for providers of generative AI systems already placed on the market before August 2, 2026, requiring covered outputs to be marked as AI-generated or manipulated. This is a distinct transparency-compliance milestone from the separate AI Act prohibition that also began applying on December 2.",
+   "source_url": "https://www.loyensloeff.com/insights/news--events/news/ai-act-transparency-obligations-from-rules-to-practical-implementation",
+   "published_date": "2026-12-02",
+   "company": "European Union",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.loyensloeff.com/insights/news--events/news/ai-act-transparency-obligations-from-rules-to-practical-implementation"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "f5ad9bb7de4a",
+   "title": "Serve Robotics launches a foundation model for shared pedestrian spaces",
+   "summary": "Serve Robotics introduced an end-to-end Shared-Space Foundation Model designed to help delivery robots navigate areas shared with pedestrians. The company says it will power its fleet’s autonomy system and reduce remote-supervisor interventions in crowded environments, extending foundation-model development into physical AI.",
+   "source_url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing",
+   "published_date": "2026-12-02",
+   "company": "Serve Robotics",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "72ae3f3ec81d",
+   "title": "Salesforce gives AI agents distinct identities and persistent business context",
+   "summary": "Salesforce introduced Agent Identity and Agent Memory for enterprise agents. Identity assigns each agent scoped permissions, while memory provides shared business context, addressing access control and continuity as organizations deploy agents at scale.",
+   "source_url": "https://www.salesforce.com/news/stories/agent-identity-business-context",
+   "published_date": "2026-12-03",
+   "company": "Salesforce",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.salesforce.com/news/stories/agent-identity-business-context"
+   ],
+   "briefing": "2026-12-04"
+  }
+ ]
+}

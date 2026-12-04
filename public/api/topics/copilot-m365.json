@@ -2,12 +2,26 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 43,
+ "count": 44,
  "items": [
   {
+   "id": "57f7856c73a5",
+   "title": "Microsoft and Legal Services Corporation launch a one-year Copilot legal-aid pilot",
+   "summary": "Microsoft and the Legal Services Corporation announced a one-year pilot for seven civil legal-aid organizations to test responsible uses of Microsoft 365 Copilot. Microsoft will provide $200,000 in grant funding, $80,000 in Azure sponsorship, licenses, training, and implementation support; some participants will also explore custom agents for specific use cases.",
+   "source_url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
+   "published_date": "2026-12-02",
+   "company": "Microsoft",
+   "category": "partnership/deal",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
    "id": "135c57d879b6",
-   "title": "Planner incorpora chat de Planner Agent en planes básicos",
-   "summary": "Las notas de Microsoft 365 Copilot del 1 de diciembre incluyen chat integrado de Planner Agent en los planes básicos de Planner, con preguntas en lenguaje natural, búsqueda inteligente de tareas y gestión de tareas dentro del plan. Microsoft presenta la mejora como acceso conversacional a Planner sin salir de la interfaz; la documentación agrupa las actualizaciones del 17 de noviembre al 1 de diciembre, así que no confirma el día exacto de despliegue de esta capacidad.",
+   "title": "Los conectores federados de Copilot permiten crear, actualizar y eliminar contenido",
+   "summary": "Los conectores federados de Copilot ahora pueden crear, actualizar y eliminar contenido en servicios de terceros desde Copilot Chat, no solo leerlo. Microsoft indica que cada acción requiere confirmación explícita del usuario y que los administradores pueden controlar o deshabilitar los conectores; las notas abarcan el 17 de noviembre al 1 de diciembre y no precisan cuándo se desplegó esta función exactamente.",
    "source_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all",
    "published_date": "2026-12-01",
    "company": "Microsoft",
@@ -16,7 +30,7 @@
    "citations": [
     "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all"
    ],
-   "briefing": "2026-12-03"
+   "briefing": "2026-12-04"
   },
   {
    "id": "76766895d8bd",

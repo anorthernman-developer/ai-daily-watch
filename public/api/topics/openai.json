@@ -2,8 +2,50 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 71,
+ "count": 74,
  "items": [
+  {
+   "id": "0f517d747c51",
+   "title": "OpenAI joins major technology companies in supporting post-quantum cryptography migration",
+   "summary": "OpenAI joined Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, and Oracle in a statement backing U.S. government guidance to move to NIST post-quantum cryptography standards as soon as possible. The companies said they are working to help organizations and governments implement the transition across the internet.",
+   "source_url": "https://x.com/OpenAI/status/2128337212819357795",
+   "published_date": "2026-12-03",
+   "company": "OpenAI and technology companies",
+   "category": "security",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2128337212819357795"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "3109528911a2",
+   "title": "OpenAI reaches a new agreement with SpaceX to keep its models on Build",
+   "summary": "OpenAI said it reached a new agreement with SpaceX that will keep OpenAI models, including Astra, available in Build, formerly Cursor. The companies said technical progress made the continued availability possible, preserving access to OpenAI models in a developer tool.",
+   "source_url": "https://x.com/OpenAI/status/2128275305320399293",
+   "published_date": "2026-12-02",
+   "company": "OpenAI and SpaceX",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2128275305320399293"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "a7ba952ed867",
+   "title": "OpenAI and Salesforce expand partnership with ChatGPT and dots workflows",
+   "summary": "OpenAI and Salesforce expanded their partnership with a beta Salesforce plugin that brings sales, marketing, and revenue-operations workflows into ChatGPT, including voice interactions and tasks delegated to dots. Salesforce also plans broader use of OpenAI products, extending the collaboration across both companies’ platforms.",
+   "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "published_date": "2026-12-02",
+   "company": "OpenAI and Salesforce",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/expanding-our-salesforce-partnership"
+   ],
+   "briefing": "2026-12-04"
+  },
   {
    "id": "b6624dde2e23",
    "title": "OpenAI announces GPT-6.2 Cyber and up to $25 million in AWS credits",

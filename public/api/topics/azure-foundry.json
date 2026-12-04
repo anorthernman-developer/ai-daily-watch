@@ -2,8 +2,50 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 29,
+ "count": 32,
  "items": [
+  {
+   "id": "0b827df49183",
+   "title": "Snowflake expands Microsoft collaboration with Azure investment and Foundry integrations",
+   "summary": "Snowflake and Microsoft announced an expanded multi-year collaboration, including a multi-billion-dollar Snowflake commitment to Azure infrastructure over approximately five years. The companies also described deeper Microsoft Foundry and Copilot integrations and broader OneLake interoperability, expanding joint options for agentic AI and data workloads.",
+   "source_url": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration/",
+   "published_date": "2026-12-02",
+   "company": "Microsoft",
+   "category": "partnership/deal",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "63711d814a5d",
+   "title": "Azure Databricks AI Runtime adds general availability for RTX PRO 6000 GPUs",
+   "summary": "Azure Databricks AI Runtime now supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory, as a generally available option. This adds a new GPU configuration for AI Runtime workloads on Azure Databricks.",
+   "source_url": "https://learn.microsoft.com/en-us/azure/databricks/release-notes/product/2026/december",
+   "published_date": "2026-12-02",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://learn.microsoft.com/en-us/azure/databricks/release-notes/product/2026/december"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "8e74481877e0",
+   "title": "Azure announces Foundry Local GA and agent capabilities for sovereign, industrial deployments",
+   "summary": "Microsoft announced that Foundry Local is generally available on Azure Local, enabling organizations to evaluate and run models alongside local data, including in supported disconnected environments. The same Ignite update introduced a preview of Foundry Agent Service for building and orchestrating agents in customers’ own environments, extending Azure AI options for sensitive and operationally constrained settings.",
+   "source_url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026",
+   "published_date": "2026-12-02",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"
+   ],
+   "briefing": "2026-12-04"
+  },
   {
    "id": "c491591af03d",
    "title": "Azure Functions support for Java 8, 11, and 17 scheduled to end in 2027",

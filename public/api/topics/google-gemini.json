@@ -2,8 +2,37 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 83,
+ "count": 85,
  "items": [
+  {
+   "id": "500dccd76528",
+   "title": "Google étend la gratuité de Tasks dans Gemini à la région MENA",
+   "summary": "Google a annoncé que Tasks dans Gemini est désormais accessible sans frais aux utilisateurs de Gemini dans la région MENA. Cette extension régionale élargit l’accès à la fonction d’agent qui peut poursuivre des tâches dans le cloud après la fermeture du navigateur ou la mise en veille de l’ordinateur.",
+   "source_url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+   "published_date": "2026-12-03",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "aaac71966cd9",
+   "title": "Google lance Gemini 4 Live et Gemini 4 Live Translate",
+   "summary": "Google a présenté deux nouveaux modèles audio : Gemini 4 Live pour des conversations vocales plus rapides et une assistance audiovisuelle en temps réel, et Gemini 4 Live Translate pour la traduction vocale en direct dans plus de 70 langues. Le déploiement concerne notamment Gemini Live, Search Live, Google Traduction, Google Meet, Google AI Studio et l’API Gemini Live.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "published_date": "2026-12-02",
+   "company": "Google",
+   "category": "model release",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "https://x.com/GoogleAI/status/2128176366466093527"
+   ],
+   "briefing": "2026-12-04"
+  },
   {
    "id": "1f3470b8b0bb",
    "title": "Google DeepMind launches CellGemma for cancer research",

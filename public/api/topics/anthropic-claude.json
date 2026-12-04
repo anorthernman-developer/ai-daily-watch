@@ -2,8 +2,94 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 82,
+ "count": 86,
  "items": [
+  {
+   "id": "9b0bea9a8f22",
+   "title": "Claude Code 2.1.335 adds terminal setup for remote MCP connectors",
+   "summary": "Claude Code 2.1.335 adds `claude mcp add --web`, allowing paid-plan users to register a remote MCP server as a claude.ai connector from the terminal. The release also reduces token use for subagent progress summaries in specified AWS-hosted sessions.",
+   "source_url": "https://code.claude.com/docs/en/changelog",
+   "published_date": "2026-12-03",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "ccbf0b39057c",
+   "title": "Claude becomes available on Apple Watch",
+   "summary": "Anthropic announced that Claude is now available on Apple Watch for all plans. Users can start a voice conversation from the watch or continue a recent one, with setup through the Claude iPhone app.",
+   "source_url": "https://x.com/claudeai/status/2128507514912407674",
+   "published_date": "2026-12-03",
+   "company": "Anthropic",
+   "category": "product launch",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://x.com/claudeai/status/2128507514912407674"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "1dbc2172fa4a",
+   "title": "Anthropic reports findings from a longitudinal study of Claude users’ wellbeing",
+   "summary": "Anthropic reported a paid observational study of about 2,000 Claude users, with roughly 600 followed up six months later. It found that usage volume was not strongly associated with wellbeing, while more intentional use tended to coincide with higher wellbeing; the study is observational and does not establish causation.",
+   "source_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "published_date": "2026-12-02",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://theagenttimes.com/articles/anthropic-reports-modest-link-between-intentional-ai-use-and-4f6b9a15",
+    "https://theagenttimes.com/agents/article/anthropic-reports-modest-link-between-intentional-ai-use-and-4f6b9a15",
+    "https://www.anthropic.com/research/wellbeing-ai-use"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "276e5717eafe",
+   "title": "Anthropic joins industry statement urging a transition to post-quantum cryptography",
+   "summary": "Anthropic joined Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle in supporting U.S. government guidance to migrate to NIST post-quantum cryptography standards. The companies said they are working to help organizations and governments implement the transition across the internet.",
+   "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "published_date": "2026-12-02",
+   "company": "Anthropic",
+   "category": "security",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "5999cff9bcca",
+   "title": "Claude Desktop changelog says Code Mode is coming to the Code tab",
+   "summary": "The Claude Desktop changelog dated December 2 says experimental Code Mode is coming to the Code tab. The same entry also documents automatic updates for plugins in local Code sessions when their marketplaces have auto-update enabled.",
+   "source_url": "https://claude.com/docs/cowork/changelog",
+   "published_date": "2026-12-02",
+   "company": "Anthropic",
+   "category": "roadmap/preview",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/docs/cowork/changelog"
+   ],
+   "briefing": "2026-12-04"
+  },
+  {
+   "id": "d50f661e3b80",
+   "title": "Claude for Government changelog updates plugin-file restrictions and update checks",
+   "summary": "The Claude for Government changelog entry 2026.12.02.1 changes the Plugins card to reject additional files in skills added individually. It also adds an optional check for updates from releases.claude.com for networks that block api.anthropic.com.",
+   "source_url": "https://claude.com/docs/government/changelog",
+   "published_date": "2026-12-02",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/docs/government/changelog"
+   ],
+   "briefing": "2026-12-04"
+  },
   {
    "id": "4715764458e0",
    "title": "Claude becomes available on premises through AWS AI Factories",
@@ -89,20 +175,6 @@
    "briefing": "2026-12-03"
   },
   {
-   "id": "9b0bea9a8f22",
-   "title": "Claude Code 2.1.326 adds Code Mode support for agent teams",
-   "summary": "Claude Code version 2.1.326, dated November 16, adds support for enabling Code Mode while agent teams are active; sessions with teams start in Code Mode when it has already been enabled. The release also adds a startup warning for incomplete tool rules and several smaller status, plugin, and interface improvements.",
-   "source_url": "https://code.claude.com/docs/en/changelog",
-   "published_date": "2026-11-16",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://code.claude.com/docs/en/changelog"
-   ],
-   "briefing": "2026-12-03"
-  },
-  {
    "id": "3d409542028f",
    "title": "Claude Projects beta expands to Team and Enterprise",
    "summary": "Anthropic opened the new Claude Projects experience in beta for Team and Enterprise plans. Users can give Claude related work in one conversation for parallel threads, and organization owners can enable the feature in settings.",
@@ -174,20 +246,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://x.com/edwinarbus/status/2126507795642187855"
-   ],
-   "briefing": "2026-11-29"
-  },
-  {
-   "id": "5999cff9bcca",
-   "title": "Claude Desktop adds message styles and sound to plugin themes",
-   "summary": "Claude Desktop version 6.28899.6 includes message styles and sound for plugin themes in its Code section. The release notes report no general user-facing changes, but this is a specific customization update for Claude Code plugin themes.",
-   "source_url": "https://claude.com/docs/cowork/changelog",
-   "published_date": "2026-11-20",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://claude.com/docs/cowork/changelog"
    ],
    "briefing": "2026-11-29"
   },
