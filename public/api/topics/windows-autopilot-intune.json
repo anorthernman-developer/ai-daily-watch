@@ -2,8 +2,22 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 37,
+ "count": 38,
  "items": [
+  {
+   "id": "c7676315ad77",
+   "title": "Windows 11 accessibility recap highlights Narrator and Copilot capabilities",
+   "summary": "Microsoft’s 2026 accessibility recap describes Narrator support for standard HID braille displays from the first Windows setup screen, structured math reading, and using Copilot to describe images or the screen on any Windows 11 PC. The Copilot capability is not limited to Copilot+ PCs, extending image and screen assistance to a broader range of Windows devices.",
+   "source_url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "published_date": "2026-12-03",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/"
+   ],
+   "briefing": "2026-12-05"
+  },
   {
    "id": "da89410d8a19",
    "title": "Microsoft Learn guidance identifies Windows 27H2 as a PQC Secure Boot readiness milestone",

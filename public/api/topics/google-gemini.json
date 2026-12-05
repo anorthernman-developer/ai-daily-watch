@@ -2,8 +2,79 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 85,
+ "count": 90,
  "items": [
+  {
+   "id": "35709a2b033c",
+   "title": "Gemini 4 models add durable implicit caching on SSD",
+   "summary": "Google's Gemini API release notes describe durable implicit caching for Gemini 4 models: evicted implicit-cache prefixes can be stored in encrypted SSD storage. This extends caching support for Gemini 4 API workloads.",
+   "source_url": "https://aistudio.google.com/docs/changelog",
+   "published_date": "2026-12-04",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://aistudio.google.com/docs/changelog"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "0835dbfd6aaf",
+   "title": "Google releases MedGemma 2 for healthcare developers",
+   "summary": "Google DeepMind announced MedGemma 2, describing it as its most advanced open healthcare model, built on Gemma 4. The model is available on Hugging Face, LiteRT-LM, Ollama and the Google Cloud Gemini platform, expanding developers' options for building healthcare applications.",
+   "source_url": "https://x.com/sundarpichai/status/2128536736003481743",
+   "published_date": "2026-12-03",
+   "company": "Google DeepMind",
+   "category": "model release",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/sundarpichai/status/2128536736003481743"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "6690079a1485",
+   "title": "Google Meet upgrades speech translation to Gemini 4 Live Translate",
+   "summary": "Google announced that real-time speech translation in Google Meet is upgrading to Gemini 4 Live Translate. The rollout brings the newer model's faster, more accurate translation to eligible Meet plans; Google said rollout began December 2.",
+   "source_url": "http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+   "published_date": "2026-12-03",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "7269235ed2cd",
+   "title": "Google shares Gemini app holiday trends and prompts",
+   "summary": "Google published three Gemini holiday trends with prompts users can try, drawing on aggregate, de-identified U.S. English Gemini app activity from October 31 to November 29, 2026. The article offers a snapshot of how people were using Gemini during the holiday season.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "published_date": "2026-12-03",
+   "company": "Google",
+   "category": "community trend",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "cc1f9018dde7",
+   "title": "Gemini API previews mid-conversation system instructions",
+   "summary": "Google added public-preview support for changing system instructions during an Interactions API conversation through `system_input` steps. This lets developers adjust instructions in an ongoing interaction without invalidating the prompt cache.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "published_date": "2026-12-03",
+   "company": "Google",
+   "category": "roadmap/preview",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "https://aistudio.google.com/docs/changelog?watchlist=20261203&hl=en&gl=us"
+   ],
+   "briefing": "2026-12-05"
+  },
   {
    "id": "500dccd76528",
    "title": "Google étend la gratuité de Tasks dans Gemini à la région MENA",

@@ -2,8 +2,22 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 44,
+ "count": 45,
  "items": [
+  {
+   "id": "5f86e09fbd3b",
+   "title": "Microsoft updates Copilot Credit billing for Dynamics 365 agents and tools",
+   "summary": "Microsoft plans to change Copilot Credit billing for Dynamics 365 agents so usage reflects task complexity, with simpler tasks potentially using fewer credits and complex tasks more. Usage-based billing will also apply to Business Central, ERP, and Commerce MCP tools, including usage previously included with some qualifying licenses; rollout is scheduled from January through February 2027.",
+   "source_url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Copilot%20Credit%20billing%20update%20for%20Dynamics%20365%20agents%20and%20tools",
+   "published_date": "2026-12-03",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://microsoftpartners.microsoft.com/abs/Blog/?title=Copilot%20Credit%20billing%20update%20for%20Dynamics%20365%20agents%20and%20tools"
+   ],
+   "briefing": "2026-12-05"
+  },
   {
    "id": "57f7856c73a5",
    "title": "Microsoft and Legal Services Corporation launch a one-year Copilot legal-aid pilot",

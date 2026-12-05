@@ -2,21 +2,51 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 86,
+ "count": 88,
  "items": [
   {
+   "id": "8e1f42b7c463",
+   "title": "Claude expands Personal Finance beta to all U.S. Pro, Max, and Ultra users",
+   "summary": "Anthropic expanded the Claude Personal Finance beta to all U.S. users on Pro, Max, and Ultra plans. This widens access to a feature first introduced in beta in November.",
+   "source_url": "https://x.com/claudeai/status/2128554320027066723",
+   "published_date": "2026-12-03",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://x.com/claudeai/status/2128554320027066723"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
    "id": "9b0bea9a8f22",
-   "title": "Claude Code 2.1.335 adds terminal setup for remote MCP connectors",
-   "summary": "Claude Code 2.1.335 adds `claude mcp add --web`, allowing paid-plan users to register a remote MCP server as a claude.ai connector from the terminal. The release also reduces token use for subagent progress summaries in specified AWS-hosted sessions.",
+   "title": "Claude Code 2.1.336 adds enterprise-managed hooks and cloud connection options",
+   "summary": "Claude Code 2.1.336 lets organizations managed through Anthropic’s Enterprise Admin Console apply hooks and status-line settings to Claude Code. It also adds base-URL support for several cloud connections and identity-provider sign-in for Amazon Bedrock proxies, improving enterprise administration and deployment compatibility.",
    "source_url": "https://code.claude.com/docs/en/changelog",
    "published_date": "2026-12-03",
    "company": "Anthropic",
    "category": "feature update",
    "topic": "anthropic-claude",
    "citations": [
-    "https://code.claude.com/docs/en/changelog"
+    "https://code.claude.com/docs/en/changelog",
+    "https://x.com/ClaudeCodeLog/status/2128589409763164611"
    ],
-   "briefing": "2026-12-04"
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "db20f109769a",
+   "title": "Anthropic publishes a retrospective on Claude use during the 2026 U.S. midterms",
+   "summary": "Anthropic published a privacy-preserving analysis of how people used Claude during the U.S. midterms. The report says politics-related conversations peaked at about 10% on Election Day and around 70% of election-week election conversations sought information; it also reviews how the company’s safeguards handled election-related misuse.",
+   "source_url": "https://www.anthropic.com/research/2026-midterms",
+   "published_date": "2026-12-03",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/research/2026-midterms",
+    "https://x.com/ahall_research/status/2128567283673075884"
+   ],
+   "briefing": "2026-12-05"
   },
   {
    "id": "ccbf0b39057c",

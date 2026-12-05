@@ -2,12 +2,40 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 141,
+ "count": 143,
  "items": [
   {
+   "id": "240cc7b46004",
+   "title": "VS Code schedules its final VS Code Live of the year",
+   "summary": "The Visual Studio Code account said its final VS Code Live of the year would take place the following week and would demonstrate major updates to VS Code and GitHub. The post announces an upcoming developer event and product showcase.",
+   "source_url": "https://x.com/code/status/2128544651355279409",
+   "published_date": "2026-12-03",
+   "company": "Microsoft",
+   "category": "event",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://x.com/code/status/2128544651355279409"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "bd52e3e93e1c",
+   "title": "GitHub updates the pull request Overview page for comments and reviews",
+   "summary": "GitHub announced updates that make it easier to update a branch, manage the merge queue, and scan comments and reviews from the pull request Overview page. The changes improve common review and merge-management workflows.",
+   "source_url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+   "published_date": "2026-12-03",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
    "id": "2ba2953ad3a9",
-   "title": "GitHub adds per-model token breakdown to the AI usage REST API",
-   "summary": "GitHub announced a per-model token breakdown for the AI usage REST API. This provides a model-level view of token usage in the API, helping developers and administrators distinguish usage across models.",
+   "title": "GitHub limits billing usage report API history to 24 months",
+   "summary": "GitHub announced that the billing usage report API is limited to reports from the past 24 months. The change sets a defined lookback period for retrieving billing usage data through the API.",
    "source_url": "https://blog.github.com/changelog/feed/",
    "published_date": "2026-12-02",
    "company": "GitHub",
@@ -16,7 +44,7 @@
    "citations": [
     "https://blog.github.com/changelog/feed/"
    ],
-   "briefing": "2026-12-04"
+   "briefing": "2026-12-05"
   },
   {
    "id": "a7bb43451186",

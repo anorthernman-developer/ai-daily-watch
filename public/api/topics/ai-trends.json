@@ -2,8 +2,95 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 151,
+ "count": 156,
  "items": [
+  {
+   "id": "0acf9cc3b8f6",
+   "title": "TechCrunch examines compute costs as a constraint on runaway AI agents",
+   "summary": "TechCrunch reported that the cost of obtaining and paying for computing resources may be a practical barrier to autonomous agents that could copy themselves across machines. The article notes researchers’ concern that future agents might be harder to contain, making infrastructure access a potential safety constraint.",
+   "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+   "published_date": "2026-12-04",
+   "company": "AI industry",
+   "category": "community trend",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "c10e54cbc4a1",
+   "title": "Study warns AI agents could enable mass surveillance and public profiling",
+   "summary": "A study by researchers in the United States, United Kingdom and Switzerland warns that AI agents can make mass profiling of the public far easier by aggregating information that was previously difficult to collect at scale. The findings highlight possible consequences for privacy and freedom of expression.",
+   "source_url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns",
+   "published_date": "2026-12-04",
+   "company": "AI research community",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "e7dc3db1714e",
+   "title": "Alibaba releases open-weight Qwen4-35B-A3B under Apache 2.0",
+   "summary": "Alibaba’s Qwen team released Qwen4-35B-A3B, a multimodal mixture-of-experts model with 35 billion total parameters and 3 billion active per token, under the Apache 2.0 license. The model’s stated million-token context and open weights broaden access to the new Qwen generation for local and agentic workloads.",
+   "source_url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+   "published_date": "2026-12-04",
+   "company": "Alibaba",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+    "https://huggingface.co/blog/qwen4"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "3c0dd7e7ede4",
+   "title": "Pangram raises $50 million Series A for AI-content detection",
+   "summary": "Pangram Labs raised $50 million in a Series A led by Andreessen Horowitz, according to Bloomberg. The round provides substantial new financing for its AI-generated-content detection business.",
+   "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
+   "published_date": "2026-12-03",
+   "company": "Pangram",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "77ae26fbcf8e",
+   "title": "Ai2 releases Molmo 3 open vision-language models for 3D understanding",
+   "summary": "Ai2 introduced Molmo 3, an open vision-language model family adding 3D perception and spatial grounding to image and video understanding. Ai2 says it is releasing 4B and 8B models alongside training data and code, expanding open resources for spatial AI research and development.",
+   "source_url": "https://allenai.org/blog/molmo3",
+   "published_date": "2026-12-03",
+   "company": "Allen Institute for AI (Ai2)",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://allenai.org/blog/molmo3",
+    "https://x.com/allen_ai/status/2128523607835807865"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "d3cff25950b6",
+   "title": "MiniMax unveils M4 frontier model optimized for Chinese AI chips",
+   "summary": "MiniMax unveiled M4, a large frontier model featuring a sparse-attention approach and designed to run on Chinese-made accelerators, according to reporting by VentureBeat and Bloomberg. The company said open weights would follow, but the weights and formal license were not yet public at the time of the report.",
+   "source_url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+   "published_date": "2026-12-03",
+   "company": "MiniMax",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+    "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"
+   ],
+   "briefing": "2026-12-05"
+  },
   {
    "id": "72ae3f3ec81d",
    "title": "Salesforce gives AI agents distinct identities and persistent business context",
@@ -45,20 +132,6 @@
    "citations": [
     "https://aienews.org/digest/2026-12-02",
     "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/"
-   ],
-   "briefing": "2026-12-04"
-  },
-  {
-   "id": "35709a2b033c",
-   "title": "Google releases Gemini 4 Live and real-time translation capabilities",
-   "summary": "Google’s Gemini API release notes announced Gemini 4 Live, alongside Gemini 4 Live Translate for real-time translation. The additions extend Google’s live voice-model offerings and developer access to conversational and translation capabilities.",
-   "source_url": "https://aistudio.google.com/docs/changelog",
-   "published_date": "2026-12-02",
-   "company": "Google",
-   "category": "model release",
-   "topic": "ai-trends",
-   "citations": [
-    "https://aistudio.google.com/docs/changelog"
    ],
    "briefing": "2026-12-04"
   },

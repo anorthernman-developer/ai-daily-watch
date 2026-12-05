@@ -2,8 +2,79 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 74,
+ "count": 77,
  "items": [
+  {
+   "id": "e51e248862a3",
+   "title": "Codex CLI adds commands for starting and resuming Cloud chats",
+   "summary": "Codex CLI 0.174.0 adds commands to start a Cloud chat, resume one, and select an environment for a new session. The terminal also remembers the chosen environment for each project, making this a practical workflow update for Codex users.",
+   "source_url": "https://learn.chatgpt.com/docs/changelog",
+   "published_date": "2026-12-04",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "fef4431863bf",
+   "title": "WSJ reports OpenAI is trailing internal year-end revenue targets",
+   "summary": "The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, roughly flat versus two months earlier and nearly 20% below its internal quarterly outlook, citing people familiar with the matter. The report signals possible pressure on the company’s near-term growth plans, though the figures are attributed to sources rather than an OpenAI disclosure.",
+   "source_url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+   "published_date": "2026-12-04",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+    "https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "337afc339ead",
+   "title": "OpenAI API adds Health alerts for platform metrics and events",
+   "summary": "OpenAI released API Health alerts, which notify platform users when selected metrics breach thresholds or certain events occur. The feature adds a monitoring and notification capability for API platform operations.",
+   "source_url": "https://developers.openai.com/api/docs/changelog",
+   "published_date": "2026-12-03",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://developers.openai.com/api/docs/changelog"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT adds Tax Checkup for tax-season preparation",
+   "summary": "OpenAI introduced Tax Checkup in ChatGPT to help users organize tax information, estimate what they may owe or receive, and explore potential tax breaks. It is rolling out to eligible Free, Go, Plus, and Pro users in the United States.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-03",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-05"
+  },
+  {
+   "id": "dc191988fd25",
+   "title": "OpenAI describes how it measures model alignment",
+   "summary": "OpenAI published an account of how it measures alignment, including evaluations for known risks and monitoring of model behavior during training and deployment. The company says it tracks these evaluations across model generations to assess progress and catch regressions.",
+   "source_url": "https://openai.com/index/how-we-measure-alignment/",
+   "published_date": "2026-12-03",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/how-we-measure-alignment/"
+   ],
+   "briefing": "2026-12-05"
+  },
   {
    "id": "0f517d747c51",
    "title": "OpenAI joins major technology companies in supporting post-quantum cryptography migration",
@@ -86,20 +157,6 @@
    "topic": "openai",
    "citations": [
     "https://x.com/OpenAI/status/2128136924430991456"
-   ],
-   "briefing": "2026-12-03"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT adds movie and showtime discovery",
-   "summary": "OpenAI’s ChatGPT release notes announced a feature for finding movies and showtimes in ChatGPT. This adds entertainment discovery to the product; the release-notes listing does not provide further details.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-12-01",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-12-03"
   },
@@ -903,20 +960,6 @@
    "citations": [
     "https://openai.com/index/fair-use-benefits-everyone/",
     "https://openai.com/news/rss.xml"
-   ],
-   "briefing": "2026-11-01"
-  },
-  {
-   "id": "337afc339ead",
-   "title": "OpenAI releases GPT-6 Rosalind for specialized life-sciences research",
-   "summary": "OpenAI released GPT-6 Rosalind, a model for specialized biological reasoning and scientific tool use in life-sciences research. OpenAI says it has additional deployment controls for advanced research and retains trusted-access eligibility requirements, rather than broadening access.",
-   "source_url": "https://developers.openai.com/api/docs/changelog",
-   "published_date": "2026-10-30",
-   "company": "OpenAI",
-   "category": "model release",
-   "topic": "openai",
-   "citations": [
-    "https://developers.openai.com/api/docs/changelog"
    ],
    "briefing": "2026-11-01"
   },

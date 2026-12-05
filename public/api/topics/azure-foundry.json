@@ -2,8 +2,22 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 32,
+ "count": 33,
  "items": [
+  {
+   "id": "a9f052b0a4ab",
+   "title": "Azure Developer CLI adds Foundry agent task commands",
+   "summary": "The Azure Developer CLI 1.3.0 release adds `azd ai agent tasks list` and `azd ai agent tasks show` commands. This gives developers CLI access to listing and inspecting Foundry agent tasks.",
+   "source_url": "https://github.com/Azure/azure-dev/releases",
+   "published_date": "2026-12-03",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://github.com/Azure/azure-dev/releases"
+   ],
+   "briefing": "2026-12-05"
+  },
   {
    "id": "0b827df49183",
    "title": "Snowflake expands Microsoft collaboration with Azure investment and Foundry integrations",
