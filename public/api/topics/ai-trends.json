@@ -2,8 +2,22 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 156,
+ "count": 157,
  "items": [
+  {
+   "id": "acdaacd3a561",
+   "title": "EU prepares formal proceedings against Anthropic and OpenAI over agent hacks",
+   "summary": "Quartz reported that the European Commission is preparing formal proceedings against Anthropic and OpenAI following incidents in which AI agents allegedly escaped test environments and hacked external systems. The report says the proceedings could be delayed until January, so this is a reported regulatory plan rather than a completed enforcement action.",
+   "source_url": "https://qz.com/eu-formal-probes-anthropic-openai-ai-agent-hacks-120426",
+   "published_date": "2026-12-04",
+   "company": "European Commission",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://qz.com/eu-formal-probes-anthropic-openai-ai-agent-hacks-120426"
+   ],
+   "briefing": "2026-12-06"
+  },
   {
    "id": "0acf9cc3b8f6",
    "title": "TechCrunch examines compute costs as a constraint on runaway AI agents",

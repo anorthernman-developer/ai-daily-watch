@@ -2,8 +2,23 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 38,
+ "count": 39,
  "items": [
+  {
+   "id": "22a687c2bcc3",
+   "title": "Microsoft releases new Windows 11 Insider Preview builds",
+   "summary": "Microsoft announced new Windows 11 Insider Preview builds for the Beta and Experimental channels. Among the changes, Beta build 26320.10137 begins servicing Windows Recovery Environment from serviced Windows components during cumulative updates, reducing reliance on separate Safe OS Dynamic Updates and helping keep recovery tools current.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
+   "published_date": "2026-12-04",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
+    "https://learn.microsoft.com/en-us/windows-insider/release-notes/beta/preview-build-26320-10137"
+   ],
+   "briefing": "2026-12-06"
+  },
   {
    "id": "c7676315ad77",
    "title": "Windows 11 accessibility recap highlights Narrator and Copilot capabilities",

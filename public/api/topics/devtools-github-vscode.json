@@ -2,8 +2,79 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 143,
+ "count": 148,
  "items": [
+  {
+   "id": "58129e91011e",
+   "title": "Microsoft announces the TypeScript 7.1 release candidate",
+   "summary": "Microsoft announced the TypeScript 7.1 release candidate and made it available for testing through the `typescript@rc` npm tag. The release includes stabilized ECMAScript 2026 library declarations, including `Math.sumPrecise()`, `Iterator.concat()`, and `JSON.rawJSON()`.",
+   "source_url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+   "published_date": "2026-12-04",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc",
+    "https://devblogs.microsoft.com/typescript/feed"
+   ],
+   "briefing": "2026-12-06"
+  },
+  {
+   "id": "61748177362d",
+   "title": "New GitHub Apps and OAuth apps will require expiring user tokens",
+   "summary": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps will support only expiring user access tokens; tokens issued before that date are unaffected. Requiring expiration limits the period in which a leaked token could be used.",
+   "source_url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+   "published_date": "2026-12-04",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+   ],
+   "briefing": "2026-12-06"
+  },
+  {
+   "id": "72ffffecef72",
+   "title": "GitHub makes billing contact email verification available",
+   "summary": "GitHub made billing email verification available as an additional safeguard for organizations and enterprise accounts. The verification step adds a check around billing contact details.",
+   "source_url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+   "published_date": "2026-12-04",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/"
+   ],
+   "briefing": "2026-12-06"
+  },
+  {
+   "id": "81a48f5fa886",
+   "title": "GitHub puts repository code-coverage views into public preview",
+   "summary": "GitHub introduced a public-preview Code coverage view in each repository’s Code Quality area. It displays current default-branch line coverage, its trend over time, and comparison with a coverage target, giving teams a place to monitor test coverage.",
+   "source_url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+   "published_date": "2026-12-04",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/"
+   ],
+   "briefing": "2026-12-06"
+  },
+  {
+   "id": "f893089fc8a5",
+   "title": "Copilot usage metrics API adds user pull-request activity",
+   "summary": "GitHub added pull-request activity to user-level one-day and 28-day Copilot usage metrics reports for enterprises and organizations. Each user row can show pull requests created, reviewed, and merged, including activity involving Copilot cloud agent and Copilot code review.",
+   "source_url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+   "published_date": "2026-12-04",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports"
+   ],
+   "briefing": "2026-12-06"
+  },
   {
    "id": "240cc7b46004",
    "title": "VS Code schedules its final VS Code Live of the year",

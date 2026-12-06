@@ -2,8 +2,38 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 88,
+ "count": 90,
  "items": [
+  {
+   "id": "68eaadb06aab",
+   "title": "Claude Enterprise inference hooks enter beta file checks for uploads",
+   "summary": "Anthropic introduced beta file checks for Inference hooks in Claude Enterprise. An organization’s AI security server can allow or deny certain files members upload to claude.ai before those files are stored, adding a preventive control before upload content enters the service.",
+   "source_url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+   "published_date": "2026-12-04",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-06"
+  },
+  {
+   "id": "ed911eca189b",
+   "title": "Anthropic publishes pretraining-loss trends to discuss pacing frontier AI",
+   "summary": "Anthropic published pretraining-loss trends for its models and discussed the advantages and drawbacks of using loss to track frontier progress. The post cautions that the datasets and units differ, so the plotted values are not directly comparable with OpenAI’s.",
+   "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "published_date": "2026-12-04",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "https://x.com/AnthropicAI/status/2128932614069444731?a=WTWjK9gSwRgr5WnmgPQ&s=46"
+   ],
+   "briefing": "2026-12-06"
+  },
   {
    "id": "8e1f42b7c463",
    "title": "Claude expands Personal Finance beta to all U.S. Pro, Max, and Ultra users",

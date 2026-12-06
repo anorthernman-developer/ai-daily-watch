@@ -2,8 +2,36 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 90,
+ "count": 92,
  "items": [
+  {
+   "id": "456c60635b08",
+   "title": "Sundar Pichai reports strong Gemini 4 adoption metrics",
+   "summary": "Sundar Pichai said Gemini 4 Neon had surpassed 100 trillion cumulative API tokens and was 50% faster than Google’s prior models. He also reported Antigravity daily active users up more than 60%, Google AI Ultra subscriptions more than doubled since Gemini 4 launched, and Gemini app usage at an all-time high.",
+   "source_url": "https://x.com/sundarpichai/status/2129009868380279120",
+   "published_date": "2026-12-05",
+   "company": "Google",
+   "category": "community trend",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/sundarpichai/status/2129009868380279120"
+   ],
+   "briefing": "2026-12-06"
+  },
+  {
+   "id": "22c05308dcc0",
+   "title": "Gemini 4 Neon begins global rollout in Search AI Mode",
+   "summary": "Google said Gemini 4 Neon is rolling out globally in Search AI Mode for Google AI Pro and Ultra subscribers. Users can select it from the model dropdown for help with tougher, nuanced, multi-step questions.",
+   "source_url": "https://x.com/Google/status/2128672364518887798",
+   "published_date": "2026-12-04",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/Google/status/2128672364518887798"
+   ],
+   "briefing": "2026-12-06"
+  },
   {
    "id": "35709a2b033c",
    "title": "Gemini 4 models add durable implicit caching on SSD",

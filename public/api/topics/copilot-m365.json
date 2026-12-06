@@ -2,8 +2,22 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 45,
+ "count": 46,
  "items": [
+  {
+   "id": "0ae5061edfcb",
+   "title": "Copilot Code preview opens to Windows Insiders",
+   "summary": "Microsoft announced Copilot Code (Preview) in the Copilot app for Windows, where users can describe a tool in plain language and have Copilot build it on their PC, ask follow-up questions, and show a live preview. The rollout is for Windows Insiders in the United States and Canada who use a personal Microsoft account with a Microsoft 365 Premium or Pro subscription.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for",
+   "published_date": "2026-12-04",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for"
+   ],
+   "briefing": "2026-12-06"
+  },
   {
    "id": "5f86e09fbd3b",
    "title": "Microsoft updates Copilot Credit billing for Dynamics 365 agents and tools",

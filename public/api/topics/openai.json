@@ -2,8 +2,65 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 77,
+ "count": 80,
  "items": [
+  {
+   "id": "3f59779bd025",
+   "title": "Composer predictions exit beta for ChatGPT Enterprise",
+   "summary": "OpenAI’s Enterprise and Edu release notes say composer predictions are now out of beta for ChatGPT Enterprise. The feature can suggest a next message based on the conversation, without extra cost or usage-limit consumption for generating suggestions.",
+   "source_url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes",
+   "published_date": "2026-12-04",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes"
+   ],
+   "briefing": "2026-12-06"
+  },
+  {
+   "id": "792a92208237",
+   "title": "CNBC reports Brockman is preparing OpenAI staff for public-company scrutiny",
+   "summary": "CNBC reported that OpenAI president Greg Brockman told employees the company must prepare for the pressures of being a public company. The report said executives were eyeing a potential 2027 debut, making the remarks a notable signal about OpenAI’s preparation for a possible listing.",
+   "source_url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+   "published_date": "2026-12-04",
+   "company": "OpenAI",
+   "category": "leadership",
+   "topic": "openai",
+   "citations": [
+    "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+   ],
+   "briefing": "2026-12-06"
+  },
+  {
+   "id": "9d2088865661",
+   "title": "OpenAI agrees to extend AI access to California government workers",
+   "summary": "OpenAI reached a statewide agreement to give California state and local government employees access to its AI tools, with potential uses including document review and budgeting. The effort is intended to reduce administrative work and help public employees focus more on services for California residents.",
+   "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+   "published_date": "2026-12-04",
+   "company": "OpenAI and the State of California",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://www.technobezz.com/news/openai-extends-ai-access-california-government-workers",
+    "https://openai.com/index/expanding-ai-access-california-government"
+   ],
+   "briefing": "2026-12-06"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "Composer predictions reach ChatGPT Pro",
+   "summary": "OpenAI’s release notes announced composer predictions for ChatGPT Pro, which can suggest a next message after a reply. Users can add a suggestion to the message box or edit it before sending, and generating suggestions does not use credits or count toward usage limits.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-04",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-06"
+  },
   {
    "id": "e51e248862a3",
    "title": "Codex CLI adds commands for starting and resuming Cloud chats",
@@ -44,20 +101,6 @@
    "topic": "openai",
    "citations": [
     "https://developers.openai.com/api/docs/changelog"
-   ],
-   "briefing": "2026-12-05"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT adds Tax Checkup for tax-season preparation",
-   "summary": "OpenAI introduced Tax Checkup in ChatGPT to help users organize tax information, estimate what they may owe or receive, and explore potential tax breaks. It is rolling out to eligible Free, Go, Plus, and Pro users in the United States.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-12-03",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-12-05"
   },
