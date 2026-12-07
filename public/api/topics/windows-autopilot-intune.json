@@ -2,8 +2,22 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 39,
+ "count": 40,
  "items": [
+  {
+   "id": "c652082e2ec5",
+   "title": "Copilot Code preview opens to Windows Insiders",
+   "summary": "Microsoft made Copilot Code available in preview through the Copilot app on Windows, allowing eligible Insiders to describe a tool in plain language and have Copilot build it on their PC with a live preview. The initial availability is for Insiders in the United States and Canada using a personal Microsoft account with a Microsoft 365 Premium or Pro subscription.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+   "published_date": "2026-12-04",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
+   ],
+   "briefing": "2026-12-07"
+  },
   {
    "id": "22a687c2bcc3",
    "title": "Microsoft releases new Windows 11 Insider Preview builds",

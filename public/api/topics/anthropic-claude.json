@@ -2,8 +2,23 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 90,
+ "count": 91,
  "items": [
+  {
+   "id": "e60e38ec0b08",
+   "title": "Anthropic and OpenAI disclose cryptographic weaknesses found during model testing",
+   "summary": "Anthropic and OpenAI said their researchers separately found weaknesses in some cryptography protecting the internet while testing unreleased models. They reported the findings to the U.S. government and are coordinating on responsible disclosure; the statement says the findings do not affect NIST post-quantum standards and are not an immediate public threat.",
+   "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "published_date": "2026-12-05",
+   "company": "Anthropic and OpenAI",
+   "category": "security",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://www.anthropic.com/news"
+   ],
+   "briefing": "2026-12-07"
+  },
   {
    "id": "68eaadb06aab",
    "title": "Claude Enterprise inference hooks enter beta file checks for uploads",

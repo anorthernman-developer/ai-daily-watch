@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T07:13:47+00:00",
+ "count": 6,
+ "items": [
+  {
+   "id": "c652082e2ec5",
+   "title": "Copilot Code preview opens to Windows Insiders",
+   "summary": "Microsoft made Copilot Code available in preview through the Copilot app on Windows, allowing eligible Insiders to describe a tool in plain language and have Copilot build it on their PC with a live preview. The initial availability is for Insiders in the United States and Canada using a personal Microsoft account with a Microsoft 365 Premium or Pro subscription.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+   "published_date": "2026-12-04",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
+   ],
+   "briefing": "2026-12-07"
+  },
+  {
+   "id": "f45a1677844d",
+   "title": "GitHub highlights Copilot’s use of independent AI agents for code review",
+   "summary": "GitHub described Copilot as combining independent AI agents to catch more bugs and reduce false positives in code review. It framed the approach as balancing review quality, speed, and cost.",
+   "source_url": "https://x.com/github/status/2129279641105883283",
+   "published_date": "2026-12-05",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://x.com/github/status/2129279641105883283"
+   ],
+   "briefing": "2026-12-07"
+  },
+  {
+   "id": "e60e38ec0b08",
+   "title": "Anthropic and OpenAI disclose cryptographic weaknesses found during model testing",
+   "summary": "Anthropic and OpenAI said their researchers separately found weaknesses in some cryptography protecting the internet while testing unreleased models. They reported the findings to the U.S. government and are coordinating on responsible disclosure; the statement says the findings do not affect NIST post-quantum standards and are not an immediate public threat.",
+   "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "published_date": "2026-12-05",
+   "company": "Anthropic and OpenAI",
+   "category": "security",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://www.anthropic.com/news"
+   ],
+   "briefing": "2026-12-07"
+  },
+  {
+   "id": "71f52e7da313",
+   "title": "OpenAI and Anthropic disclose cryptography findings and accelerate migration",
+   "summary": "OpenAI and Anthropic said their teams separately found longstanding weaknesses in some cryptography protecting the internet while testing unreleased models, and that they reported the findings to the U.S. government. They said the findings do not affect NIST post-quantum standards and are not an immediate public threat, while committing to bring forward their own systems’ migration to the first half of 2027.",
+   "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "published_date": "2026-12-05",
+   "company": "OpenAI and Anthropic",
+   "category": "security",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2129265016436334731",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   ],
+   "briefing": "2026-12-07"
+  },
+  {
+   "id": "5564b537ea79",
+   "title": "Google rewrites Gemini iOS chat view to improve speed and polish",
+   "summary": "Google’s Josh Woodward said an engineer rewrote the Gemini iOS chat view controller, reducing it from 64,000 lines of code to 6,000. He reported faster message loading, smoother animations, and more precise layouts, and said additional rewrites across the app are underway.",
+   "source_url": "https://x.com/joshwoodward/status/2129386299610267982",
+   "published_date": "2026-12-06",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/joshwoodward/status/2129386299610267982"
+   ],
+   "briefing": "2026-12-07"
+  },
+  {
+   "id": "f615535e3840",
+   "title": "UK intelligence chief warns of imminent recursive AI self-improvement",
+   "summary": "SIS Chief Blaise Metreweli warned in a Doha Forum speech of “imminent recursive self-improvement” and highlighted the disparity between global AI spending and the UK AI Security Institute’s annual funding. Her remarks add a senior national-security voice to debate over frontier-AI risk and the resources available for public evaluation.",
+   "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+   "published_date": "2026-12-05",
+   "company": "UK Secret Intelligence Service (SIS)",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://casrai.org/news/jaan-tallinn-bbc-global-ai-rules-model-training-pause-2026",
+    "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+   ],
+   "briefing": "2026-12-07"
+  }
+ ]
+}

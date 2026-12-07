@@ -6,6 +6,78 @@
  "language": "en-GB",
  "items": [
   {
+   "id": "aidw-5564b537ea79",
+   "url": "https://x.com/joshwoodward/status/2129386299610267982",
+   "title": "Google rewrites Gemini iOS chat view to improve speed and polish",
+   "content_text": "Google’s Josh Woodward said an engineer rewrote the Gemini iOS chat view controller, reducing it from 64,000 lines of code to 6,000. He reported faster message loading, smoother animations, and more precise layouts, and said additional rewrites across the app are underway.",
+   "date_published": "2026-12-06T07:00:00Z",
+   "tags": [
+    "Google Gemini & DeepMind",
+    "Google",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-f45a1677844d",
+   "url": "https://x.com/github/status/2129279641105883283",
+   "title": "GitHub highlights Copilot’s use of independent AI agents for code review",
+   "content_text": "GitHub described Copilot as combining independent AI agents to catch more bugs and reduce false positives in code review. It framed the approach as balancing review quality, speed, and cost.",
+   "date_published": "2026-12-05T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-e60e38ec0b08",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "title": "Anthropic and OpenAI disclose cryptographic weaknesses found during model testing",
+   "content_text": "Anthropic and OpenAI said their researchers separately found weaknesses in some cryptography protecting the internet while testing unreleased models. They reported the findings to the U.S. government and are coordinating on responsible disclosure; the statement says the findings do not affect NIST post-quantum standards and are not an immediate public threat.",
+   "date_published": "2026-12-05T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic and OpenAI",
+    "security"
+   ]
+  },
+  {
+   "id": "aidw-71f52e7da313",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "title": "OpenAI and Anthropic disclose cryptography findings and accelerate migration",
+   "content_text": "OpenAI and Anthropic said their teams separately found longstanding weaknesses in some cryptography protecting the internet while testing unreleased models, and that they reported the findings to the U.S. government. They said the findings do not affect NIST post-quantum standards and are not an immediate public threat, while committing to bring forward their own systems’ migration to the first half of 2027.",
+   "date_published": "2026-12-05T07:00:00Z",
+   "tags": [
+    "OpenAI",
+    "OpenAI and Anthropic",
+    "security"
+   ]
+  },
+  {
+   "id": "aidw-f615535e3840",
+   "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+   "title": "UK intelligence chief warns of imminent recursive AI self-improvement",
+   "content_text": "SIS Chief Blaise Metreweli warned in a Doha Forum speech of “imminent recursive self-improvement” and highlighted the disparity between global AI spending and the UK AI Security Institute’s annual funding. Her remarks add a senior national-security voice to debate over frontier-AI risk and the resources available for public evaluation.",
+   "date_published": "2026-12-05T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "UK Secret Intelligence Service (SIS)",
+    "policy/safety"
+   ]
+  },
+  {
+   "id": "aidw-c652082e2ec5",
+   "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+   "title": "Copilot Code preview opens to Windows Insiders",
+   "content_text": "Microsoft made Copilot Code available in preview through the Copilot app on Windows, allowing eligible Insiders to describe a tool in plain language and have Copilot build it on their PC with a live preview. The initial availability is for Insiders in the United States and Canada using a personal Microsoft account with a Microsoft 365 Premium or Pro subscription.",
+   "date_published": "2026-12-04T07:00:00Z",
+   "tags": [
+    "Windows, Autopilot & Intune",
+    "Microsoft",
+    "roadmap/preview"
+   ]
+  },
+  {
    "id": "aidw-456c60635b08",
    "url": "https://x.com/sundarpichai/status/2129009868380279120",
    "title": "Sundar Pichai reports strong Gemini 4 adoption metrics",
@@ -1131,78 +1203,6 @@
     "Anthropic & Claude",
     "Anthropic",
     "feature update"
-   ]
-  },
-  {
-   "id": "aidw-c13aec133dbe",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-   "title": "Claude Code 2.1.333 adds repository-aware reviews and workflow controls",
-   "content_text": "Claude Code 2.1.333 added support for repository-level REVIEW.md guidance in local code reviews and lets Claude stop one running agent in a workflow while others continue. The release also includes a gateway error code for spend-limit responses and other changes.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-eddfebd56ea9",
-   "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-   "title": "Anthropic reports finding and fixing an 18-year-old server-firmware vulnerability",
-   "content_text": "Anthropic’s Frontier Red Team described how an unreleased internal Claude research model identified a vulnerability in server firmware dating back 18 years. The report discusses the flaw’s discovery and coordinated remediation, highlighting the potential role of Claude in defensive security audits.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "security"
-   ]
-  },
-  {
-   "id": "aidw-359d91d616d9",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-   "title": "OpenAI says people must remain in control of AI’s future",
-   "content_text": "OpenAI published a statement arguing that AI should maximize human empowerment and keep people in control, while placing limits on superintelligence. It calls for shared standards and points to publishing perplexity progress as a step toward collective oversight.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "policy/safety"
-   ]
-  },
-  {
-   "id": "aidw-ef02a02df904",
-   "url": "https://status.openai.com//incidents/01M8PEZ6ST0071XMVZ4067FTR0",
-   "title": "ChatGPT Work and Codex experience errors loading or resuming conversations",
-   "content_text": "OpenAI reported elevated errors when loading or resuming conversations in ChatGPT Work and Codex on November 30. The incident disrupted access to conversation workflows across the two products.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "other"
-   ]
-  },
-  {
-   "id": "aidw-0cfad3f0695b",
-   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
-   "title": "Anthropic delays its next AI model and calls for laws to slow the frontier",
-   "content_text": "Anthropic delayed pretraining of its next model by at least six weeks, moving the start from November to January, while it works to strengthen security. CEO Dario Amodei also called for laws to slow frontier AI development, making the delay a notable safety and policy intervention by a leading model developer.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Anthropic",
-    "policy/safety"
-   ]
-  },
-  {
-   "id": "aidw-2ba6e89eb1d1",
-   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-   "title": "OpenAI echoes Anthropic’s call to pace AI development",
-   "content_text": "OpenAI echoed Anthropic’s call to pace AI development, according to a November 30 TechCrunch report. The headline indicates that OpenAI offered no details, so this is a public alignment with the debate rather than evidence of a specific new policy or commitment.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "OpenAI",
-    "policy/safety"
    ]
   }
  ]

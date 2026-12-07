@@ -2,8 +2,22 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 92,
+ "count": 93,
  "items": [
+  {
+   "id": "5564b537ea79",
+   "title": "Google rewrites Gemini iOS chat view to improve speed and polish",
+   "summary": "Google’s Josh Woodward said an engineer rewrote the Gemini iOS chat view controller, reducing it from 64,000 lines of code to 6,000. He reported faster message loading, smoother animations, and more precise layouts, and said additional rewrites across the app are underway.",
+   "source_url": "https://x.com/joshwoodward/status/2129386299610267982",
+   "published_date": "2026-12-06",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/joshwoodward/status/2129386299610267982"
+   ],
+   "briefing": "2026-12-07"
+  },
   {
    "id": "456c60635b08",
    "title": "Sundar Pichai reports strong Gemini 4 adoption metrics",

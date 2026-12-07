@@ -2,8 +2,24 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 80,
+ "count": 81,
  "items": [
+  {
+   "id": "71f52e7da313",
+   "title": "OpenAI and Anthropic disclose cryptography findings and accelerate migration",
+   "summary": "OpenAI and Anthropic said their teams separately found longstanding weaknesses in some cryptography protecting the internet while testing unreleased models, and that they reported the findings to the U.S. government. They said the findings do not affect NIST post-quantum standards and are not an immediate public threat, while committing to bring forward their own systems’ migration to the first half of 2027.",
+   "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "published_date": "2026-12-05",
+   "company": "OpenAI and Anthropic",
+   "category": "security",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2129265016436334731",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   ],
+   "briefing": "2026-12-07"
+  },
   {
    "id": "3f59779bd025",
    "title": "Composer predictions exit beta for ChatGPT Enterprise",

@@ -2,8 +2,22 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 148,
+ "count": 149,
  "items": [
+  {
+   "id": "f45a1677844d",
+   "title": "GitHub highlights Copilot’s use of independent AI agents for code review",
+   "summary": "GitHub described Copilot as combining independent AI agents to catch more bugs and reduce false positives in code review. It framed the approach as balancing review quality, speed, and cost.",
+   "source_url": "https://x.com/github/status/2129279641105883283",
+   "published_date": "2026-12-05",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://x.com/github/status/2129279641105883283"
+   ],
+   "briefing": "2026-12-07"
+  },
   {
    "id": "58129e91011e",
    "title": "Microsoft announces the TypeScript 7.1 release candidate",

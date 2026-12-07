@@ -2,8 +2,23 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 157,
+ "count": 158,
  "items": [
+  {
+   "id": "f615535e3840",
+   "title": "UK intelligence chief warns of imminent recursive AI self-improvement",
+   "summary": "SIS Chief Blaise Metreweli warned in a Doha Forum speech of “imminent recursive self-improvement” and highlighted the disparity between global AI spending and the UK AI Security Institute’s annual funding. Her remarks add a senior national-security voice to debate over frontier-AI risk and the resources available for public evaluation.",
+   "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+   "published_date": "2026-12-05",
+   "company": "UK Secret Intelligence Service (SIS)",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://casrai.org/news/jaan-tallinn-bbc-global-ai-rules-model-training-pause-2026",
+    "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+   ],
+   "briefing": "2026-12-07"
+  },
   {
    "id": "acdaacd3a561",
    "title": "EU prepares formal proceedings against Anthropic and OpenAI over agent hacks",

@@ -1,9 +1,9 @@
 {
  "name": "AI Daily Watch",
  "site": "https://anorthernman-developer.github.io/ai-daily-watch",
- "updated": "2026-12-06T07:11:26+00:00",
- "latest_briefing": "2026-12-06",
- "items_total": 685,
+ "updated": "2026-12-07T07:13:47+00:00",
+ "latest_briefing": "2026-12-07",
+ "items_total": 691,
  "topics": [
   {
    "key": "copilot-m365",
@@ -24,7 +24,7 @@
   {
    "key": "windows-autopilot-intune",
    "name": "Windows, Autopilot & Intune",
-   "count": 39,
+   "count": 40,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/windows-autopilot-intune.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/windows-autopilot-intune.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/windows-autopilot-intune/"
@@ -32,7 +32,7 @@
   {
    "key": "devtools-github-vscode",
    "name": "VS Code, GitHub & developer tools",
-   "count": 148,
+   "count": 149,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/devtools-github-vscode.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/devtools-github-vscode.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/devtools-github-vscode/"
@@ -40,7 +40,7 @@
   {
    "key": "anthropic-claude",
    "name": "Anthropic & Claude",
-   "count": 90,
+   "count": 91,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/anthropic-claude.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/anthropic-claude.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/anthropic-claude/"
@@ -48,7 +48,7 @@
   {
    "key": "openai",
    "name": "OpenAI",
-   "count": 80,
+   "count": 81,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/openai.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/openai.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/openai/"
@@ -56,7 +56,7 @@
   {
    "key": "google-gemini",
    "name": "Google Gemini & DeepMind",
-   "count": 92,
+   "count": 93,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/google-gemini.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/google-gemini.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/google-gemini/"
@@ -64,13 +64,19 @@
   {
    "key": "ai-trends",
    "name": "AI news, innovation & trends",
-   "count": 157,
+   "count": 158,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/ai-trends.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/ai-trends.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/ai-trends/"
   }
  ],
  "briefings": [
+  {
+   "date": "2026-12-07",
+   "count": 6,
+   "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/digests/2026-12-07.json",
+   "page": "https://anorthernman-developer.github.io/ai-daily-watch/briefings/2026-12-07/"
+  },
   {
    "date": "2026-12-06",
    "count": 16,
