@@ -6,6 +6,78 @@
  "language": "en-GB",
  "items": [
   {
+   "id": "aidw-411c59930323",
+   "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+   "title": "Anthropic shares its enterprise process for taking agent ideas into production",
+   "content_text": "Anthropic published a field guide from its forward-deployed engineering team describing a 13-step process for taking enterprise agent ideas through prioritization, design, evaluation, production launch, and ongoing maintenance. The playbook highlights readiness checks, production evaluation, and risk and compliance sign-off as part of deploying agents in large organizations.",
+   "date_published": "2026-12-07T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "other"
+   ]
+  },
+  {
+   "id": "aidw-decb659d76f1",
+   "url": "https://x.com/patloeber/status/2129906548365287800",
+   "title": "Google improves Gemini API caching, cutting global cache misses by half",
+   "content_text": "Google engineer Patrick Loeber said cache hit rates are now more than 10% higher in many cases and global cache misses have fallen by roughly half since November 29. The update indicates improved cache efficiency for Gemini API workloads, with further caching work planned.",
+   "date_published": "2026-12-07T07:00:00Z",
+   "tags": [
+    "Google Gemini & DeepMind",
+    "Google",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-538d73ca5294",
+   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+   "title": "Meta launches its Muse AI agent in the European Union",
+   "content_text": "Meta made its Muse personal AI agent available to adults in the European Union, with free use and optional subscription plans. The agent can work across connected apps and WhatsApp, extending consumer access to task-performing AI beyond the United States and United Kingdom.",
+   "date_published": "2026-12-07T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Meta",
+    "product launch"
+   ]
+  },
+  {
+   "id": "aidw-de9e873ad996",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "title": "Apple reportedly considers an App Store for AI agents",
+   "content_text": "The Verge reported, citing Bloomberg’s Mark Gurman, that Apple may be considering a dedicated App Store approach for AI agents that Siri could connect to. This is an exploratory possibility rather than an announced product, but it could shape how third-party agents are distributed and integrated with Apple’s assistant.",
+   "date_published": "2026-12-06T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Apple",
+    "roadmap/preview"
+   ]
+  },
+  {
+   "id": "aidw-f336363ab7e2",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder",
+   "content_text": "Anything said it will disable its app editor on December 11 and discontinue hosting on January 4, 2027; users can export projects until March 4 before remaining assets are permanently deleted. The planned closure of an AI app-building service, about a year after the startup reached a $100 million valuation, is a notable setback for the sector.",
+   "date_published": "2026-12-06T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Anything",
+    "other"
+   ]
+  },
+  {
+   "id": "aidw-e60e38ec0b08",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "title": "Anthropic and OpenAI disclose cryptographic weaknesses found by unreleased models",
+   "content_text": "Anthropic and OpenAI said that, while testing unreleased models, their researchers separately found weaknesses in some of the mathematics underlying cryptography used to protect the internet. They said the weaknesses are not an immediate threat, do not affect NIST post-quantum standards, and have been reported to the U.S. government as the companies coordinate responsible disclosure.",
+   "date_published": "2026-12-05T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Anthropic and OpenAI",
+    "security"
+   ]
+  },
+  {
    "id": "aidw-5564b537ea79",
    "url": "https://x.com/joshwoodward/status/2129386299610267982",
    "title": "Google rewrites Gemini iOS chat view to improve speed and polish",
@@ -27,18 +99,6 @@
     "VS Code, GitHub & developer tools",
     "GitHub",
     "feature update"
-   ]
-  },
-  {
-   "id": "aidw-e60e38ec0b08",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "title": "Anthropic and OpenAI disclose cryptographic weaknesses found during model testing",
-   "content_text": "Anthropic and OpenAI said their researchers separately found weaknesses in some cryptography protecting the internet while testing unreleased models. They reported the findings to the U.S. government and are coordinating on responsible disclosure; the statement says the findings do not affect NIST post-quantum standards and are not an immediate public threat.",
-   "date_published": "2026-12-05T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic and OpenAI",
-    "security"
    ]
   },
   {
@@ -1142,66 +1202,6 @@
    "tags": [
     "VS Code, GitHub & developer tools",
     "GitHub",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-788dee234345",
-   "url": "https://devblogs.microsoft.com/devops/elm/",
-   "title": "Azure DevOps Enterprise Live Migrations ерөнхий хүртээмжид хүрлээ",
-   "content_text": "Azure DevOps Enterprise Live Migrations одоо ерөнхий хүртээмжтэй болж, Azure Repos-оос GitHub Enterprise Cloud with data residency руу тасалдлыг багасган шилжүүлэх боломж олгож байна. GA хувилбарт Git LFS дэмжлэг нэмэгдэж, урьдчилан товлосон cutover-ийг орлуулан багууд анхны синхрончлолын дараа бэлэн үедээ cutover эхлүүлэх боломжтой боллоо.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "Microsoft",
-    "product launch"
-   ]
-  },
-  {
-   "id": "aidw-a46b91539bc8",
-   "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
-   "title": "GitHub Copilot for JetBrains-д хуваарьт автоматжуулалт болон нэмэлт загварууд орлоо",
-   "content_text": "GitHub Copilot for JetBrains одоо давтамжтай хуваарьтай автомат даалгавар (Preview) үүсгэж, Microsoft Foundry болон Azure OpenAI загварыг Copilot agent-д ашиглах боломжтой боллоо. Нэмэлтээр JetBrains-ийн суурилуулсан MCP server-ийн интеграц ерөнхий хүртээмжид хүрч, IDE-ийн шинэ хувилбаруудын дэмжлэг болон харилцан ярианы найдвартай байдлыг сайжруулав.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "GitHub",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-a87e7ebc2e43",
-   "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-   "title": "GitHub Code Quality-ийн асаах/унтраах тохиргооны алдааг заслаа",
-   "content_text": "GitHub Code Quality-ийн байгууллагын түвшний тохиргоо репозиториудад буруу хэрэгжихэд хүргэсэн алдааг зассанаа GitHub зарлав. Алдаанаас болж функц унтраасан ч ажиллаж, төлбөр үүсгэх эсвэл асаасан үед ажиллахгүй байх боломжтой байсан; засвар нь тохиргоонд нийцүүлэхэд чиглэжээ.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "GitHub",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-a99e77b7ed54",
-   "url": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
-   "title": "Visual Studio өргөтгөлүүдэд олон SDK хувилбарыг нэг Marketplace бүртгэлээр түгээх загвар гаргалаа",
-   "content_text": "Microsoft Visual Studio 2026 version 18.12-д өргөтгөлүүдийн шинэ нийцлийн загвар нэвтрүүлэв. Хөгжүүлэгчид олон SDK-д зориулсан payload-уудыг нэг Marketplace бүртгэлээр нийтлэх боломжтой болж, Visual Studio хэрэглэгчийн IDE хувилбарт тохирох хувилбарыг автоматаар суулгана; ингэснээр шинэ API ашиглахын зэрэгцээ хуучин хувилбарын нийцлийг хадгална.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "Microsoft",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-3d409542028f",
-   "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-   "title": "Claude Projects beta expands to Team and Enterprise",
-   "content_text": "Anthropic opened the new Claude Projects experience in beta for Team and Enterprise plans. Users can give Claude related work in one conversation for parallel threads, and organization owners can enable the feature in settings.",
-   "date_published": "2026-11-30T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
     "feature update"
    ]
   }

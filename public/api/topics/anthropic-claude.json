@@ -5,19 +5,19 @@
  "count": 91,
  "items": [
   {
-   "id": "e60e38ec0b08",
-   "title": "Anthropic and OpenAI disclose cryptographic weaknesses found during model testing",
-   "summary": "Anthropic and OpenAI said their researchers separately found weaknesses in some cryptography protecting the internet while testing unreleased models. They reported the findings to the U.S. government and are coordinating on responsible disclosure; the statement says the findings do not affect NIST post-quantum standards and are not an immediate public threat.",
-   "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "published_date": "2026-12-05",
-   "company": "Anthropic and OpenAI",
-   "category": "security",
+   "id": "411c59930323",
+   "title": "Anthropic shares its enterprise process for taking agent ideas into production",
+   "summary": "Anthropic published a field guide from its forward-deployed engineering team describing a 13-step process for taking enterprise agent ideas through prioritization, design, evaluation, production launch, and ongoing maintenance. The playbook highlights readiness checks, production evaluation, and risk and compliance sign-off as part of deploying agents in large organizations.",
+   "source_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+   "published_date": "2026-12-07",
+   "company": "Anthropic",
+   "category": "other",
    "topic": "anthropic-claude",
    "citations": [
-    "https://www.anthropic.com/news/joint-statement-cryptography",
-    "https://www.anthropic.com/news"
+    "https://claude.com/blog",
+    "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
    ],
-   "briefing": "2026-12-07"
+   "briefing": "2026-12-08"
   },
   {
    "id": "68eaadb06aab",

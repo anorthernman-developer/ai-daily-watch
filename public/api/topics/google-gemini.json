@@ -2,8 +2,22 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 93,
+ "count": 94,
  "items": [
+  {
+   "id": "decb659d76f1",
+   "title": "Google improves Gemini API caching, cutting global cache misses by half",
+   "summary": "Google engineer Patrick Loeber said cache hit rates are now more than 10% higher in many cases and global cache misses have fallen by roughly half since November 29. The update indicates improved cache efficiency for Gemini API workloads, with further caching work planned.",
+   "source_url": "https://x.com/patloeber/status/2129906548365287800",
+   "published_date": "2026-12-07",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/patloeber/status/2129906548365287800"
+   ],
+   "briefing": "2026-12-08"
+  },
   {
    "id": "5564b537ea79",
    "title": "Google rewrites Gemini iOS chat view to improve speed and polish",
