@@ -2,8 +2,51 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 162,
+ "count": 165,
  "items": [
+  {
+   "id": "17d144aad6f7",
+   "title": "DatologyAI raises $100 million in Series B at a $1 billion valuation",
+   "summary": "DatologyAI announced a $100 million Series B financing at a $1 billion valuation. The round will support the company’s work on data curation and specialized AI models, making it a significant new investment in AI training infrastructure.",
+   "source_url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+   "published_date": "2026-12-07",
+   "company": "DatologyAI",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+   ],
+   "briefing": "2026-12-09"
+  },
+  {
+   "id": "3f1b15fb070a",
+   "title": "Nvidia, Microsoft, OpenAI and Notion pledge to connect AI agents across platforms",
+   "summary": "The four companies backed an “Interoperable Context” initiative committing to expand support for existing standards and develop new ones so information and capabilities can be shared between different AI agents. The effort is a notable push toward interoperability across otherwise separate agent ecosystems.",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "published_date": "2026-12-07",
+   "company": "Nvidia, Microsoft, OpenAI and Notion",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
+   ],
+   "briefing": "2026-12-09"
+  },
+  {
+   "id": "d6233ccbb576",
+   "title": "California lawmakers announce a slate of new AI-safety bills",
+   "summary": "California state senators announced new bills focused on AI safety, including proposals for monthly reporting by the largest AI developers and independent verification of those reports. The proposed measures also include limits concerning compute used for recursive self-improvement and a waiting period before new models could be deployed.",
+   "source_url": "https://www.abc10.com/article/news/politics/ai-safety-regulation-the-focus-of-many-california-state-lawmakers-heading-into-the-new-session/103-0a4257f6-b648-4010-86c1-0e82eb85677a",
+   "published_date": "2026-12-07",
+   "company": "California lawmakers",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.abc10.com/article/news/politics/ai-safety-regulation-the-focus-of-many-california-state-lawmakers-heading-into-the-new-session/103-0a4257f6-b648-4010-86c1-0e82eb85677a"
+   ],
+   "briefing": "2026-12-09"
+  },
   {
    "id": "538d73ca5294",
    "title": "Meta launches its Muse AI agent in the European Union",

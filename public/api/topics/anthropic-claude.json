@@ -2,8 +2,51 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 91,
+ "count": 93,
  "items": [
+  {
+   "id": "6a3f06860746",
+   "title": "QuickBooks and Accountant Suite plugins arrive in Claude",
+   "summary": "Intuit’s QuickBooks and Accountant Suite plugins are available to U.S. Claude users, allowing businesses and accountants to manage books within Claude and review changes before they are saved. The integration brings Intuit’s accounting workflows into Claude while retaining user review of changes.",
+   "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+   "published_date": "2026-12-08",
+   "company": "Anthropic and Intuit",
+   "category": "partnership/deal",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/product-updates",
+    "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+   ],
+   "briefing": "2026-12-09"
+  },
+  {
+   "id": "9b0bea9a8f22",
+   "title": "Claude Code 2.1.339 adds provider models and expands Code Mode",
+   "summary": "Claude Code 2.1.339 adds Haiku 5.5 to the model selector on Bedrock, Vertex, and Foundry, and brings Remote Control, `/background`, and `/fork` into Code Mode. The release also adds warnings about the retirement of auto mode’s built-in safety check, making this a notable developer-tool and safeguards update.",
+   "source_url": "https://code.claude.com/docs/en/changelog",
+   "published_date": "2026-12-07",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog"
+   ],
+   "briefing": "2026-12-09"
+  },
+  {
+   "id": "c8509382639a",
+   "title": "Dario Amodei backs only a verifiable global AI pause",
+   "summary": "Anthropic CEO Dario Amodei said Anthropic and the U.S. AI industry should not pause development unilaterally, but supported a truly global, verifiable pause that includes China. He described coordinated regulation, export controls, security measures, and negotiated restraint as a more realistic path to slowing development.",
+   "source_url": "https://x.com/DarioAmodei/status/2129780817027379486",
+   "published_date": "2026-12-07",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://x.com/DarioAmodei/status/2129780817027379486"
+   ],
+   "briefing": "2026-12-09"
+  },
   {
    "id": "411c59930323",
    "title": "Anthropic shares its enterprise process for taking agent ideas into production",
@@ -60,21 +103,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://x.com/claudeai/status/2128554320027066723"
-   ],
-   "briefing": "2026-12-05"
-  },
-  {
-   "id": "9b0bea9a8f22",
-   "title": "Claude Code 2.1.336 adds enterprise-managed hooks and cloud connection options",
-   "summary": "Claude Code 2.1.336 lets organizations managed through Anthropic’s Enterprise Admin Console apply hooks and status-line settings to Claude Code. It also adds base-URL support for several cloud connections and identity-provider sign-in for Amazon Bedrock proxies, improving enterprise administration and deployment compatibility.",
-   "source_url": "https://code.claude.com/docs/en/changelog",
-   "published_date": "2026-12-03",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://code.claude.com/docs/en/changelog",
-    "https://x.com/ClaudeCodeLog/status/2128589409763164611"
    ],
    "briefing": "2026-12-05"
   },

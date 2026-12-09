@@ -2,8 +2,22 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 46,
+ "count": 47,
  "items": [
+  {
+   "id": "37a337b441a1",
+   "title": "Microsoft highlights new Teach in Copilot capabilities for education",
+   "summary": "Microsoft's December education update highlights new capabilities for Teach in Copilot and updates to the Study and Learn agent. The announcement signals new Copilot functionality for teaching and learning, though the available source excerpt does not detail the individual Teach changes.",
+   "source_url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019"
+   ],
+   "briefing": "2026-12-09"
+  },
   {
    "id": "0ae5061edfcb",
    "title": "Copilot Code preview opens to Windows Insiders",

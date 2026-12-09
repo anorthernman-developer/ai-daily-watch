@@ -2,8 +2,65 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 81,
+ "count": 84,
  "items": [
+  {
+   "id": "958fcd2fc15e",
+   "title": "UK Prime Minister and Sam Altman discuss international AI guardrails",
+   "summary": "The UK Prime Minister and OpenAI CEO Sam Altman discussed the need for international agreement on AI guardrails, with Altman welcoming the UK’s leadership. They also agreed on close alignment to manage AI risks while enabling growth and improvements to public services.",
+   "source_url": "https://www.gov.uk/government/news/pm-call-with-openai-ceo-sam-altman-8-december-2026",
+   "published_date": "2026-12-08",
+   "company": "OpenAI and UK Government",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://www.gov.uk/government/news/pm-call-with-openai-ceo-sam-altman-8-december-2026"
+   ],
+   "briefing": "2026-12-09"
+  },
+  {
+   "id": "9d8294588bf0",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "summary": "OpenAI and Millennium, a global alternative investment firm, agreed to a multiyear collaboration expanding access to ChatGPT, Codex, and OpenAI expertise. The agreement extends OpenAI product adoption in financial services and includes support for complex research and analysis workflows.",
+   "source_url": "https://openai.com/index/millennium-expands-openai-access",
+   "published_date": "2026-12-08",
+   "company": "OpenAI and Millennium",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/millennium-expands-openai-access"
+   ],
+   "briefing": "2026-12-09"
+  },
+  {
+   "id": "bf3a12c8b71a",
+   "title": "Codex publishes 0.176.0-alpha.42 prerelease",
+   "summary": "The OpenAI Codex repository lists version 0.176.0-alpha.42 as a prerelease published on December 8. The listing confirms a new Codex preview build, but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42",
+   "published_date": "2026-12-08",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/codex/releases",
+    "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42"
+   ],
+   "briefing": "2026-12-09"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT lets users email tasks to their dot",
+   "summary": "ChatGPT release notes announced that users can give a dot its own email address and send it tasks from an inbox. Users can forward a thread or attachment, or copy the dot on an email and describe the task, extending dot workflows into email.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-08",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-09"
+  },
   {
    "id": "71f52e7da313",
    "title": "OpenAI and Anthropic disclose cryptography findings and accelerate migration",
@@ -60,20 +117,6 @@
    "citations": [
     "https://www.technobezz.com/news/openai-extends-ai-access-california-government-workers",
     "https://openai.com/index/expanding-ai-access-california-government"
-   ],
-   "briefing": "2026-12-06"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "Composer predictions reach ChatGPT Pro",
-   "summary": "OpenAI’s release notes announced composer predictions for ChatGPT Pro, which can suggest a next message after a reply. Users can add a suggestion to the message box or edit it before sending, and generating suggestions does not use credits or count toward usage limits.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-12-04",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-12-06"
   },

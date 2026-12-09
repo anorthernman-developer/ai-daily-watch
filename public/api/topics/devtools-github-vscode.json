@@ -2,8 +2,36 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 149,
+ "count": 151,
  "items": [
+  {
+   "id": "7f30f601acba",
+   "title": "Microsoft demonstrates semantic search for Jellyfin with .NET AI",
+   "summary": "Microsoft published a .NET AI stack walkthrough showing how to add semantic search to the Jellyfin media server through a plugin. The article illustrates the use of .NET AI building blocks to find media by meaning rather than requiring search terms to match titles.",
+   "source_url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
+   "published_date": "2026-12-07",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/"
+   ],
+   "briefing": "2026-12-09"
+  },
+  {
+   "id": "8bc5941965fb",
+   "title": "GitHub Copilot CLI 1.0.122 adds sandbox and MCP controls",
+   "summary": "Copilot CLI 1.0.122 adds an organization option to permit allow-all mode only when sandbox enforcement is mandatory, and makes eligible local MCP tools available faster across workspaces. The release also keeps policy-restricted actions blocked if a required managed-settings refresh fails.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122",
+   "published_date": "2026-12-07",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases"
+   ],
+   "briefing": "2026-12-09"
+  },
   {
    "id": "f45a1677844d",
    "title": "GitHub highlights Copilot’s use of independent AI agents for code review",

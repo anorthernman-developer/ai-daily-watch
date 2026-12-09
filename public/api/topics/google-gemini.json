@@ -5,6 +5,20 @@
  "count": 94,
  "items": [
   {
+   "id": "35709a2b033c",
+   "title": "Gemini Nano Banana 3 becomes generally available",
+   "summary": "Google’s Gemini API release notes say Gemini Nano Banana 3 is now generally available. This makes the model available beyond a preview stage through Google’s Gemini developer offerings.",
+   "source_url": "https://aistudio.google.com/docs/changelog",
+   "published_date": "2026-12-08",
+   "company": "Google",
+   "category": "model release",
+   "topic": "google-gemini",
+   "citations": [
+    "https://aistudio.google.com/docs/changelog"
+   ],
+   "briefing": "2026-12-09"
+  },
+  {
    "id": "decb659d76f1",
    "title": "Google improves Gemini API caching, cutting global cache misses by half",
    "summary": "Google engineer Patrick Loeber said cache hit rates are now more than 10% higher in many cases and global cache misses have fallen by roughly half since November 29. The update indicates improved cache efficiency for Gemini API workloads, with further caching work planned.",
@@ -59,20 +73,6 @@
     "https://x.com/Google/status/2128672364518887798"
    ],
    "briefing": "2026-12-06"
-  },
-  {
-   "id": "35709a2b033c",
-   "title": "Gemini 4 models add durable implicit caching on SSD",
-   "summary": "Google's Gemini API release notes describe durable implicit caching for Gemini 4 models: evicted implicit-cache prefixes can be stored in encrypted SSD storage. This extends caching support for Gemini 4 API workloads.",
-   "source_url": "https://aistudio.google.com/docs/changelog",
-   "published_date": "2026-12-04",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://aistudio.google.com/docs/changelog"
-   ],
-   "briefing": "2026-12-05"
   },
   {
    "id": "0835dbfd6aaf",
