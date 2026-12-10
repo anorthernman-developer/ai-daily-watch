@@ -2,8 +2,97 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 93,
+ "count": 98,
  "items": [
+  {
+   "id": "7c05917d775a",
+   "title": "Claude gradually enables Microsoft 365 write tools by default",
+   "summary": "Starting December 9, Claude is gradually turning on Microsoft 365 connector write tools that were previously off by default, with the “Always ask” safeguard retained. The change applies where the connector was first added before November 9 and expands access to write actions while preserving a confirmation step.",
+   "source_url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Enterprise Compliance API keys gain access to connector records",
+   "summary": "A Compliance Access Key with the `read:compliance_org_data` scope can now read an organization’s connectors and connector requests through the Admin API Connectors API, which is in beta for Claude Enterprise. The accompanying Activity Feed records approvals, denials, and blocks made by Enterprise Admin API keys.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "09bf8d139f5d",
+   "title": "Anthropic introduces Workload Authorization Grant for agent access",
+   "summary": "Anthropic introduced Workload Authorization Grant (WAG), an OAuth-based open standard that gives agents traceable identities and scoped access to tools and systems. WAG support is in beta for Claude Tag and Claude Managed Agents, allowing agents to access OAuth-protected MCP servers as themselves rather than relying on stored shared secrets.",
+   "source_url": "https://claude.com/resources/articles/workload-authorization-grant",
+   "published_date": "2026-12-08",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/workload-authorization-grant",
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "0fd8324d046c",
+   "title": "Claude centralized management exits beta",
+   "summary": "Centralized management became generally available, including support for more than one identity provider per company. Enterprise parent organizations can manage Admin API keys across organizations, while new keys created through claude.ai or the Claude Console are limited to one organization.",
+   "source_url": "https://claude.com/changelog/centralized-management-is-generally-available",
+   "published_date": "2026-12-08",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://claude.com/changelog/centralized-management-is-generally-available"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "3218823c9bcd",
+   "title": "Claude Tag becomes generally available in Slack",
+   "summary": "Claude Tag is now generally available on Team and Enterprise plans, where users can tag Claude in a Slack channel to delegate work. Claude can keep a checklist updated in the thread and share its result, bringing the assistant into team workflows where work is already discussed.",
+   "source_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+   "published_date": "2026-12-08",
+   "company": "Anthropic",
+   "category": "product launch",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "9e5d683e023b",
+   "title": "Anthropic bans using Claude to develop methods to break widely used cryptography",
+   "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop novel or improved methods for breaking widely used cryptography or solving the mathematical problems underlying its security. Expanded safeguards are live on Opus 5.5, Fable 5.2, and Mythos 5.2, extending the company’s cyber-safety restrictions in response to model capabilities.",
+   "source_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "published_date": "2026-12-08",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+   ],
+   "briefing": "2026-12-10"
+  },
   {
    "id": "6a3f06860746",
    "title": "QuickBooks and Accountant Suite plugins arrive in Claude",
@@ -246,20 +335,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://x.com/AnthropicAI/status/2127538548119339339"
-   ],
-   "briefing": "2026-12-03"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Managed Agents launches in beta on Amazon Bedrock",
-   "summary": "Anthropic launched Claude Managed Agents in beta on Amazon Bedrock, with AWS operating the service and billing usage while AWS IAM controls access. The launch brings managed Claude agent workflows to customers building on Bedrock.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-01",
-   "company": "Anthropic",
-   "category": "product launch",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-03"
   },

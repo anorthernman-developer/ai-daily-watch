@@ -2,8 +2,120 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 165,
+ "count": 173,
  "items": [
+  {
+   "id": "138f7112fb63",
+   "title": "IBM and AWS form group to help enterprises scale governed AI agents",
+   "summary": "IBM and AWS announced the IBM AWS Transformation Group to help enterprises redesign business processes with agentic AI and modernize core systems. The collaboration combines IBM-certified agents designed for governance and auditing with cloud and consulting services, alongside post-quantum security work.",
+   "source_url": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+   "published_date": "2026-12-09",
+   "company": "IBM and Amazon Web Services",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "6414a3cec4c4",
+   "title": "Nscale ends planned $1.65 billion Anyscale acquisition and switches to partnership",
+   "summary": "Nscale and Anyscale mutually ended their previously announced acquisition agreement and instead formed a strategic partnership. They plan to offer an Anyscale inference service powered by Nscale infrastructure through OpenRouter, leaving both companies independent.",
+   "source_url": "https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement",
+   "published_date": "2026-12-09",
+   "company": "Nscale and Anyscale",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "7a5f8e3f3396",
+   "title": "Google begins global rollout of Gemini agent for business",
+   "summary": "Google began a phased global rollout of its Gemini agent for work across web and mobile. Businesses can also build specialized “minis” by assigning responsibilities in natural language, extending agentic workflows across workplace tools.",
+   "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+   "published_date": "2026-12-09",
+   "company": "Google",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "3c838b96d8dd",
+   "title": "Gilead to use Chai Discovery’s AI drug-design platform across early R&D",
+   "summary": "Chai Discovery and Gilead announced a partnership after a successful wet-lab evaluation of Chai’s technology. Gilead plans to apply the platform across its early research and development programs, a notable move toward deployment of AI-enabled molecular design in pharmaceutical research.",
+   "source_url": "https://www.businesswire.com/news/home/20261208666659/en/Chai-Discovery-Announces-Partnership-with-Gilead-to-Bring-AI-Enabled-Drug-Design-Across-its-Research-Portfolio",
+   "published_date": "2026-12-08",
+   "company": "Chai Discovery and Gilead Sciences",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.businesswire.com/news/home/20261208666659/en/Chai-Discovery-Announces-Partnership-with-Gilead-to-Bring-AI-Enabled-Drug-Design-Across-its-Research-Portfolio"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "3d922e0edc4e",
+   "title": "Adobe acquires Seattle AI memory startup Liminary",
+   "summary": "Adobe acquired Liminary, a Seattle startup focused on AI memory and retrieval. The acquisition adds an AI memory company to Adobe’s portfolio; the report notes Liminary’s product was due to wind down in December.",
+   "source_url": "https://www.geekwire.com/2026/seattle-memory-retrieval-startup-liminary-acquired-by-adobe/",
+   "published_date": "2026-12-08",
+   "company": "Adobe",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.geekwire.com/2026/seattle-memory-retrieval-startup-liminary-acquired-by-adobe/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "8960a0ec1307",
+   "title": "UK consults on bringing more AI chatbots under Online Safety Act duties",
+   "summary": "The UK government opened a consultation on proposals to bring relevant AI chatbots currently outside the Online Safety Act into its illegal-content duties and to update how those duties apply. The proposal could extend Ofcom’s ability to investigate services that fail to protect users from illegal content; the consultation is scheduled to close on January 26, 2027.",
+   "source_url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+   "published_date": "2026-12-08",
+   "company": "UK Department for Digital, Culture, Media and Sport",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "babec62046a1",
+   "title": "Google releases Nano Banana 3 image model with precise editing controls",
+   "summary": "Google introduced Nano Banana 3, an image-generation and editing model that can isolate and edit image elements, separate images into layers, and support more controlled multi-turn refinements. The launch expands Google’s image tools for consumers and enterprise workflows.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+   "published_date": "2026-12-08",
+   "company": "Google",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "f2a693c6a944",
+   "title": "Meta updates Muse Ember for stronger agent and coding tasks at lower cost",
+   "summary": "Meta released Muse Ember 1.1, describing stronger performance across agent, coding, and multimodal work at about half the cost per task of the previous version. It is available through Muse Code and Meta Model API, with introductory free access through December 15.",
+   "source_url": "https://research.meta.ai/blog/muse-ember-1-1",
+   "published_date": "2026-12-08",
+   "company": "Meta",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://research.meta.ai/blog/muse-ember-1-1"
+   ],
+   "briefing": "2026-12-10"
+  },
   {
    "id": "17d144aad6f7",
    "title": "DatologyAI raises $100 million in Series B at a $1 billion valuation",

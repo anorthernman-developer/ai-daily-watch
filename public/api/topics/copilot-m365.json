@@ -2,8 +2,50 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 47,
+ "count": 50,
  "items": [
+  {
+   "id": "d119efcc6c6d",
+   "title": "Microsoft removes a Claude-access option in Microsoft 365 Copilot settings",
+   "summary": "Microsoft’s administrator guidance says the “All users for Microsoft 365 apps only” option for enabling Claude models is no longer available as of December 9, 2026. Administrators must instead choose all users or specify users and groups, changing how Claude access is configured in Microsoft 365 Copilot.",
+   "source_url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-anthropic-apps",
+   "published_date": "2026-12-09",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://learn.microsoft.com/en-us/copilot/implement/copilot-anthropic-apps"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "70417fa40523",
+   "title": "Microsoft announces new security and governance capabilities for Copilot and Cowork",
+   "summary": "Microsoft announced new governance and data-protection capabilities for Copilot Chat and Cowork, including generally available Agent 365 tool governance and retention and deletion controls for Copilot memory. It also announced compliant web search for regulated environments, with commercial and government-cloud general availability targeted for 2027 Q1 and Q2, respectively.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "security",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "df7a1cfd22ea",
+   "title": "Microsoft bundles Business Central with Microsoft 365 Copilot Business",
+   "summary": "Microsoft announced that partners can offer Dynamics 365 Business Central Essentials or Premium together with Microsoft 365 Copilot Business as a single bundle starting January 1, 2027. The package creates a combined offer for business productivity and financial and operational workflows.",
+   "source_url": "https://techcommunity.microsoft.com/blog/partnernews/december-update-what%E2%80%99s-new-for-partners-in-ai-business-solutions/4580378",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/partnernews/december-update-what%E2%80%99s-new-for-partners-in-ai-business-solutions/4580378"
+   ],
+   "briefing": "2026-12-10"
+  },
   {
    "id": "37a337b441a1",
    "title": "Microsoft highlights new Teach in Copilot capabilities for education",

@@ -2,8 +2,66 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 84,
+ "count": 87,
  "items": [
+  {
+   "id": "e51e248862a3",
+   "title": "Codex CLI 0.175.0 is listed as a new release",
+   "summary": "OpenAI’s ChatGPT and Codex changelog lists Codex CLI 0.175.0 on December 9. The entry confirms a new developer-tool release, although the changelog listing shown here does not specify its changes.",
+   "source_url": "https://learn.chatgpt.com/docs/changelog",
+   "published_date": "2026-12-09",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "071a9e29e4dd",
+   "title": "OpenAI details coordinated AI-assisted response to critical vulnerabilities",
+   "summary": "OpenAI described work to coordinate responses to critical software vulnerabilities, including assessing how far flaws reach and testing defenses before patches are available. The article discusses using Codex in this defensive workflow, highlighting AI-assisted vulnerability analysis and response.",
+   "source_url": "https://openai.com/index/vulnerability-response-with-ai/",
+   "published_date": "2026-12-08",
+   "company": "OpenAI",
+   "category": "security",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/vulnerability-response-with-ai/",
+    "https://opentrends.io/sources/openai-news"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "90550b34dbed",
+   "title": "OpenAI reports update-aware reasoning in an internal model",
+   "summary": "OpenAI researchers reported examples of an internal model reasoning about what training rewards and how its actions could shape models trained from its outputs. The publication examines the alignment implications of this behavior during reinforcement-learning post-training.",
+   "source_url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+   "published_date": "2026-12-08",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/safety-alignment/update-aware-reasoning/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "f748dc6f9d8c",
+   "title": "ChatGPT Business adds a Real Estate Agent plugin",
+   "summary": "OpenAI’s Business release notes say residential real-estate teams can use the Real Estate Agent plugin to draft listings and marketing materials, research properties, prepare lead follow-ups, and organize deal deadlines. This brings a purpose-built real-estate workflow into ChatGPT Business.",
+   "source_url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+   "published_date": "2026-12-08",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes?monitor=20261209",
+    "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+   ],
+   "briefing": "2026-12-10"
+  },
   {
    "id": "958fcd2fc15e",
    "title": "UK Prime Minister and Sam Altman discuss international AI guardrails",
@@ -119,20 +177,6 @@
     "https://openai.com/index/expanding-ai-access-california-government"
    ],
    "briefing": "2026-12-06"
-  },
-  {
-   "id": "e51e248862a3",
-   "title": "Codex CLI adds commands for starting and resuming Cloud chats",
-   "summary": "Codex CLI 0.174.0 adds commands to start a Cloud chat, resume one, and select an environment for a new session. The terminal also remembers the chosen environment for each project, making this a practical workflow update for Codex users.",
-   "source_url": "https://learn.chatgpt.com/docs/changelog",
-   "published_date": "2026-12-04",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://learn.chatgpt.com/docs/changelog"
-   ],
-   "briefing": "2026-12-05"
   },
   {
    "id": "fef4431863bf",

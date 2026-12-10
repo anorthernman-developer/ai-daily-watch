@@ -2,8 +2,127 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 151,
+ "count": 158,
  "items": [
+  {
+   "id": "1eacccc008e1",
+   "title": "Microsoft publishes December patches for Azure DevOps Server",
+   "summary": "Microsoft’s developer portal listed a new December patches announcement for Azure DevOps Server on December 9. It is a new servicing notice for teams maintaining Azure DevOps Server deployments.",
+   "source_url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+   "published_date": "2026-12-09",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://developer.microsoft.com/en-us/",
+    "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "1e34820a7880",
+   "title": "Microsoft shows OpenCode and Pi running as Foundry hosted agents",
+   "summary": "Microsoft described how developers can run coding harnesses such as OpenCode and Pi in Foundry hosted agents, using the Responses API and Entra identity rather than an intermediate AI gateway or a rewritten harness. The approach gives platform teams a hosted way to run these tools for users.",
+   "source_url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "1e61c3595425",
+   "title": ".NET and .NET Framework receive December servicing updates",
+   "summary": "Microsoft published December servicing updates for .NET 10 and .NET 11, including security and non-security fixes. The post consolidates the related advisories, release notes, and downloads.",
+   "source_url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/dotnet",
+    "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "5390ccb451a0",
+   "title": "Secret scanning for GitHub Actions workflow logs reaches general availability",
+   "summary": "GitHub made secret-scanning alerts for GitHub Actions workflow logs generally available to eligible GitHub Enterprise Cloud customers with GitHub Secret Protection or GitHub Advanced Security. The change extends secret detection to workflow logs in those plans.",
+   "source_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+   "published_date": "2026-12-08",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://spyingbee.com/updates/github/2026",
+    "https://teczpert.com/github-latest-updates/",
+    "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "7a54ac3fc8a9",
+   "title": "GitHub adds REST API management for custom pattern dry runs",
+   "summary": "GitHub announced that custom pattern dry runs can be managed through the REST API. This adds a programmatic route for managing these tests instead of relying only on an interactive workflow.",
+   "source_url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+   "published_date": "2026-12-08",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/",
+    "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "8c966532a030",
+   "title": "Visual Studio 2026 December update 18.13.0 is released",
+   "summary": "Microsoft released Visual Studio 2026 version 18.13.0 on December 8. The update includes a Solution Explorer command to reveal Solution Items in File Explorer, alongside broader AI platform integration and performance improvements.",
+   "source_url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "fc52e55b6af7",
+   "title": "Dependabot alerts now pause on inactive repositories",
+   "summary": "GitHub’s December 8 Changelog entry confirms the change for repositories that have been inactive for a year: alerts are paused and existing alerts are archived rather than deleted. A push or other qualifying activity can restore alerting.",
+   "source_url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+   "published_date": "2026-12-08",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/",
+    "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories",
+    "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "a894ca2c48eb",
+   "title": "Azure Speech LLM expands to 103 languages across 166 locales",
+   "summary": "Microsoft announced Azure Speech LLM 11-2026, expanding language coverage from 50 languages to 103 across 166 locales. The release adds coverage across several regions and improves handling of mixed-language and noisy audio, broadening the model’s transcription reach.",
+   "source_url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+   "published_date": "2026-12-07",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/"
+   ],
+   "briefing": "2026-12-10"
+  },
   {
    "id": "7f30f601acba",
    "title": "Microsoft demonstrates semantic search for Jellyfin with .NET AI",
@@ -1766,20 +1885,6 @@
     "https://techcommunity.microsoft.com/blog/microsoftteamsblog/the-github-app-in-microsoft-teams-is-now-generally-available/4569136"
    ],
    "briefing": "2026-11-01"
-  },
-  {
-   "id": "8c966532a030",
-   "title": "Visual Studio 2026 version 18.11.3 addresses security advisories",
-   "summary": "Microsoft released Visual Studio 2026 version 18.11.3 on October 29 with security advisory fixes. The listed issues include a libcurl HTTP/2 upload use-after-free, a Brotli decoder out-of-bounds write, and a Visual Studio certificate-validation vulnerability.",
-   "source_url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes",
-   "published_date": "2026-10-29",
-   "company": "Microsoft",
-   "category": "security",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes"
-   ],
-   "briefing": "2026-10-31"
   },
   {
    "id": "97c2d4777b7d",

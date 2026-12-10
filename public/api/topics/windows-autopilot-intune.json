@@ -2,8 +2,22 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 40,
+ "count": 41,
  "items": [
+  {
+   "id": "ac8166cefe05",
+   "title": "Windows 11 update resolves SQL Server linked-server connection issue",
+   "summary": "Microsoft marked the Windows 11 issue in which SQL Server linked-server connections could remain open after queries as resolved by updates released December 8, including KB5135566. The resolution removes the need for the documented workaround for devices that install the December update or a later one.",
+   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+   ],
+   "briefing": "2026-12-10"
+  },
   {
    "id": "c652082e2ec5",
    "title": "Copilot Code preview opens to Windows Insiders",

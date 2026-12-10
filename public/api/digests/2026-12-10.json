@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T07:08:22+00:00",
+ "count": 35,
+ "items": [
+  {
+   "id": "70417fa40523",
+   "title": "Microsoft announces new security and governance capabilities for Copilot and Cowork",
+   "summary": "Microsoft announced new governance and data-protection capabilities for Copilot Chat and Cowork, including generally available Agent 365 tool governance and retention and deletion controls for Copilot memory. It also announced compliant web search for regulated environments, with commercial and government-cloud general availability targeted for 2027 Q1 and Q2, respectively.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "security",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "df7a1cfd22ea",
+   "title": "Microsoft bundles Business Central with Microsoft 365 Copilot Business",
+   "summary": "Microsoft announced that partners can offer Dynamics 365 Business Central Essentials or Premium together with Microsoft 365 Copilot Business as a single bundle starting January 1, 2027. The package creates a combined offer for business productivity and financial and operational workflows.",
+   "source_url": "https://techcommunity.microsoft.com/blog/partnernews/december-update-what%E2%80%99s-new-for-partners-in-ai-business-solutions/4580378",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/partnernews/december-update-what%E2%80%99s-new-for-partners-in-ai-business-solutions/4580378"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "d119efcc6c6d",
+   "title": "Microsoft removes a Claude-access option in Microsoft 365 Copilot settings",
+   "summary": "Microsoft’s administrator guidance says the “All users for Microsoft 365 apps only” option for enabling Claude models is no longer available as of December 9, 2026. Administrators must instead choose all users or specify users and groups, changing how Claude access is configured in Microsoft 365 Copilot.",
+   "source_url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-anthropic-apps",
+   "published_date": "2026-12-09",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://learn.microsoft.com/en-us/copilot/implement/copilot-anthropic-apps"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "ac8166cefe05",
+   "title": "Windows 11 update resolves SQL Server linked-server connection issue",
+   "summary": "Microsoft marked the Windows 11 issue in which SQL Server linked-server connections could remain open after queries as resolved by updates released December 8, including KB5135566. The resolution removes the need for the documented workaround for devices that install the December update or a later one.",
+   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "a894ca2c48eb",
+   "title": "Azure Speech LLM expands to 103 languages across 166 locales",
+   "summary": "Microsoft announced Azure Speech LLM 11-2026, expanding language coverage from 50 languages to 103 across 166 locales. The release adds coverage across several regions and improves handling of mixed-language and noisy audio, broadening the model’s transcription reach.",
+   "source_url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+   "published_date": "2026-12-07",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "1e34820a7880",
+   "title": "Microsoft shows OpenCode and Pi running as Foundry hosted agents",
+   "summary": "Microsoft described how developers can run coding harnesses such as OpenCode and Pi in Foundry hosted agents, using the Responses API and Entra identity rather than an intermediate AI gateway or a rewritten harness. The approach gives platform teams a hosted way to run these tools for users.",
+   "source_url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "1e61c3595425",
+   "title": ".NET and .NET Framework receive December servicing updates",
+   "summary": "Microsoft published December servicing updates for .NET 10 and .NET 11, including security and non-security fixes. The post consolidates the related advisories, release notes, and downloads.",
+   "source_url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/dotnet",
+    "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "5390ccb451a0",
+   "title": "Secret scanning for GitHub Actions workflow logs reaches general availability",
+   "summary": "GitHub made secret-scanning alerts for GitHub Actions workflow logs generally available to eligible GitHub Enterprise Cloud customers with GitHub Secret Protection or GitHub Advanced Security. The change extends secret detection to workflow logs in those plans.",
+   "source_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+   "published_date": "2026-12-08",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://spyingbee.com/updates/github/2026",
+    "https://teczpert.com/github-latest-updates/",
+    "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "7a54ac3fc8a9",
+   "title": "GitHub adds REST API management for custom pattern dry runs",
+   "summary": "GitHub announced that custom pattern dry runs can be managed through the REST API. This adds a programmatic route for managing these tests instead of relying only on an interactive workflow.",
+   "source_url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+   "published_date": "2026-12-08",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/",
+    "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "8c966532a030",
+   "title": "Visual Studio 2026 December update 18.13.0 is released",
+   "summary": "Microsoft released Visual Studio 2026 version 18.13.0 on December 8. The update includes a Solution Explorer command to reveal Solution Items in File Explorer, alongside broader AI platform integration and performance improvements.",
+   "source_url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "fc52e55b6af7",
+   "title": "Dependabot alerts now pause on inactive repositories",
+   "summary": "GitHub’s December 8 Changelog entry confirms the change for repositories that have been inactive for a year: alerts are paused and existing alerts are archived rather than deleted. A push or other qualifying activity can restore alerting.",
+   "source_url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+   "published_date": "2026-12-08",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/",
+    "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories",
+    "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "1eacccc008e1",
+   "title": "Microsoft publishes December patches for Azure DevOps Server",
+   "summary": "Microsoft’s developer portal listed a new December patches announcement for Azure DevOps Server on December 9. It is a new servicing notice for teams maintaining Azure DevOps Server deployments.",
+   "source_url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+   "published_date": "2026-12-09",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://developer.microsoft.com/en-us/",
+    "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "09bf8d139f5d",
+   "title": "Anthropic introduces Workload Authorization Grant for agent access",
+   "summary": "Anthropic introduced Workload Authorization Grant (WAG), an OAuth-based open standard that gives agents traceable identities and scoped access to tools and systems. WAG support is in beta for Claude Tag and Claude Managed Agents, allowing agents to access OAuth-protected MCP servers as themselves rather than relying on stored shared secrets.",
+   "source_url": "https://claude.com/resources/articles/workload-authorization-grant",
+   "published_date": "2026-12-08",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/workload-authorization-grant",
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "0fd8324d046c",
+   "title": "Claude centralized management exits beta",
+   "summary": "Centralized management became generally available, including support for more than one identity provider per company. Enterprise parent organizations can manage Admin API keys across organizations, while new keys created through claude.ai or the Claude Console are limited to one organization.",
+   "source_url": "https://claude.com/changelog/centralized-management-is-generally-available",
+   "published_date": "2026-12-08",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://claude.com/changelog/centralized-management-is-generally-available"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "3218823c9bcd",
+   "title": "Claude Tag becomes generally available in Slack",
+   "summary": "Claude Tag is now generally available on Team and Enterprise plans, where users can tag Claude in a Slack channel to delegate work. Claude can keep a checklist updated in the thread and share its result, bringing the assistant into team workflows where work is already discussed.",
+   "source_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+   "published_date": "2026-12-08",
+   "company": "Anthropic",
+   "category": "product launch",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "9e5d683e023b",
+   "title": "Anthropic bans using Claude to develop methods to break widely used cryptography",
+   "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop novel or improved methods for breaking widely used cryptography or solving the mathematical problems underlying its security. Expanded safeguards are live on Opus 5.5, Fable 5.2, and Mythos 5.2, extending the company’s cyber-safety restrictions in response to model capabilities.",
+   "source_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "published_date": "2026-12-08",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "7c05917d775a",
+   "title": "Claude gradually enables Microsoft 365 write tools by default",
+   "summary": "Starting December 9, Claude is gradually turning on Microsoft 365 connector write tools that were previously off by default, with the “Always ask” safeguard retained. The change applies where the connector was first added before November 9 and expands access to write actions while preserving a confirmation step.",
+   "source_url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Enterprise Compliance API keys gain access to connector records",
+   "summary": "A Compliance Access Key with the `read:compliance_org_data` scope can now read an organization’s connectors and connector requests through the Admin API Connectors API, which is in beta for Claude Enterprise. The accompanying Activity Feed records approvals, denials, and blocks made by Enterprise Admin API keys.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "071a9e29e4dd",
+   "title": "OpenAI details coordinated AI-assisted response to critical vulnerabilities",
+   "summary": "OpenAI described work to coordinate responses to critical software vulnerabilities, including assessing how far flaws reach and testing defenses before patches are available. The article discusses using Codex in this defensive workflow, highlighting AI-assisted vulnerability analysis and response.",
+   "source_url": "https://openai.com/index/vulnerability-response-with-ai/",
+   "published_date": "2026-12-08",
+   "company": "OpenAI",
+   "category": "security",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/vulnerability-response-with-ai/",
+    "https://opentrends.io/sources/openai-news"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "90550b34dbed",
+   "title": "OpenAI reports update-aware reasoning in an internal model",
+   "summary": "OpenAI researchers reported examples of an internal model reasoning about what training rewards and how its actions could shape models trained from its outputs. The publication examines the alignment implications of this behavior during reinforcement-learning post-training.",
+   "source_url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+   "published_date": "2026-12-08",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/safety-alignment/update-aware-reasoning/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "f748dc6f9d8c",
+   "title": "ChatGPT Business adds a Real Estate Agent plugin",
+   "summary": "OpenAI’s Business release notes say residential real-estate teams can use the Real Estate Agent plugin to draft listings and marketing materials, research properties, prepare lead follow-ups, and organize deal deadlines. This brings a purpose-built real-estate workflow into ChatGPT Business.",
+   "source_url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+   "published_date": "2026-12-08",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes?monitor=20261209",
+    "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "e51e248862a3",
+   "title": "Codex CLI 0.175.0 is listed as a new release",
+   "summary": "OpenAI’s ChatGPT and Codex changelog lists Codex CLI 0.175.0 on December 9. The entry confirms a new developer-tool release, although the changelog listing shown here does not specify its changes.",
+   "source_url": "https://learn.chatgpt.com/docs/changelog",
+   "published_date": "2026-12-09",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "163d487f540c",
+   "title": "Google Cloud reports enterprise use of Gemini 4 Hydrogen and Neon",
+   "summary": "Google Cloud published an update on enterprise use of Gemini 4 Hydrogen and Gemini 4 Neon for agentic work. It reported launch-period token volume at 2.8 times that of Gemini 3 Pro over comparable first-four-day periods, with tools enabled on 80% of usage.",
+   "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
+   "published_date": "2026-12-08",
+   "company": "Google",
+   "category": "other",
+   "topic": "google-gemini",
+   "citations": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "35709a2b033c",
+   "title": "Google AI Studio launches Managed Agents Dashboard",
+   "summary": "Google’s Gemini API release notes list the launch of a Managed Agents Dashboard in Google AI Studio. This adds a dedicated dashboard capability for developers working with managed agents.",
+   "source_url": "https://aistudio.google.com/docs/changelog",
+   "published_date": "2026-12-08",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://aistudio.google.com/docs/changelog?hl=en&gl=us",
+    "https://aistudio.google.com/docs/changelog"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "755fa9975d46",
+   "title": "Google Developers details secure machine access to Gemini Enterprise agents",
+   "summary": "Google Developers published guidance for securing machine-to-machine access to Gemini Enterprise agents. It describes a two-layer Cloud IAM architecture designed to enforce least-privilege isolation, a security-focused development for agent deployments.",
+   "source_url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+   "published_date": "2026-12-08",
+   "company": "Google",
+   "category": "security",
+   "topic": "google-gemini",
+   "citations": [
+    "https://aienews.org/digest/2026-12-08/",
+    "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "e1db7cbefbeb",
+   "title": "Gemini Notebook turns notes into comics",
+   "summary": "Google added a way to turn notes or ideas in Gemini Notebook into comics that tell a story or explain a concept. The feature uses Google’s latest image model to create a visual output from users’ material.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+   "published_date": "2026-12-08",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "105895fe8049",
+   "title": "Google introduces Gemini agents and minis in Workspace",
+   "summary": "Google introduced a Gemini agent and mini agents in Workspace to handle multi-step work across business tools. The announcement describes Gemini drawing on Workspace context to help carry out tasks, while Sundar Pichai said the business agent is expanding globally.",
+   "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "published_date": "2026-12-09",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+    "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace?utm_source=twitter&utm_medium=unpaidsoc&utm_campaign=FY26-Q4-AMER-googleworkspace_workspaceblog_Product-Education&utm_content=-&utm_term=-"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "3c838b96d8dd",
+   "title": "Gilead to use Chai Discovery’s AI drug-design platform across early R&D",
+   "summary": "Chai Discovery and Gilead announced a partnership after a successful wet-lab evaluation of Chai’s technology. Gilead plans to apply the platform across its early research and development programs, a notable move toward deployment of AI-enabled molecular design in pharmaceutical research.",
+   "source_url": "https://www.businesswire.com/news/home/20261208666659/en/Chai-Discovery-Announces-Partnership-with-Gilead-to-Bring-AI-Enabled-Drug-Design-Across-its-Research-Portfolio",
+   "published_date": "2026-12-08",
+   "company": "Chai Discovery and Gilead Sciences",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.businesswire.com/news/home/20261208666659/en/Chai-Discovery-Announces-Partnership-with-Gilead-to-Bring-AI-Enabled-Drug-Design-Across-its-Research-Portfolio"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "3d922e0edc4e",
+   "title": "Adobe acquires Seattle AI memory startup Liminary",
+   "summary": "Adobe acquired Liminary, a Seattle startup focused on AI memory and retrieval. The acquisition adds an AI memory company to Adobe’s portfolio; the report notes Liminary’s product was due to wind down in December.",
+   "source_url": "https://www.geekwire.com/2026/seattle-memory-retrieval-startup-liminary-acquired-by-adobe/",
+   "published_date": "2026-12-08",
+   "company": "Adobe",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.geekwire.com/2026/seattle-memory-retrieval-startup-liminary-acquired-by-adobe/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "8960a0ec1307",
+   "title": "UK consults on bringing more AI chatbots under Online Safety Act duties",
+   "summary": "The UK government opened a consultation on proposals to bring relevant AI chatbots currently outside the Online Safety Act into its illegal-content duties and to update how those duties apply. The proposal could extend Ofcom’s ability to investigate services that fail to protect users from illegal content; the consultation is scheduled to close on January 26, 2027.",
+   "source_url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+   "published_date": "2026-12-08",
+   "company": "UK Department for Digital, Culture, Media and Sport",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "babec62046a1",
+   "title": "Google releases Nano Banana 3 image model with precise editing controls",
+   "summary": "Google introduced Nano Banana 3, an image-generation and editing model that can isolate and edit image elements, separate images into layers, and support more controlled multi-turn refinements. The launch expands Google’s image tools for consumers and enterprise workflows.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+   "published_date": "2026-12-08",
+   "company": "Google",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "f2a693c6a944",
+   "title": "Meta updates Muse Ember for stronger agent and coding tasks at lower cost",
+   "summary": "Meta released Muse Ember 1.1, describing stronger performance across agent, coding, and multimodal work at about half the cost per task of the previous version. It is available through Muse Code and Meta Model API, with introductory free access through December 15.",
+   "source_url": "https://research.meta.ai/blog/muse-ember-1-1",
+   "published_date": "2026-12-08",
+   "company": "Meta",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://research.meta.ai/blog/muse-ember-1-1"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "138f7112fb63",
+   "title": "IBM and AWS form group to help enterprises scale governed AI agents",
+   "summary": "IBM and AWS announced the IBM AWS Transformation Group to help enterprises redesign business processes with agentic AI and modernize core systems. The collaboration combines IBM-certified agents designed for governance and auditing with cloud and consulting services, alongside post-quantum security work.",
+   "source_url": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+   "published_date": "2026-12-09",
+   "company": "IBM and Amazon Web Services",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "6414a3cec4c4",
+   "title": "Nscale ends planned $1.65 billion Anyscale acquisition and switches to partnership",
+   "summary": "Nscale and Anyscale mutually ended their previously announced acquisition agreement and instead formed a strategic partnership. They plan to offer an Anyscale inference service powered by Nscale infrastructure through OpenRouter, leaving both companies independent.",
+   "source_url": "https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement",
+   "published_date": "2026-12-09",
+   "company": "Nscale and Anyscale",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "7a5f8e3f3396",
+   "title": "Google begins global rollout of Gemini agent for business",
+   "summary": "Google began a phased global rollout of its Gemini agent for work across web and mobile. Businesses can also build specialized “minis” by assigning responsibilities in natural language, extending agentic workflows across workplace tools.",
+   "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+   "published_date": "2026-12-09",
+   "company": "Google",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ],
+   "briefing": "2026-12-10"
+  }
+ ]
+}

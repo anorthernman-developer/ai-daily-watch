@@ -2,21 +2,80 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 94,
+ "count": 98,
  "items": [
   {
+   "id": "105895fe8049",
+   "title": "Google introduces Gemini agents and minis in Workspace",
+   "summary": "Google introduced a Gemini agent and mini agents in Workspace to handle multi-step work across business tools. The announcement describes Gemini drawing on Workspace context to help carry out tasks, while Sundar Pichai said the business agent is expanding globally.",
+   "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "published_date": "2026-12-09",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+    "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace?utm_source=twitter&utm_medium=unpaidsoc&utm_campaign=FY26-Q4-AMER-googleworkspace_workspaceblog_Product-Education&utm_content=-&utm_term=-"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "163d487f540c",
+   "title": "Google Cloud reports enterprise use of Gemini 4 Hydrogen and Neon",
+   "summary": "Google Cloud published an update on enterprise use of Gemini 4 Hydrogen and Gemini 4 Neon for agentic work. It reported launch-period token volume at 2.8 times that of Gemini 3 Pro over comparable first-four-day periods, with tools enabled on 80% of usage.",
+   "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
+   "published_date": "2026-12-08",
+   "company": "Google",
+   "category": "other",
+   "topic": "google-gemini",
+   "citations": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
    "id": "35709a2b033c",
-   "title": "Gemini Nano Banana 3 becomes generally available",
-   "summary": "Google’s Gemini API release notes say Gemini Nano Banana 3 is now generally available. This makes the model available beyond a preview stage through Google’s Gemini developer offerings.",
+   "title": "Google AI Studio launches Managed Agents Dashboard",
+   "summary": "Google’s Gemini API release notes list the launch of a Managed Agents Dashboard in Google AI Studio. This adds a dedicated dashboard capability for developers working with managed agents.",
    "source_url": "https://aistudio.google.com/docs/changelog",
    "published_date": "2026-12-08",
    "company": "Google",
-   "category": "model release",
+   "category": "feature update",
    "topic": "google-gemini",
    "citations": [
+    "https://aistudio.google.com/docs/changelog?hl=en&gl=us",
     "https://aistudio.google.com/docs/changelog"
    ],
-   "briefing": "2026-12-09"
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "755fa9975d46",
+   "title": "Google Developers details secure machine access to Gemini Enterprise agents",
+   "summary": "Google Developers published guidance for securing machine-to-machine access to Gemini Enterprise agents. It describes a two-layer Cloud IAM architecture designed to enforce least-privilege isolation, a security-focused development for agent deployments.",
+   "source_url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+   "published_date": "2026-12-08",
+   "company": "Google",
+   "category": "security",
+   "topic": "google-gemini",
+   "citations": [
+    "https://aienews.org/digest/2026-12-08/",
+    "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"
+   ],
+   "briefing": "2026-12-10"
+  },
+  {
+   "id": "e1db7cbefbeb",
+   "title": "Gemini Notebook turns notes into comics",
+   "summary": "Google added a way to turn notes or ideas in Gemini Notebook into comics that tell a story or explain a concept. The feature uses Google’s latest image model to create a visual output from users’ material.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+   "published_date": "2026-12-08",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/"
+   ],
+   "briefing": "2026-12-10"
   },
   {
    "id": "decb659d76f1",

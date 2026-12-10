@@ -2,36 +2,8 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 36,
+ "count": 34,
  "items": [
-  {
-   "id": "1e34820a7880",
-   "title": "Foundry hosted agents demonstrate OpenCode and Pi coding harnesses",
-   "summary": "Microsoft described running headless coding harness turns such as OpenCode and Pi through Foundry hosted agents, using a small Python adapter that exposes a Responses endpoint. This provides an implementation path for teams seeking to operate coding harnesses under a managed hosted-agent setup.",
-   "source_url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
-   "published_date": "2026-12-08",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "azure-foundry",
-   "citations": [
-    "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/"
-   ],
-   "briefing": "2026-12-09"
-  },
-  {
-   "id": "a894ca2c48eb",
-   "title": "Azure Speech LLM 11-2026 expands transcription coverage to 103 languages",
-   "summary": "Azure Speech LLM 11-2026 more than doubles coverage from 50 languages to 103 languages across 166 locales. The release also reports improved accuracy for mixed-language and noisy audio and is available through the enhanced-mode fast transcription API in all regions where LLM Speech is offered.",
-   "source_url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
-   "published_date": "2026-12-07",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "azure-foundry",
-   "citations": [
-    "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/"
-   ],
-   "briefing": "2026-12-09"
-  },
   {
    "id": "be98d7e70bd3",
    "title": "Foundry hosted agents on customer AKS clusters enter public preview",
