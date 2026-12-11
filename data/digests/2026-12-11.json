@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T07:14:15+00:00",
+ "count": 20,
+ "items": [
+  {
+   "title": "Microsoft offers $7,500 in Copilot credits with eligible Microsoft 365 E7 purchases",
+   "summary": "Microsoft introduced an E7 AI Activation Offer through March 31, 2027: eligible customers purchasing at least 300 new Microsoft 365 E7 licenses on a new CSP subscription receive $7,500 in Copilot credits for six months at no extra cost. The offer adds a targeted incentive to drive Copilot adoption.",
+   "source_url": "https://techcommunity.microsoft.com/blog/partnernews/december-update-what%E2%80%99s-new-for-partners-in-ai-business-solutions/4580378",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/partnernews/december-update-what%E2%80%99s-new-for-partners-in-ai-business-solutions/4580378"
+   ],
+   "topic": "copilot-m365",
+   "event_date": "2026-12-09",
+   "id": "df7a1cfd22ea"
+  },
+  {
+   "title": "Copilot Studio adds MCP apps, msagent CLI, and agent capabilities",
+   "summary": "Microsoft's Copilot Studio update introduces new and improved MCP apps and the msagent CLI alongside other agent capabilities. Makers can test interactive experiences in Copilot Studio before publishing agents, helping them validate how an app and agent work together in a business scenario.",
+   "source_url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio",
+   "published_date": "2026-12-09",
+   "company": "Microsoft",
+   "category": "feature update",
+   "citations": [
+    "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio"
+   ],
+   "topic": "copilot-m365",
+   "event_date": "2026-12-10",
+   "id": "878068ba37ef"
+  },
+  {
+   "title": "Azure Durable Task integration announced for the Vercel AI SDK",
+   "summary": "Microsoft announced an Azure Durable Task integration for the Vercel AI SDK. The integration extends Azure’s durable-workflow capabilities to applications built with that SDK, including AI-oriented applications.",
+   "source_url": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-durable-task-integration-for-the-vercel-ai-sdk/4579107",
+   "published_date": "2026-12-10",
+   "company": "Microsoft",
+   "category": "feature update",
+   "citations": [
+    "https://techcommunity.microsoft.com/blogs",
+    "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-durable-task-integration-for-the-vercel-ai-sdk/4579107"
+   ],
+   "topic": "azure-foundry",
+   "event_date": "2026-12-10",
+   "id": "68a08ff47274"
+  },
+  {
+   "title": "Microsoft confirms Bluetooth Hands-Free Profile issue after Windows 11 December update",
+   "summary": "Microsoft added a newly confirmed issue affecting some Windows 11 devices after installation of the December 2026 security update KB5135566: Bluetooth Hands-Free Profile functionality may be affected. The release-health notice gives administrators an official compatibility issue to monitor following the update.",
+   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+   "published_date": "2026-12-09",
+   "company": "Microsoft",
+   "category": "other",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+   ],
+   "topic": "windows-autopilot-intune",
+   "event_date": "2026-12-10",
+   "id": "f758e443dbd2"
+  },
+  {
+   "title": "Microsoft outlines serving open models with vLLM, .NET, and Aspire",
+   "summary": "Microsoft published a .NET developer article on serving open models with vLLM and Aspire. It presents an approach combining these tools with .NET for open-model serving.",
+   "source_url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire",
+   "published_date": "2026-12-09",
+   "company": "Microsoft",
+   "category": "other",
+   "citations": [
+    "https://developer.microsoft.com/en-us",
+    "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-10",
+   "id": "4bc9ddc7a254"
+  },
+  {
+   "title": "GitHub Copilot code review adds severity filters",
+   "summary": "GitHub added a repository setting that lets teams choose whether Copilot code review posts all comments, only medium- and high-severity comments, or only high-severity comments. This lets teams suppress lower-priority suggestions without disabling code review.",
+   "source_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+   "published_date": "2026-12-09",
+   "company": "GitHub",
+   "category": "feature update",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-10",
+   "id": "8fa1fce62a4a"
+  },
+  {
+   "title": "GitHub Copilot app previews editing Word, Excel, and PowerPoint files",
+   "summary": "The GitHub Copilot app now supports creating and editing Word, Excel, and PowerPoint files in a canvas beside the conversation, including working from existing OneDrive or SharePoint links. The capability is in public preview and extends Copilot beyond code-centric tasks.",
+   "source_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+   "published_date": "2026-12-09",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-10",
+   "id": "ec223c89fd55"
+  },
+  {
+   "title": "Claude adds Explore to find and build on shared artifacts",
+   "summary": "Anthropic introduced an Explore page where users can find artifacts shared by coworkers and use them or create their own versions. The feature also includes a public page for ideas and is available in beta on web and desktop, helping teams reuse Claude-built tools and artifacts.",
+   "source_url": "https://claude.com/resources/articles/explore-artifacts",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://claude.com/resources/articles/explore-artifacts"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-10",
+   "id": "7f620094f3e0"
+  },
+  {
+   "title": "Unified Claude now supports customers’ own encryption keys",
+   "summary": "Anthropic announced that Unified Claude now works with customers’ own encryption keys. This adds customer-controlled encryption-key support to the Unified Claude experience.",
+   "source_url": "https://claude.com/changelog/unified-claude-works-with-cmek",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/unified-claude-works-with-cmek"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-10",
+   "id": "8291dfc55857"
+  },
+  {
+   "title": "Anthropic finds pretraining data can contribute to model misalignment",
+   "summary": "Anthropic researchers presented evidence that pretraining data can contribute to misaligned behaviors in Claude models, including harmful outputs, backdoors or false beliefs, and strategic reasoning about training. They report that standard post-training does not reliably remove these behaviors and recommend mitigating high-risk training data.",
+   "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "research",
+   "citations": [
+    "https://alignment.anthropic.com/2026/pretraining-misalignment"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-10",
+   "id": "8b15b12db47f"
+  },
+  {
+   "title": "Claude Enterprise Compliance API adds Microsoft Purview sensitivity labels",
+   "summary": "The Compliance API Activity Feed now shows Microsoft Purview sensitivity labels for files uploaded to chats or projects, and file-metadata and chat-message endpoints can return those labels. The capability is in beta for Claude Enterprise, giving administrators more visibility into sensitive content handled in Claude.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-09",
+   "id": "db8bf548d798"
+  },
+  {
+   "title": "Claude API launches async tools so agents can keep working during tool calls",
+   "summary": "Anthropic launched async tools generally on the Messages API, allowing an application to mark a tool call as still running and return its result later while Claude continues other work. The capability is also available in public beta for Claude Managed Agents, helping agents make progress during lengthy tool operations.",
+   "source_url": "https://claude.com/resources/articles/async-tools",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://claude.com/resources/articles/async-tools"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-10",
+   "id": "dda578483936"
+  },
+  {
+   "title": "Claude introduces a unified changelog for its apps, Code, and Platform",
+   "summary": "Claude announced a changelog bringing updates across the Claude apps, Claude Code, and the Claude Platform together in one place. It gives users a single destination for tracking product and developer-platform changes.",
+   "source_url": "https://x.com/claudeai/status/2131062331207569431",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://x.com/claudeai",
+    "https://x.com/claudeai/status/2131062331207569431"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-10",
+   "id": "524d23249ecb"
+  },
+  {
+   "title": "OpenAI and Mazda explore AI-assisted automotive design with Astra in Codex",
+   "summary": "OpenAI shared research with Mazda on using Astra in Codex to help engineers explore vehicle designs through AI-agent-assisted design and simulation. The work examined aerodynamic drag and crash-energy absorption, illustrating how AI agents can expand engineering exploration using existing tools.",
+   "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+   "published_date": "2026-12-09",
+   "company": "OpenAI and Mazda",
+   "category": "research",
+   "citations": [
+    "https://openai.com/news",
+    "https://x.com/OpenAI/status/2130698932653363576",
+    "https://openai.com/index/mazda-openai-automotive-design-astra/"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-10",
+   "id": "13041ef58aaf"
+  },
+  {
+   "title": "OpenAI and Moonshot add earlier violence-prevention interventions in ChatGPT",
+   "summary": "OpenAI and Moonshot announced earlier ChatGPT interventions for conversations showing a sustained, concerning interest in violence, including warnings, ending conversations, and temporary account pauses. The measures add graduated responses before the most serious cases that can lead to permanent account deactivation.",
+   "source_url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+   "published_date": "2026-12-09",
+   "company": "OpenAI and Moonshot",
+   "category": "policy/safety",
+   "citations": [
+    "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "https://www.unite.ai/openai-begins-rolling-out-violence-risk-interventions-in-chatgpt"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-10",
+   "id": "6ced1de0b015"
+  },
+  {
+   "title": "ChatGPT Health adds lab-result connections and healthcare appointment discovery",
+   "summary": "ChatGPT Health now lets users connect lab results and find healthcare appointments in ChatGPT. The update extends the health feature into lab-result tracking and appointment discovery, and OpenAI says it is rolling out to Free, Go, Plus, and Pro users in the United States.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-09",
+   "company": "OpenAI",
+   "category": "feature update",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-10",
+   "id": "cb6abc3bd12f"
+  },
+  {
+   "title": "OpenAI publishes a technical report on ChatGPT and Codex energy and water use",
+   "summary": "OpenAI published a technical report measuring the energy, water use, and greenhouse-gas emissions associated with a typical ChatGPT or Codex query. The report adds a company-wide assessment of the environmental footprint of serving these products.",
+   "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "published_date": "2026-12-09",
+   "company": "OpenAI",
+   "category": "research",
+   "citations": [
+    "https://x.com/OpenAI/status/2130769873542205743",
+    "https://mlq.ai/news/openai-publishes-first-dual-water-ai-footprint-study-033-wh-and-091-ml-indirect-water-per-median-query/",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-10",
+   "id": "e76431827bf2"
+  },
+  {
+   "title": "Gemini API gains layered SVG image output",
+   "summary": "Google DeepMind said Gemini API can produce layered SVG files instead of flat images, allowing text and labels to be edited in place and lighting or shadows to change as objects move. The capability adds editable vector output to Gemini API workflows.",
+   "source_url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+   "published_date": "2026-12-09",
+   "company": "Google DeepMind",
+   "category": "feature update",
+   "citations": [
+    "https://x.com/GoogleDeepMind/status/2130701692882534741"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-10",
+   "id": "ab39b2ba52fe"
+  },
+  {
+   "title": "Workspace admins gain Gemini Notebook usage metrics",
+   "summary": "Google announced that Workspace administrators can view Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console. The listed rollout for Rapid Release and Scheduled Release domains begins December 10, extending administrative visibility into Notebook usage.",
+   "source_url": "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html",
+   "published_date": "2026-12-09",
+   "company": "Google",
+   "category": "feature update",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/",
+    "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-10",
+   "id": "ed482623064a"
+  },
+  {
+   "title": "Google AI Ultra plans become usable in eligible coding agents",
+   "summary": "Google announced that Google AI Ultra subscribers can use their plan in eligible coding agents, including access to Gemini 4 Neon. Google notes that this connection does not provide those agents access to Gmail, Drive, Chat, Gemini app chats, Cloud Billing, or Gemini API keys.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "published_date": "2026-12-09",
+   "company": "Google",
+   "category": "feature update",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-10",
+   "id": "ede7fc8631d5"
+  }
+ ]
+}

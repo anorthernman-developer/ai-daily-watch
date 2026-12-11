@@ -2,8 +2,51 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 158,
+ "count": 161,
  "items": [
+  {
+   "id": "4bc9ddc7a254",
+   "title": "Microsoft outlines serving open models with vLLM, .NET, and Aspire",
+   "summary": "Microsoft published a .NET developer article on serving open models with vLLM and Aspire. It presents an approach combining these tools with .NET for open-model serving.",
+   "source_url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire",
+   "published_date": "2026-12-09",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://developer.microsoft.com/en-us",
+    "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "8fa1fce62a4a",
+   "title": "GitHub Copilot code review adds severity filters",
+   "summary": "GitHub added a repository setting that lets teams choose whether Copilot code review posts all comments, only medium- and high-severity comments, or only high-severity comments. This lets teams suppress lower-priority suggestions without disabling code review.",
+   "source_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+   "published_date": "2026-12-09",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "ec223c89fd55",
+   "title": "GitHub Copilot app previews editing Word, Excel, and PowerPoint files",
+   "summary": "The GitHub Copilot app now supports creating and editing Word, Excel, and PowerPoint files in a canvas beside the conversation, including working from existing OneDrive or SharePoint links. The capability is in public preview and extends Copilot beyond code-centric tasks.",
+   "source_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+   "published_date": "2026-12-09",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app"
+   ],
+   "briefing": "2026-12-11"
+  },
   {
    "id": "1eacccc008e1",
    "title": "Microsoft publishes December patches for Azure DevOps Server",

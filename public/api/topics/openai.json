@@ -2,8 +2,69 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 87,
+ "count": 90,
  "items": [
+  {
+   "id": "13041ef58aaf",
+   "title": "OpenAI and Mazda explore AI-assisted automotive design with Astra in Codex",
+   "summary": "OpenAI shared research with Mazda on using Astra in Codex to help engineers explore vehicle designs through AI-agent-assisted design and simulation. The work examined aerodynamic drag and crash-energy absorption, illustrating how AI agents can expand engineering exploration using existing tools.",
+   "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+   "published_date": "2026-12-09",
+   "company": "OpenAI and Mazda",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news",
+    "https://x.com/OpenAI/status/2130698932653363576",
+    "https://openai.com/index/mazda-openai-automotive-design-astra/"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "6ced1de0b015",
+   "title": "OpenAI and Moonshot add earlier violence-prevention interventions in ChatGPT",
+   "summary": "OpenAI and Moonshot announced earlier ChatGPT interventions for conversations showing a sustained, concerning interest in violence, including warnings, ending conversations, and temporary account pauses. The measures add graduated responses before the most serious cases that can lead to permanent account deactivation.",
+   "source_url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+   "published_date": "2026-12-09",
+   "company": "OpenAI and Moonshot",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "https://www.unite.ai/openai-begins-rolling-out-violence-risk-interventions-in-chatgpt"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT Health adds lab-result connections and healthcare appointment discovery",
+   "summary": "ChatGPT Health now lets users connect lab results and find healthcare appointments in ChatGPT. The update extends the health feature into lab-result tracking and appointment discovery, and OpenAI says it is rolling out to Free, Go, Plus, and Pro users in the United States.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-09",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "e76431827bf2",
+   "title": "OpenAI publishes a technical report on ChatGPT and Codex energy and water use",
+   "summary": "OpenAI published a technical report measuring the energy, water use, and greenhouse-gas emissions associated with a typical ChatGPT or Codex query. The report adds a company-wide assessment of the environmental footprint of serving these products.",
+   "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "published_date": "2026-12-09",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2130769873542205743",
+    "https://mlq.ai/news/openai-publishes-first-dual-water-ai-footprint-study-033-wh-and-091-ml-indirect-water-per-median-query/",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+   ],
+   "briefing": "2026-12-11"
+  },
   {
    "id": "e51e248862a3",
    "title": "Codex CLI 0.175.0 is listed as a new release",
@@ -102,20 +163,6 @@
    "citations": [
     "https://github.com/openai/codex/releases",
     "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42"
-   ],
-   "briefing": "2026-12-09"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT lets users email tasks to their dot",
-   "summary": "ChatGPT release notes announced that users can give a dot its own email address and send it tasks from an inbox. Users can forward a thread or attachment, or copy the dot on an email and describe the task, extending dot workflows into email.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-12-08",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-12-09"
   },

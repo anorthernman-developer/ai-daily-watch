@@ -2,8 +2,36 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 50,
+ "count": 51,
  "items": [
+  {
+   "id": "878068ba37ef",
+   "title": "Copilot Studio adds MCP apps, msagent CLI, and agent capabilities",
+   "summary": "Microsoft's Copilot Studio update introduces new and improved MCP apps and the msagent CLI alongside other agent capabilities. Makers can test interactive experiences in Copilot Studio before publishing agents, helping them validate how an app and agent work together in a business scenario.",
+   "source_url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio",
+   "published_date": "2026-12-09",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "df7a1cfd22ea",
+   "title": "Microsoft offers $7,500 in Copilot credits with eligible Microsoft 365 E7 purchases",
+   "summary": "Microsoft introduced an E7 AI Activation Offer through March 31, 2027: eligible customers purchasing at least 300 new Microsoft 365 E7 licenses on a new CSP subscription receive $7,500 in Copilot credits for six months at no extra cost. The offer adds a targeted incentive to drive Copilot adoption.",
+   "source_url": "https://techcommunity.microsoft.com/blog/partnernews/december-update-what%E2%80%99s-new-for-partners-in-ai-business-solutions/4580378",
+   "published_date": "2026-12-08",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/partnernews/december-update-what%E2%80%99s-new-for-partners-in-ai-business-solutions/4580378"
+   ],
+   "briefing": "2026-12-11"
+  },
   {
    "id": "d119efcc6c6d",
    "title": "Microsoft removes a Claude-access option in Microsoft 365 Copilot settings",
@@ -29,20 +57,6 @@
    "topic": "copilot-m365",
    "citations": [
     "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096"
-   ],
-   "briefing": "2026-12-10"
-  },
-  {
-   "id": "df7a1cfd22ea",
-   "title": "Microsoft bundles Business Central with Microsoft 365 Copilot Business",
-   "summary": "Microsoft announced that partners can offer Dynamics 365 Business Central Essentials or Premium together with Microsoft 365 Copilot Business as a single bundle starting January 1, 2027. The package creates a combined offer for business productivity and financial and operational workflows.",
-   "source_url": "https://techcommunity.microsoft.com/blog/partnernews/december-update-what%E2%80%99s-new-for-partners-in-ai-business-solutions/4580378",
-   "published_date": "2026-12-08",
-   "company": "Microsoft",
-   "category": "pricing/licensing",
-   "topic": "copilot-m365",
-   "citations": [
-    "https://techcommunity.microsoft.com/blog/partnernews/december-update-what%E2%80%99s-new-for-partners-in-ai-business-solutions/4580378"
    ],
    "briefing": "2026-12-10"
   },

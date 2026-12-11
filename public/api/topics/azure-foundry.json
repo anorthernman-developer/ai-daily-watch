@@ -2,8 +2,23 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 34,
+ "count": 35,
  "items": [
+  {
+   "id": "68a08ff47274",
+   "title": "Azure Durable Task integration announced for the Vercel AI SDK",
+   "summary": "Microsoft announced an Azure Durable Task integration for the Vercel AI SDK. The integration extends Azure’s durable-workflow capabilities to applications built with that SDK, including AI-oriented applications.",
+   "source_url": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-durable-task-integration-for-the-vercel-ai-sdk/4579107",
+   "published_date": "2026-12-10",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blogs",
+    "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-durable-task-integration-for-the-vercel-ai-sdk/4579107"
+   ],
+   "briefing": "2026-12-11"
+  },
   {
    "id": "be98d7e70bd3",
    "title": "Foundry hosted agents on customer AKS clusters enter public preview",

@@ -5,6 +5,20 @@
  "count": 41,
  "items": [
   {
+   "id": "f758e443dbd2",
+   "title": "Microsoft confirms Bluetooth Hands-Free Profile issue after Windows 11 December update",
+   "summary": "Microsoft added a newly confirmed issue affecting some Windows 11 devices after installation of the December 2026 security update KB5135566: Bluetooth Hands-Free Profile functionality may be affected. The release-health notice gives administrators an official compatibility issue to monitor following the update.",
+   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+   "published_date": "2026-12-09",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
    "id": "ac8166cefe05",
    "title": "Windows 11 update resolves SQL Server linked-server connection issue",
    "summary": "Microsoft marked the Windows 11 issue in which SQL Server linked-server connections could remain open after queries as resolved by updates released December 8, including KB5135566. The resolution removes the need for the documented workaround for devices that install the December update or a later one.",
@@ -202,20 +216,6 @@
    "topic": "windows-autopilot-intune",
    "citations": [
     "https://techcommunity.microsoft.com/blog/microsoftintuneblog/intune%E2%80%99s-journey-to-faster-device-management/4574234"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "f758e443dbd2",
-   "title": "Microsoft expands automatic Windows 11 26H2 rollout to eligible unmanaged devices",
-   "summary": "Microsoft began gradually expanding automatic Windows 11 version 26H2 delivery on November 18, starting with eligible Windows 11 24H2 and 25H2 devices that are not managed by IT. This removes the need for those users to manually check for or initiate the update, although availability depends on Windows Update settings and the phased rollout.",
-   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
-   "published_date": "2026-11-18",
-   "company": "Microsoft",
-   "category": "feature update",
-   "topic": "windows-autopilot-intune",
-   "citations": [
-    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
    ],
    "briefing": "2026-11-28"
   },

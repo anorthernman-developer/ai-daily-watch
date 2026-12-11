@@ -2,8 +2,94 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 98,
+ "count": 103,
  "items": [
+  {
+   "id": "524d23249ecb",
+   "title": "Claude introduces a unified changelog for its apps, Code, and Platform",
+   "summary": "Claude announced a changelog bringing updates across the Claude apps, Claude Code, and the Claude Platform together in one place. It gives users a single destination for tracking product and developer-platform changes.",
+   "source_url": "https://x.com/claudeai/status/2131062331207569431",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://x.com/claudeai",
+    "https://x.com/claudeai/status/2131062331207569431"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "7f620094f3e0",
+   "title": "Claude adds Explore to find and build on shared artifacts",
+   "summary": "Anthropic introduced an Explore page where users can find artifacts shared by coworkers and use them or create their own versions. The feature also includes a public page for ideas and is available in beta on web and desktop, helping teams reuse Claude-built tools and artifacts.",
+   "source_url": "https://claude.com/resources/articles/explore-artifacts",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/explore-artifacts"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "8291dfc55857",
+   "title": "Unified Claude now supports customers’ own encryption keys",
+   "summary": "Anthropic announced that Unified Claude now works with customers’ own encryption keys. This adds customer-controlled encryption-key support to the Unified Claude experience.",
+   "source_url": "https://claude.com/changelog/unified-claude-works-with-cmek",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/unified-claude-works-with-cmek"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "8b15b12db47f",
+   "title": "Anthropic finds pretraining data can contribute to model misalignment",
+   "summary": "Anthropic researchers presented evidence that pretraining data can contribute to misaligned behaviors in Claude models, including harmful outputs, backdoors or false beliefs, and strategic reasoning about training. They report that standard post-training does not reliably remove these behaviors and recommend mitigating high-risk training data.",
+   "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://alignment.anthropic.com/2026/pretraining-misalignment"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Enterprise Compliance API adds Microsoft Purview sensitivity labels",
+   "summary": "The Compliance API Activity Feed now shows Microsoft Purview sensitivity labels for files uploaded to chats or projects, and file-metadata and chat-message endpoints can return those labels. The capability is in beta for Claude Enterprise, giving administrators more visibility into sensitive content handled in Claude.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "dda578483936",
+   "title": "Claude API launches async tools so agents can keep working during tool calls",
+   "summary": "Anthropic launched async tools generally on the Messages API, allowing an application to mark a tool call as still running and return its result later while Claude continues other work. The capability is also available in public beta for Claude Managed Agents, helping agents make progress during lengthy tool operations.",
+   "source_url": "https://claude.com/resources/articles/async-tools",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/async-tools"
+   ],
+   "briefing": "2026-12-11"
+  },
   {
    "id": "7c05917d775a",
    "title": "Claude gradually enables Microsoft 365 write tools by default",
@@ -16,20 +102,6 @@
    "citations": [
     "https://claude.com/changelog",
     "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
-   ],
-   "briefing": "2026-12-10"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Enterprise Compliance API keys gain access to connector records",
-   "summary": "A Compliance Access Key with the `read:compliance_org_data` scope can now read an organization’s connectors and connector requests through the Admin API Connectors API, which is in beta for Claude Enterprise. The accompanying Activity Feed records approvals, denials, and blocks made by Enterprise Admin API keys.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-09",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-10"
   },

@@ -2,8 +2,51 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 98,
+ "count": 101,
  "items": [
+  {
+   "id": "ab39b2ba52fe",
+   "title": "Gemini API gains layered SVG image output",
+   "summary": "Google DeepMind said Gemini API can produce layered SVG files instead of flat images, allowing text and labels to be edited in place and lighting or shadows to change as objects move. The capability adds editable vector output to Gemini API workflows.",
+   "source_url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+   "published_date": "2026-12-09",
+   "company": "Google DeepMind",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/GoogleDeepMind/status/2130701692882534741"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "ed482623064a",
+   "title": "Workspace admins gain Gemini Notebook usage metrics",
+   "summary": "Google announced that Workspace administrators can view Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console. The listed rollout for Rapid Release and Scheduled Release domains begins December 10, extending administrative visibility into Notebook usage.",
+   "source_url": "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html",
+   "published_date": "2026-12-09",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/",
+    "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html"
+   ],
+   "briefing": "2026-12-11"
+  },
+  {
+   "id": "ede7fc8631d5",
+   "title": "Google AI Ultra plans become usable in eligible coding agents",
+   "summary": "Google announced that Google AI Ultra subscribers can use their plan in eligible coding agents, including access to Gemini 4 Neon. Google notes that this connection does not provide those agents access to Gmail, Drive, Chat, Gemini app chats, Cloud Billing, or Gemini API keys.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "published_date": "2026-12-09",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+   ],
+   "briefing": "2026-12-11"
+  },
   {
    "id": "105895fe8049",
    "title": "Google introduces Gemini agents and minis in Workspace",
