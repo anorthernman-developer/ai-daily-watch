@@ -2,8 +2,65 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 161,
+ "count": 165,
  "items": [
+  {
+   "id": "1e0058fde12f",
+   "title": "GitHub Desktop 4.0 adds Copilot-assisted and per-account commits",
+   "summary": "GitHub Desktop 4.0 adds account-aware commit authorship and Copilot-assisted commits that group changes into focused commits. Repositories use the commit identity assigned to their account, helping developers manage multiple accounts and prepare commits.",
+   "source_url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+   "published_date": "2026-12-10",
+   "company": "GitHub",
+   "category": "product launch",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "230d65e54f63",
+   "title": "Image generation in GitHub Copilot reaches general availability",
+   "summary": "GitHub announced general availability for image generation in Copilot. The capability is billed separately from the session model and counts toward AI credits.",
+   "source_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
+   "published_date": "2026-12-10",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "502e80a538e4",
+   "title": "GitHub updates the issue statuses and repository boards preview",
+   "summary": "GitHub published an improvements update for the public preview of issue statuses and repository boards. The listing identifies the update but does not enumerate the individual changes.",
+   "source_url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+   "published_date": "2026-12-10",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://releasebot.io/updates/github",
+    "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "559affab3ac8",
+   "title": "Programmatic tool calling enters preview in GitHub Copilot",
+   "summary": "GitHub made opt-in programmatic tool calling available in public preview for Copilot CLI, the GitHub Copilot app, and the Copilot SDK. It is off by default and available across Copilot plans, giving developers an optional way to use programmatic tool interactions.",
+   "source_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+   "published_date": "2026-12-10",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot"
+   ],
+   "briefing": "2026-12-12"
+  },
   {
    "id": "4bc9ddc7a254",
    "title": "Microsoft outlines serving open models with vLLM, .NET, and Aspire",

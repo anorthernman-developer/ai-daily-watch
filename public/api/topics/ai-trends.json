@@ -2,8 +2,38 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 173,
+ "count": 175,
  "items": [
+  {
+   "id": "63f70c8cec8d",
+   "title": "Instinct rolls out its own app ahead of WhatsApp agent removal",
+   "summary": "AI agent provider Instinct rolled out its own app ahead of the removal of third-party agents from WhatsApp. The launch gives users an alternate route to the service as platform restrictions threaten its existing messaging-based distribution.",
+   "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "published_date": "2026-12-10",
+   "company": "Instinct",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/category/artificial-intelligence/",
+    "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "ede7fc8631d5",
+   "title": "Google opens Gemini access in third-party coding-agent tools",
+   "summary": "Google opened a 30-day trial allowing eligible Google AI Ultra subscribers to use Gemini 4-series and 3.5 Flash-Lite models through seven third-party coding-agent tools, including OpenCode and OpenClaw. The move extends access to Google models beyond its own development environment and into external agent workflows.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "published_date": "2026-12-10",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "ai-trends",
+   "citations": [
+    "https://decohack.com/ai-daily/",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+   ],
+   "briefing": "2026-12-12"
+  },
   {
    "id": "138f7112fb63",
    "title": "IBM and AWS form group to help enterprises scale governed AI agents",

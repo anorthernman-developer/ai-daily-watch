@@ -2,8 +2,36 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 41,
+ "count": 43,
  "items": [
+  {
+   "id": "7087e5aa398f",
+   "title": "Windows 11 version 26H1 receives an out-of-band IIS security fix",
+   "summary": "Microsoft released out-of-band security update KB5143578 for all editions of Windows 11 version 26H1. The update addresses CVE-2026-105519, an IIS vulnerability that could let an unauthenticated attacker bypass certain application access restrictions.",
+   "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
+   "published_date": "2026-12-10",
+   "company": "Microsoft",
+   "category": "security",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "a3918fd026ad",
+   "title": "Windows 11 KB5143579 fixes an IIS security vulnerability",
+   "summary": "Microsoft released out-of-band security update KB5143579 for Windows 11 versions 26H2 and 25H2, and for Enterprise and Education editions of 24H2. It addresses CVE-2026-105519, an IIS vulnerability that could let an unauthenticated attacker bypass certain application access restrictions.",
+   "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
+   "published_date": "2026-12-10",
+   "company": "Microsoft",
+   "category": "security",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update"
+   ],
+   "briefing": "2026-12-12"
+  },
   {
    "id": "f758e443dbd2",
    "title": "Microsoft confirms Bluetooth Hands-Free Profile issue after Windows 11 December update",

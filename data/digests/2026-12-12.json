@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T07:09:43+00:00",
+ "count": 27,
+ "items": [
+  {
+   "title": "Microsoft makes the nonprofit Copilot Business SKU available",
+   "summary": "A licensing-changes listing dated December 10 marks the nonprofit Microsoft 365 Copilot Business SKU as now available and links to Microsoft’s December partner-announcements page. This indicates a new Copilot Business offer for nonprofit customers; the listing excerpt does not provide further pricing or eligibility details.",
+   "source_url": "https://www.sentsai.com/licensing-changes",
+   "published_date": "2026-12-10",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "citations": [
+    "https://www.sentsai.com/licensing-changes"
+   ],
+   "topic": "copilot-m365",
+   "event_date": "2026-12-11",
+   "id": "0d9a95568d7d"
+  },
+  {
+   "title": "Microsoft previews MAI Code 2.1 for Foundry and GitHub Copilot",
+   "summary": "Microsoft said MAI Code 2.1 ranked sixth on the Artificial Analysis Coding Index, matching GPT-6.2 Astra at one-tenth the cost per task. The post says Microsoft is bringing the model to developers through GitHub Copilot and Microsoft Foundry soon, signaling a forthcoming model option rather than current general availability.",
+   "source_url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+   "published_date": "2026-12-10",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "citations": [
+    "https://x.com/MicrosoftAI/status/2131059553689280603"
+   ],
+   "topic": "azure-foundry",
+   "event_date": "2026-12-11",
+   "id": "e6c5cd4e27d8"
+  },
+  {
+   "title": "Windows 11 version 26H1 receives an out-of-band IIS security fix",
+   "summary": "Microsoft released out-of-band security update KB5143578 for all editions of Windows 11 version 26H1. The update addresses CVE-2026-105519, an IIS vulnerability that could let an unauthenticated attacker bypass certain application access restrictions.",
+   "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
+   "published_date": "2026-12-10",
+   "company": "Microsoft",
+   "category": "security",
+   "citations": [
+    "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update"
+   ],
+   "topic": "windows-autopilot-intune",
+   "event_date": "2026-12-11",
+   "id": "7087e5aa398f"
+  },
+  {
+   "title": "Windows 11 KB5143579 fixes an IIS security vulnerability",
+   "summary": "Microsoft released out-of-band security update KB5143579 for Windows 11 versions 26H2 and 25H2, and for Enterprise and Education editions of 24H2. It addresses CVE-2026-105519, an IIS vulnerability that could let an unauthenticated attacker bypass certain application access restrictions.",
+   "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
+   "published_date": "2026-12-10",
+   "company": "Microsoft",
+   "category": "security",
+   "citations": [
+    "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update"
+   ],
+   "topic": "windows-autopilot-intune",
+   "event_date": "2026-12-11",
+   "id": "a3918fd026ad"
+  },
+  {
+   "title": "GitHub Desktop 4.0 adds Copilot-assisted and per-account commits",
+   "summary": "GitHub Desktop 4.0 adds account-aware commit authorship and Copilot-assisted commits that group changes into focused commits. Repositories use the commit identity assigned to their account, helping developers manage multiple accounts and prepare commits.",
+   "source_url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+   "published_date": "2026-12-10",
+   "company": "GitHub",
+   "category": "product launch",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-11",
+   "id": "1e0058fde12f"
+  },
+  {
+   "title": "Image generation in GitHub Copilot reaches general availability",
+   "summary": "GitHub announced general availability for image generation in Copilot. The capability is billed separately from the session model and counts toward AI credits.",
+   "source_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
+   "published_date": "2026-12-10",
+   "company": "GitHub",
+   "category": "feature update",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-11",
+   "id": "230d65e54f63"
+  },
+  {
+   "title": "GitHub updates the issue statuses and repository boards preview",
+   "summary": "GitHub published an improvements update for the public preview of issue statuses and repository boards. The listing identifies the update but does not enumerate the individual changes.",
+   "source_url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+   "published_date": "2026-12-10",
+   "company": "GitHub",
+   "category": "feature update",
+   "citations": [
+    "https://releasebot.io/updates/github",
+    "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-11",
+   "id": "502e80a538e4"
+  },
+  {
+   "title": "Programmatic tool calling enters preview in GitHub Copilot",
+   "summary": "GitHub made opt-in programmatic tool calling available in public preview for Copilot CLI, the GitHub Copilot app, and the Copilot SDK. It is off by default and available across Copilot plans, giving developers an optional way to use programmatic tool interactions.",
+   "source_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+   "published_date": "2026-12-10",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-11",
+   "id": "559affab3ac8"
+  },
+  {
+   "title": "Claude Enterprise project tags become manageable through the Admin API",
+   "summary": "Anthropic opened beta Admin API support for managing Claude Enterprise project tags from customers’ own systems. Organizations can list tag keys, add allowed values, and set tags on projects, helping connect usage and cost reporting to their existing internal codes.",
+   "source_url": "https://claude.com/changelog/project-tags-admin-api-beta",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://platform.claude.com/docs/en/release-notes/feed.xml",
+    "https://claude.com/changelog/project-tags-admin-api-beta"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-11",
+   "id": "3e37ab277efe"
+  },
+  {
+   "title": "Claude Code 2.1.345 adds workflow resumption after failures or stops",
+   "summary": "Claude Code 2.1.345 adds a way to resume workflows that failed or were stopped from the /workflows interface, without rerunning agents that already finished. The release also includes interface and reliability fixes, improving recovery from interrupted multi-step work.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog",
+    "https://code.claude.com/docs/en/changelog/rss.xml",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-11",
+   "id": "3f1000d169e2"
+  },
+  {
+   "title": "Claude Duet leaves research preview and opens to eligible subscribers",
+   "summary": "Claude Duet, Anthropic’s proactive agent for connected tools such as email and calendars, left research preview and began broader availability with no waitlist for eligible plans. The rollout extends the standalone experience to users across supported regions and platforms.",
+   "source_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "product launch",
+   "citations": [
+    "https://claude.com/changelog/claude-duet-out-of-research-preview",
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-11",
+   "id": "6c180932356a"
+  },
+  {
+   "title": "Claude Platform documents Message Batch tracing and a way to disable spans",
+   "summary": "Claude Platform release notes explain that processing a Message Batch emits OpenTelemetry spans for its individual Messages API requests, potentially producing many spans for a large batch. With Full content, spans can contain prompts and replies; customers can disable the batch spans using a traceparent header with the sampled flag off.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/feed.xml",
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-11",
+   "id": "db8bf548d798"
+  },
+  {
+   "title": "Anthropic publishes findings from nearly half a million interviews about AI",
+   "summary": "The Anthropic Institute published findings from interviews with 490,074 Claude users in 180 countries and made 187,098 interviews public with participants’ permission. The qualitative study reports differing priorities by country income, with safety more often requested in higher-income countries and affordability and access more salient in lower-income countries.",
+   "source_url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "research",
+   "citations": [
+    "https://institute.anthropic.com/your-thoughts-on-ai/analysis"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-11",
+   "id": "f080295ac6ac"
+  },
+  {
+   "title": "Claude artifact invites can be accepted with an existing account",
+   "summary": "Claude users can now accept an artifact invitation while signed in to an existing Claude account, even when the invitation was sent to a different email address. This removes the previous need to create or use an account matching the invite address, subject to existing company-domain restrictions.",
+   "source_url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://claude.com/changelog/accept-artifact-invites-existing-account"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-11",
+   "id": "f2fa2a9e1c86"
+  },
+  {
+   "title": "Anthropic raises its automated AI research risk assessment to uncertain",
+   "summary": "Anthropic updated its August Risk Report using evidence from newer internal models. It now assesses catastrophic risk from misalignment as low but increased, and risk from automated AI research and development as uncertain rather than low.",
+   "source_url": "https://www.anthropic.com/news/risk-report-updates",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "citations": [
+    "https://www.anthropic.com/news/risk-report-updates",
+    "https://x.com/AnthropicAI/status/2131186019987063040"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-11",
+   "id": "27d1cb96a513"
+  },
+  {
+   "title": "OpenAI shares resources for human rights defenders",
+   "summary": "OpenAI published resources for human rights defenders who use its AI tools. The material addresses practical considerations for using OpenAI products in sensitive human-rights work.",
+   "source_url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/honoring-human-rights-defenders"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-11",
+   "id": "26704865ba4f"
+  },
+  {
+   "title": "OpenAI commits up to $100 million in loans for San Francisco housing",
+   "summary": "OpenAI said it is committing up to $100 million in loans to the Housing Accelerator Fund. The commitment is a substantial company investment in San Francisco housing.",
+   "source_url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "other",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/investing-in-san-francisco-housing"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-11",
+   "id": "6038bf24f14a"
+  },
+  {
+   "title": "OpenAI publishes additional privacy information for Australian users",
+   "summary": "OpenAI published additional privacy information for users in Australia. This adds region-specific privacy disclosures relevant to how the company communicates its practices to users.",
+   "source_url": "https://openai.com/policies/au-privacy-information",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/policies/au-privacy-information"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-11",
+   "id": "869e6acd58c4"
+  },
+  {
+   "title": "ChatGPT web and Codex Web experience elevated errors",
+   "summary": "OpenAI reported elevated errors affecting ChatGPT web features and Codex Web, including conversations, Dots, Projects, GPTs, Pages, Space, Sites, the Admin Console, and file downloads. The incident was resolved later that day, with error rates returning to normal.",
+   "source_url": "https://status.openai.com/incidents/c2mx5gsw",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "other",
+   "citations": [
+    "https://status.openai.com/incidents/c2mx5gsw"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-11",
+   "id": "940968127601"
+  },
+  {
+   "title": "ChatGPT Images adds ordering for custom-designed merchandise",
+   "summary": "OpenAI added an option to order custom gifts featuring designs created with ChatGPT Images. The U.S.-only rollout lets users select a product and check out through its printing and shipping partner, Fourthwall.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "feature update",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-11",
+   "id": "cb6abc3bd12f"
+  },
+  {
+   "title": "OpenAI demonstrates faster protein mapping with GPT-6.2 Astra",
+   "summary": "OpenAI reported that GPT-6.2 Astra wrote software to turn raw cryo-electron microscopy images into a 3D protein map in hours, a process that can take weeks. The company also introduced CryoAnalysisBench, a 100-task benchmark developed with Ligo Biosciences to evaluate AI-assisted molecular-structure analysis.",
+   "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "research",
+   "citations": [
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+    "https://x.com/OpenAI/status/2131129311134650805"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-11",
+   "id": "fbc0e010d416"
+  },
+  {
+   "title": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "OpenAI published a customer story reporting that Mozilla used GPT-6 Cyber to find 146 Firefox bugs. The case highlights a concrete use of OpenAI’s cybersecurity model in defensive software testing.",
+   "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "research",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-11",
+   "id": "e9e709dd7903"
+  },
+  {
+   "title": "Gemini in Chrome gains automatic skills and easier creation",
+   "summary": "Google announced three updates to Skills in Gemini for Chrome: automatic selection of saved skills, reference-file attachments, and conversational skill creation. The changes are intended to make skills easier to use and build in Chrome.",
+   "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update",
+   "published_date": "2026-12-10",
+   "company": "Google",
+   "category": "feature update",
+   "citations": [
+    "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update",
+    "https://casrai.org/news/gemini-chrome-skills-automatic-selection-reference-files-2026"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-11",
+   "id": "02884867079c"
+  },
+  {
+   "title": "Gemini app adds plugins bundling connected apps and skills",
+   "summary": "Google began rolling out plugins in the Gemini app, bundling Connected Apps and skills into topical collections that users can install and invoke in conversations. The release gives users a more discoverable way to combine app connections and reusable skills.",
+   "source_url": "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+   "published_date": "2026-12-10",
+   "company": "Google",
+   "category": "feature update",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+    "https://workspaceupdates.googleblog.com/2026/12"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-11",
+   "id": "8549560e8f84"
+  },
+  {
+   "title": "Gemini adds connected apps for work and everyday tasks",
+   "summary": "Google added new connected apps in Gemini, including tools for calendars and to-do lists, meeting recaps, domain availability, storefront insights, and home searches. The integrations let users hand off more everyday work from Gemini, with health-app connections announced as forthcoming.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+   "published_date": "2026-12-10",
+   "company": "Google",
+   "category": "feature update",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-11",
+   "id": "e734ce7f6997"
+  },
+  {
+   "title": "Instinct rolls out its own app ahead of WhatsApp agent removal",
+   "summary": "AI agent provider Instinct rolled out its own app ahead of the removal of third-party agents from WhatsApp. The launch gives users an alternate route to the service as platform restrictions threaten its existing messaging-based distribution.",
+   "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "published_date": "2026-12-10",
+   "company": "Instinct",
+   "category": "product launch",
+   "citations": [
+    "https://techcrunch.com/category/artificial-intelligence/",
+    "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-11",
+   "id": "63f70c8cec8d"
+  },
+  {
+   "title": "Google opens Gemini access in third-party coding-agent tools",
+   "summary": "Google opened a 30-day trial allowing eligible Google AI Ultra subscribers to use Gemini 4-series and 3.5 Flash-Lite models through seven third-party coding-agent tools, including OpenCode and OpenClaw. The move extends access to Google models beyond its own development environment and into external agent workflows.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "published_date": "2026-12-10",
+   "company": "Google",
+   "category": "feature update",
+   "citations": [
+    "https://decohack.com/ai-daily/",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-11",
+   "id": "ede7fc8631d5"
+  }
+ ]
+}

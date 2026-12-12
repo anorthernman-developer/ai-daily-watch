@@ -2,8 +2,52 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 101,
+ "count": 103,
  "items": [
+  {
+   "id": "02884867079c",
+   "title": "Gemini in Chrome gains automatic skills and easier creation",
+   "summary": "Google announced three updates to Skills in Gemini for Chrome: automatic selection of saved skills, reference-file attachments, and conversational skill creation. The changes are intended to make skills easier to use and build in Chrome.",
+   "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update",
+   "published_date": "2026-12-10",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update",
+    "https://casrai.org/news/gemini-chrome-skills-automatic-selection-reference-files-2026"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "8549560e8f84",
+   "title": "Gemini app adds plugins bundling connected apps and skills",
+   "summary": "Google began rolling out plugins in the Gemini app, bundling Connected Apps and skills into topical collections that users can install and invoke in conversations. The release gives users a more discoverable way to combine app connections and reusable skills.",
+   "source_url": "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+   "published_date": "2026-12-10",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+    "https://workspaceupdates.googleblog.com/2026/12"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "e734ce7f6997",
+   "title": "Gemini adds connected apps for work and everyday tasks",
+   "summary": "Google added new connected apps in Gemini, including tools for calendars and to-do lists, meeting recaps, domain availability, storefront insights, and home searches. The integrations let users hand off more everyday work from Gemini, with health-app connections announced as forthcoming.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+   "published_date": "2026-12-10",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+   ],
+   "briefing": "2026-12-12"
+  },
   {
    "id": "ab39b2ba52fe",
    "title": "Gemini API gains layered SVG image output",
@@ -30,20 +74,6 @@
    "citations": [
     "https://workspaceupdates.googleblog.com/",
     "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html"
-   ],
-   "briefing": "2026-12-11"
-  },
-  {
-   "id": "ede7fc8631d5",
-   "title": "Google AI Ultra plans become usable in eligible coding agents",
-   "summary": "Google announced that Google AI Ultra subscribers can use their plan in eligible coding agents, including access to Gemini 4 Neon. Google notes that this connection does not provide those agents access to Gmail, Drive, Chat, Gemini app chats, Cloud Billing, or Gemini API keys.",
-   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "published_date": "2026-12-09",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
    ],
    "briefing": "2026-12-11"
   },

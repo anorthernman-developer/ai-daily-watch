@@ -2,8 +2,22 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 51,
+ "count": 52,
  "items": [
+  {
+   "id": "0d9a95568d7d",
+   "title": "Microsoft makes the nonprofit Copilot Business SKU available",
+   "summary": "A licensing-changes listing dated December 10 marks the nonprofit Microsoft 365 Copilot Business SKU as now available and links to Microsoft’s December partner-announcements page. This indicates a new Copilot Business offer for nonprofit customers; the listing excerpt does not provide further pricing or eligibility details.",
+   "source_url": "https://www.sentsai.com/licensing-changes",
+   "published_date": "2026-12-10",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://www.sentsai.com/licensing-changes"
+   ],
+   "briefing": "2026-12-12"
+  },
   {
    "id": "878068ba37ef",
    "title": "Copilot Studio adds MCP apps, msagent CLI, and agent capabilities",

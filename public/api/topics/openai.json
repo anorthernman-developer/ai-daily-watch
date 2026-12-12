@@ -2,8 +2,111 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 90,
+ "count": 96,
  "items": [
+  {
+   "id": "e9e709dd7903",
+   "title": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "OpenAI published a customer story reporting that Mozilla used GPT-6 Cyber to find 146 Firefox bugs. The case highlights a concrete use of OpenAI’s cybersecurity model in defensive software testing.",
+   "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "26704865ba4f",
+   "title": "OpenAI shares resources for human rights defenders",
+   "summary": "OpenAI published resources for human rights defenders who use its AI tools. The material addresses practical considerations for using OpenAI products in sensitive human-rights work.",
+   "source_url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/honoring-human-rights-defenders"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "6038bf24f14a",
+   "title": "OpenAI commits up to $100 million in loans for San Francisco housing",
+   "summary": "OpenAI said it is committing up to $100 million in loans to the Housing Accelerator Fund. The commitment is a substantial company investment in San Francisco housing.",
+   "source_url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/investing-in-san-francisco-housing"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "869e6acd58c4",
+   "title": "OpenAI publishes additional privacy information for Australian users",
+   "summary": "OpenAI published additional privacy information for users in Australia. This adds region-specific privacy disclosures relevant to how the company communicates its practices to users.",
+   "source_url": "https://openai.com/policies/au-privacy-information",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/policies/au-privacy-information"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "940968127601",
+   "title": "ChatGPT web and Codex Web experience elevated errors",
+   "summary": "OpenAI reported elevated errors affecting ChatGPT web features and Codex Web, including conversations, Dots, Projects, GPTs, Pages, Space, Sites, the Admin Console, and file downloads. The incident was resolved later that day, with error rates returning to normal.",
+   "source_url": "https://status.openai.com/incidents/c2mx5gsw",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://status.openai.com/incidents/c2mx5gsw"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT Images adds ordering for custom-designed merchandise",
+   "summary": "OpenAI added an option to order custom gifts featuring designs created with ChatGPT Images. The U.S.-only rollout lets users select a product and check out through its printing and shipping partner, Fourthwall.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "fbc0e010d416",
+   "title": "OpenAI demonstrates faster protein mapping with GPT-6.2 Astra",
+   "summary": "OpenAI reported that GPT-6.2 Astra wrote software to turn raw cryo-electron microscopy images into a 3D protein map in hours, a process that can take weeks. The company also introduced CryoAnalysisBench, a 100-task benchmark developed with Ligo Biosciences to evaluate AI-assisted molecular-structure analysis.",
+   "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+   "published_date": "2026-12-10",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+    "https://x.com/OpenAI/status/2131129311134650805"
+   ],
+   "briefing": "2026-12-12"
+  },
   {
    "id": "13041ef58aaf",
    "title": "OpenAI and Mazda explore AI-assisted automotive design with Astra in Codex",
@@ -32,20 +135,6 @@
    "citations": [
     "https://openai.com/index/violence-interventions-in-chatgpt/",
     "https://www.unite.ai/openai-begins-rolling-out-violence-risk-interventions-in-chatgpt"
-   ],
-   "briefing": "2026-12-11"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT Health adds lab-result connections and healthcare appointment discovery",
-   "summary": "ChatGPT Health now lets users connect lab results and find healthcare appointments in ChatGPT. The update extends the health feature into lab-result tracking and appointment discovery, and OpenAI says it is rolling out to Free, Go, Plus, and Pro users in the United States.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-12-09",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-12-11"
   },

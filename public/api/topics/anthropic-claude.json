@@ -2,8 +2,113 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 103,
+ "count": 109,
  "items": [
+  {
+   "id": "27d1cb96a513",
+   "title": "Anthropic raises its automated AI research risk assessment to uncertain",
+   "summary": "Anthropic updated its August Risk Report using evidence from newer internal models. It now assesses catastrophic risk from misalignment as low but increased, and risk from automated AI research and development as uncertain rather than low.",
+   "source_url": "https://www.anthropic.com/news/risk-report-updates",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/news/risk-report-updates",
+    "https://x.com/AnthropicAI/status/2131186019987063040"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "3e37ab277efe",
+   "title": "Claude Enterprise project tags become manageable through the Admin API",
+   "summary": "Anthropic opened beta Admin API support for managing Claude Enterprise project tags from customers’ own systems. Organizations can list tag keys, add allowed values, and set tags on projects, helping connect usage and cost reporting to their existing internal codes.",
+   "source_url": "https://claude.com/changelog/project-tags-admin-api-beta",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://platform.claude.com/docs/en/release-notes/feed.xml",
+    "https://claude.com/changelog/project-tags-admin-api-beta"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "3f1000d169e2",
+   "title": "Claude Code 2.1.345 adds workflow resumption after failures or stops",
+   "summary": "Claude Code 2.1.345 adds a way to resume workflows that failed or were stopped from the /workflows interface, without rerunning agents that already finished. The release also includes interface and reliability fixes, improving recovery from interrupted multi-step work.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://code.claude.com/docs/en/changelog",
+    "https://code.claude.com/docs/en/changelog/rss.xml",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "6c180932356a",
+   "title": "Claude Duet leaves research preview and opens to eligible subscribers",
+   "summary": "Claude Duet, Anthropic’s proactive agent for connected tools such as email and calendars, left research preview and began broader availability with no waitlist for eligible plans. The rollout extends the standalone experience to users across supported regions and platforms.",
+   "source_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "product launch",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/claude-duet-out-of-research-preview",
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Platform documents Message Batch tracing and a way to disable spans",
+   "summary": "Claude Platform release notes explain that processing a Message Batch emits OpenTelemetry spans for its individual Messages API requests, potentially producing many spans for a large batch. With Full content, spans can contain prompts and replies; customers can disable the batch spans using a traceparent header with the sampled flag off.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/feed.xml",
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "f080295ac6ac",
+   "title": "Anthropic publishes findings from nearly half a million interviews about AI",
+   "summary": "The Anthropic Institute published findings from interviews with 490,074 Claude users in 180 countries and made 187,098 interviews public with participants’ permission. The qualitative study reports differing priorities by country income, with safety more often requested in higher-income countries and affordability and access more salient in lower-income countries.",
+   "source_url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://institute.anthropic.com/your-thoughts-on-ai/analysis"
+   ],
+   "briefing": "2026-12-12"
+  },
+  {
+   "id": "f2fa2a9e1c86",
+   "title": "Claude artifact invites can be accepted with an existing account",
+   "summary": "Claude users can now accept an artifact invitation while signed in to an existing Claude account, even when the invitation was sent to a different email address. This removes the previous need to create or use an account matching the invite address, subject to existing company-domain restrictions.",
+   "source_url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+   "published_date": "2026-12-10",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/accept-artifact-invites-existing-account"
+   ],
+   "briefing": "2026-12-12"
+  },
   {
    "id": "524d23249ecb",
    "title": "Claude introduces a unified changelog for its apps, Code, and Platform",
@@ -59,20 +164,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://alignment.anthropic.com/2026/pretraining-misalignment"
-   ],
-   "briefing": "2026-12-11"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Enterprise Compliance API adds Microsoft Purview sensitivity labels",
-   "summary": "The Compliance API Activity Feed now shows Microsoft Purview sensitivity labels for files uploaded to chats or projects, and file-metadata and chat-message endpoints can return those labels. The capability is in beta for Claude Enterprise, giving administrators more visibility into sensitive content handled in Claude.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-09",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-11"
   },

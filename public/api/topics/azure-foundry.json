@@ -2,8 +2,22 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 35,
+ "count": 36,
  "items": [
+  {
+   "id": "e6c5cd4e27d8",
+   "title": "Microsoft previews MAI Code 2.1 for Foundry and GitHub Copilot",
+   "summary": "Microsoft said MAI Code 2.1 ranked sixth on the Artificial Analysis Coding Index, matching GPT-6.2 Astra at one-tenth the cost per task. The post says Microsoft is bringing the model to developers through GitHub Copilot and Microsoft Foundry soon, signaling a forthcoming model option rather than current general availability.",
+   "source_url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+   "published_date": "2026-12-10",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://x.com/MicrosoftAI/status/2131059553689280603"
+   ],
+   "briefing": "2026-12-12"
+  },
   {
    "id": "68a08ff47274",
    "title": "Azure Durable Task integration announced for the Vercel AI SDK",
