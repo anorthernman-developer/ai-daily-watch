@@ -1,7 +1,267 @@
 {
- "updated": "2026-12-12T07:09:43+00:00",
+ "updated": "2026-12-13T07:17:41+00:00",
  "count": 100,
  "items": [
+  {
+   "id": "95074ae4004b",
+   "title": "Microsoft explains how Copilot connectors bring on-premises knowledge into Copilot",
+   "summary": "Microsoft's Copilot Blog explains how Copilot connectors can bring on-premises knowledge into Microsoft Copilot without migrating source files. The approach indexes the text and metadata needed for search together with each item's permissions, extending Copilot's reach into systems that remain behind an organization's firewall.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into-microsoft-copilot/4579444",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into-microsoft-copilot/4579444"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "1ab5c6530c06",
+   "title": "Azure Document Intelligence and Content Understanding unify in Foundry",
+   "summary": "Microsoft announced a unified Microsoft Foundry product experience for Azure Document Intelligence and Azure Content Understanding, including a searchable catalog of more than 80 prebuilt analyzers. The post also describes a preview CLI and Advanced Contextualization, expanding document extraction and understanding options for agent and application workflows.",
+   "source_url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+    "https://aiagentnews.io/stories/microsoft-merges-azure-document-intelligence-and-content-understanding-into-one.md",
+    "https://dalao.ai/news/UWbkNcQ3TY"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "781dced674fb",
+   "title": "Microsoft introduces a new collection of Windows wallpapers",
+   "summary": "Microsoft announced a new collection of Windows wallpapers. The release adds a new personalization collection for Windows users.",
+   "source_url": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/feed/",
+    "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "e45fb6aa061f",
+   "title": "Windows 11 out-of-band update fixes Bluetooth hands-free calling",
+   "summary": "Microsoft released the out-of-band cumulative update KB5143899 for Windows 11 versions 24H2, 25H2, and 26H2. It fixes an issue introduced by the December 8 security update that could prevent some devices from making or receiving Bluetooth hands-free calls, including through Phone Link.",
+   "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "5f0550952013",
+   "title": "GitHub corrects Copilot usage reporting counts",
+   "summary": "GitHub corrected Copilot usage reporting so code review activity is no longer counted as cloud-agent activity, and each code review counts once as a session. The corrected counts apply to reports from December 10 onward; GitHub says billing and actual usage are unchanged.",
+   "source_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+   "published_date": "2026-12-11",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "6aa717d3a13a",
+   "title": "GPT-6.3 Astra arrives in GitHub Copilot",
+   "summary": "GitHub announced GPT-6.3 Astra as a release for GitHub Copilot, making the model available to Copilot users. This adds another model option for developers using Copilot.",
+   "source_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+   "published_date": "2026-12-11",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+    "https://www.changes.watch/channels/open-source"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "53ea7966c36b",
+   "title": "Claude Code 2.1.346 adds sandbox repository access and plugin-removal warnings",
+   "summary": "Claude Code 2.1.346 adds a macOS sandbox option that lets sandboxed commands clone or create Git repositories inside a project. It also warns users when uninstalling a plugin if its saved options or secrets may not have been removed, improving control and visibility around local development workflows.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "579c3cf54486",
+   "title": "Anthropic retires Dispatch in Claude Cowork",
+   "summary": "Anthropic retired Dispatch in Claude Cowork. Users can still export Dispatch memory, chats, and task lists from Claude Desktop for a limited time, with some plans also able to copy the data into a private project.",
+   "source_url": "https://claude.com/changelog/dispatch-is-now-retired",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/dispatch-is-now-retired"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "a4a10b6b7151",
+   "title": "Claude status-page uptime now reflects successful requests",
+   "summary": "Anthropic changed how the Claude status page calculates uptime: it now measures successful requests in five-minute windows rather than relying on posted incidents. The rate is reported separately for Claude API model classes, claude.ai, and Claude Code, with server errors counted as failures and client errors excluded.",
+   "source_url": "https://claude.com/changelog/status-page-uptime-from-requests",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/status-page-uptime-from-requests"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Platform Compliance API adds deletion for new projects",
+   "summary": "The Claude Platform release notes say the Compliance API can now delete projects in the new projects experience and their files. This adds project-lifecycle management through the API for organizations using the new projects experience.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "622c21d527f9",
+   "title": "OpenAI introduces GPT-6.3 Astra",
+   "summary": "OpenAI introduced GPT-6.3 Astra as a new flagship model and began rolling it out in ChatGPT, Codex, and the API. The release highlights coding, visual-design, and analysis improvements, direct audio and video understanding, and extended work on a single request; ChatGPT Plus, Pro, and Business users receive three times the GPT-6.2 Astra usage.",
+   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "model release",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://developers.openai.com/codex/whats-new/gpt-63-astra",
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "8452712ab3f1",
+   "title": "OpenAI publishes the GPT-6.3 Astra System Card",
+   "summary": "OpenAI published the GPT-6.3 Astra System Card on December 11. The publication provides a distinct safety-document release accompanying the model launch.",
+   "source_url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news",
+    "https://deploymentsafety.openai.com/gpt-6-3-astra"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "b18e8171c05c",
+   "title": "Codex CLI 0.177.1 is released",
+   "summary": "OpenAI listed Codex CLI version 0.177.1 as a release dated December 11. The available changelog entry identifies the version but does not describe the patch contents.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog",
+    "https://github.com/openai/codex/releases/tag/rust-v0.177.1"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "e51e248862a3",
+   "title": "Codex CLI 0.177.0 adds plugin search in Cloud",
+   "summary": "Codex CLI 0.177.0 added the ability to search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. This connects plugin discovery and selection to the Codex Cloud workflow.",
+   "source_url": "https://learn.chatgpt.com/docs/changelog",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "34019ad79910",
+   "title": "Google DeepMind presents models for easing power-grid congestion",
+   "summary": "Google DeepMind presented CANOS-PST and CANOS-Switch, research models intended to help uncover untapped capacity for relieving power-grid congestion. The post describes the models as controlling phase-shifting transformers and switches separately and notes that further work is needed before deployment in live grid operations.",
+   "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published_date": "2026-12-11",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "80a567fdb16f",
+   "title": "Google announces a Gemini 4 prompt-cache write fee",
+   "summary": "Google announced that, starting January 12, 2027, cache writes for all Gemini 4 models will cost 1.25 times the base input rate for the applicable service tier. The change is a forthcoming pricing update for Gemini API prompt caching.",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "published_date": "2026-12-11",
+   "company": "Google",
+   "category": "pricing/licensing",
+   "topic": "google-gemini",
+   "citations": [
+    "https://ai.google.dev/gemini-api/docs/changelog"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "09c7e9848bc8",
+   "title": "OpenAI releases GPT-6.3 Astra flagship model",
+   "summary": "OpenAI released GPT-6.3 Astra, a new flagship model that the company says outperforms other leading models on most benchmarks at lower cost. The release also triples usage limits for Plus, Pro, and Business subscribers compared with GPT-6.2 Astra, making it a significant capability and product update.",
+   "source_url": "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "347d71f1c41d",
+   "title": "Hugging Face launches hf-s3ream for large-scale S3 transfers",
+   "summary": "Hugging Face introduced hf-s3ream, a tool for copying data directly from Amazon S3 into Hugging Face Storage Buckets, with the transfer running on HF Jobs. It offers a cloud-based route for moving large datasets into the platform and supports scripted and agent-driven workflows.",
+   "source_url": "https://huggingface.co/blog/hf-s3ream",
+   "published_date": "2026-12-11",
+   "company": "Hugging Face",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://huggingface.co/blog/hf-s3ream"
+   ],
+   "briefing": "2026-12-13"
+  },
   {
    "id": "27d1cb96a513",
    "title": "Anthropic raises its automated AI research risk assessment to uncertain",
@@ -189,21 +449,6 @@
    "citations": [
     "https://claude.com/changelog/claude-duet-out-of-research-preview",
     "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
-   ],
-   "briefing": "2026-12-12"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Platform documents Message Batch tracing and a way to disable spans",
-   "summary": "Claude Platform release notes explain that processing a Message Batch emits OpenTelemetry spans for its individual Messages API requests, potentially producing many spans for a large batch. With Full content, spans can contain prompts and replies; customers can disable the batch spans using a traceparent header with the sampled flag off.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-10",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/feed.xml",
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-12"
   },
@@ -686,20 +931,6 @@
    "citations": [
     "https://claude.com/changelog",
     "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
-   ],
-   "briefing": "2026-12-10"
-  },
-  {
-   "id": "e51e248862a3",
-   "title": "Codex CLI 0.175.0 is listed as a new release",
-   "summary": "OpenAI’s ChatGPT and Codex changelog lists Codex CLI 0.175.0 on December 9. The entry confirms a new developer-tool release, although the changelog listing shown here does not specify its changes.",
-   "source_url": "https://learn.chatgpt.com/docs/changelog",
-   "published_date": "2026-12-09",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://learn.chatgpt.com/docs/changelog"
    ],
    "briefing": "2026-12-10"
   },
@@ -1225,237 +1456,6 @@
     "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/"
    ],
    "briefing": "2026-12-09"
-  },
-  {
-   "id": "8bc5941965fb",
-   "title": "GitHub Copilot CLI 1.0.122 adds sandbox and MCP controls",
-   "summary": "Copilot CLI 1.0.122 adds an organization option to permit allow-all mode only when sandbox enforcement is mandatory, and makes eligible local MCP tools available faster across workspaces. The release also keeps policy-restricted actions blocked if a required managed-settings refresh fails.",
-   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122",
-   "published_date": "2026-12-07",
-   "company": "GitHub",
-   "category": "feature update",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://github.com/github/copilot-cli/releases"
-   ],
-   "briefing": "2026-12-09"
-  },
-  {
-   "id": "9b0bea9a8f22",
-   "title": "Claude Code 2.1.339 adds provider models and expands Code Mode",
-   "summary": "Claude Code 2.1.339 adds Haiku 5.5 to the model selector on Bedrock, Vertex, and Foundry, and brings Remote Control, `/background`, and `/fork` into Code Mode. The release also adds warnings about the retirement of auto mode’s built-in safety check, making this a notable developer-tool and safeguards update.",
-   "source_url": "https://code.claude.com/docs/en/changelog",
-   "published_date": "2026-12-07",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://code.claude.com/docs/en/changelog"
-   ],
-   "briefing": "2026-12-09"
-  },
-  {
-   "id": "c8509382639a",
-   "title": "Dario Amodei backs only a verifiable global AI pause",
-   "summary": "Anthropic CEO Dario Amodei said Anthropic and the U.S. AI industry should not pause development unilaterally, but supported a truly global, verifiable pause that includes China. He described coordinated regulation, export controls, security measures, and negotiated restraint as a more realistic path to slowing development.",
-   "source_url": "https://x.com/DarioAmodei/status/2129780817027379486",
-   "published_date": "2026-12-07",
-   "company": "Anthropic",
-   "category": "policy/safety",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://x.com/DarioAmodei/status/2129780817027379486"
-   ],
-   "briefing": "2026-12-09"
-  },
-  {
-   "id": "17d144aad6f7",
-   "title": "DatologyAI raises $100 million in Series B at a $1 billion valuation",
-   "summary": "DatologyAI announced a $100 million Series B financing at a $1 billion valuation. The round will support the company’s work on data curation and specialized AI models, making it a significant new investment in AI training infrastructure.",
-   "source_url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
-   "published_date": "2026-12-07",
-   "company": "DatologyAI",
-   "category": "partnership/deal",
-   "topic": "ai-trends",
-   "citations": [
-    "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
-   ],
-   "briefing": "2026-12-09"
-  },
-  {
-   "id": "3f1b15fb070a",
-   "title": "Nvidia, Microsoft, OpenAI and Notion pledge to connect AI agents across platforms",
-   "summary": "The four companies backed an “Interoperable Context” initiative committing to expand support for existing standards and develop new ones so information and capabilities can be shared between different AI agents. The effort is a notable push toward interoperability across otherwise separate agent ecosystems.",
-   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-   "published_date": "2026-12-07",
-   "company": "Nvidia, Microsoft, OpenAI and Notion",
-   "category": "partnership/deal",
-   "topic": "ai-trends",
-   "citations": [
-    "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
-   ],
-   "briefing": "2026-12-09"
-  },
-  {
-   "id": "d6233ccbb576",
-   "title": "California lawmakers announce a slate of new AI-safety bills",
-   "summary": "California state senators announced new bills focused on AI safety, including proposals for monthly reporting by the largest AI developers and independent verification of those reports. The proposed measures also include limits concerning compute used for recursive self-improvement and a waiting period before new models could be deployed.",
-   "source_url": "https://www.abc10.com/article/news/politics/ai-safety-regulation-the-focus-of-many-california-state-lawmakers-heading-into-the-new-session/103-0a4257f6-b648-4010-86c1-0e82eb85677a",
-   "published_date": "2026-12-07",
-   "company": "California lawmakers",
-   "category": "policy/safety",
-   "topic": "ai-trends",
-   "citations": [
-    "https://www.abc10.com/article/news/politics/ai-safety-regulation-the-focus-of-many-california-state-lawmakers-heading-into-the-new-session/103-0a4257f6-b648-4010-86c1-0e82eb85677a"
-   ],
-   "briefing": "2026-12-09"
-  },
-  {
-   "id": "411c59930323",
-   "title": "Anthropic shares its enterprise process for taking agent ideas into production",
-   "summary": "Anthropic published a field guide from its forward-deployed engineering team describing a 13-step process for taking enterprise agent ideas through prioritization, design, evaluation, production launch, and ongoing maintenance. The playbook highlights readiness checks, production evaluation, and risk and compliance sign-off as part of deploying agents in large organizations.",
-   "source_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
-   "published_date": "2026-12-07",
-   "company": "Anthropic",
-   "category": "other",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://claude.com/blog",
-    "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
-   ],
-   "briefing": "2026-12-08"
-  },
-  {
-   "id": "decb659d76f1",
-   "title": "Google improves Gemini API caching, cutting global cache misses by half",
-   "summary": "Google engineer Patrick Loeber said cache hit rates are now more than 10% higher in many cases and global cache misses have fallen by roughly half since November 29. The update indicates improved cache efficiency for Gemini API workloads, with further caching work planned.",
-   "source_url": "https://x.com/patloeber/status/2129906548365287800",
-   "published_date": "2026-12-07",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://x.com/patloeber/status/2129906548365287800"
-   ],
-   "briefing": "2026-12-08"
-  },
-  {
-   "id": "538d73ca5294",
-   "title": "Meta launches its Muse AI agent in the European Union",
-   "summary": "Meta made its Muse personal AI agent available to adults in the European Union, with free use and optional subscription plans. The agent can work across connected apps and WhatsApp, extending consumer access to task-performing AI beyond the United States and United Kingdom.",
-   "source_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
-   "published_date": "2026-12-07",
-   "company": "Meta",
-   "category": "product launch",
-   "topic": "ai-trends",
-   "citations": [
-    "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu"
-   ],
-   "briefing": "2026-12-08"
-  },
-  {
-   "id": "de9e873ad996",
-   "title": "Apple reportedly considers an App Store for AI agents",
-   "summary": "The Verge reported, citing Bloomberg’s Mark Gurman, that Apple may be considering a dedicated App Store approach for AI agents that Siri could connect to. This is an exploratory possibility rather than an announced product, but it could shape how third-party agents are distributed and integrated with Apple’s assistant.",
-   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-   "published_date": "2026-12-06",
-   "company": "Apple",
-   "category": "roadmap/preview",
-   "topic": "ai-trends",
-   "citations": [
-    "https://www.theverge.com/rss/index.xml",
-    "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-   ],
-   "briefing": "2026-12-08"
-  },
-  {
-   "id": "f336363ab7e2",
-   "title": "Vibe-coding startup Anything shuts down its AI app builder",
-   "summary": "Anything said it will disable its app editor on December 11 and discontinue hosting on January 4, 2027; users can export projects until March 4 before remaining assets are permanently deleted. The planned closure of an AI app-building service, about a year after the startup reached a $100 million valuation, is a notable setback for the sector.",
-   "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-   "published_date": "2026-12-06",
-   "company": "Anything",
-   "category": "other",
-   "topic": "ai-trends",
-   "citations": [
-    "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-   ],
-   "briefing": "2026-12-08"
-  },
-  {
-   "id": "e60e38ec0b08",
-   "title": "Anthropic and OpenAI disclose cryptographic weaknesses found by unreleased models",
-   "summary": "Anthropic and OpenAI said that, while testing unreleased models, their researchers separately found weaknesses in some of the mathematics underlying cryptography used to protect the internet. They said the weaknesses are not an immediate threat, do not affect NIST post-quantum standards, and have been reported to the U.S. government as the companies coordinate responsible disclosure.",
-   "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "published_date": "2026-12-05",
-   "company": "Anthropic and OpenAI",
-   "category": "security",
-   "topic": "ai-trends",
-   "citations": [
-    "https://www.anthropic.com/news/joint-statement-cryptography",
-    "https://www.anthropic.com/news"
-   ],
-   "briefing": "2026-12-08"
-  },
-  {
-   "id": "5564b537ea79",
-   "title": "Google rewrites Gemini iOS chat view to improve speed and polish",
-   "summary": "Google’s Josh Woodward said an engineer rewrote the Gemini iOS chat view controller, reducing it from 64,000 lines of code to 6,000. He reported faster message loading, smoother animations, and more precise layouts, and said additional rewrites across the app are underway.",
-   "source_url": "https://x.com/joshwoodward/status/2129386299610267982",
-   "published_date": "2026-12-06",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://x.com/joshwoodward/status/2129386299610267982"
-   ],
-   "briefing": "2026-12-07"
-  },
-  {
-   "id": "f45a1677844d",
-   "title": "GitHub highlights Copilot’s use of independent AI agents for code review",
-   "summary": "GitHub described Copilot as combining independent AI agents to catch more bugs and reduce false positives in code review. It framed the approach as balancing review quality, speed, and cost.",
-   "source_url": "https://x.com/github/status/2129279641105883283",
-   "published_date": "2026-12-05",
-   "company": "GitHub",
-   "category": "feature update",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://x.com/github/status/2129279641105883283"
-   ],
-   "briefing": "2026-12-07"
-  },
-  {
-   "id": "71f52e7da313",
-   "title": "OpenAI and Anthropic disclose cryptography findings and accelerate migration",
-   "summary": "OpenAI and Anthropic said their teams separately found longstanding weaknesses in some cryptography protecting the internet while testing unreleased models, and that they reported the findings to the U.S. government. They said the findings do not affect NIST post-quantum standards and are not an immediate public threat, while committing to bring forward their own systems’ migration to the first half of 2027.",
-   "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-   "published_date": "2026-12-05",
-   "company": "OpenAI and Anthropic",
-   "category": "security",
-   "topic": "openai",
-   "citations": [
-    "https://x.com/OpenAI/status/2129265016436334731",
-    "https://www.anthropic.com/news/joint-statement-cryptography",
-    "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-   ],
-   "briefing": "2026-12-07"
-  },
-  {
-   "id": "f615535e3840",
-   "title": "UK intelligence chief warns of imminent recursive AI self-improvement",
-   "summary": "SIS Chief Blaise Metreweli warned in a Doha Forum speech of “imminent recursive self-improvement” and highlighted the disparity between global AI spending and the UK AI Security Institute’s annual funding. Her remarks add a senior national-security voice to debate over frontier-AI risk and the resources available for public evaluation.",
-   "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
-   "published_date": "2026-12-05",
-   "company": "UK Secret Intelligence Service (SIS)",
-   "category": "policy/safety",
-   "topic": "ai-trends",
-   "citations": [
-    "https://casrai.org/news/jaan-tallinn-bbc-global-ai-rules-model-training-pause-2026",
-    "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
-   ],
-   "briefing": "2026-12-07"
   }
  ]
 }

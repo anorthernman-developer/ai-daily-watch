@@ -2,8 +2,68 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 96,
+ "count": 99,
  "items": [
+  {
+   "id": "622c21d527f9",
+   "title": "OpenAI introduces GPT-6.3 Astra",
+   "summary": "OpenAI introduced GPT-6.3 Astra as a new flagship model and began rolling it out in ChatGPT, Codex, and the API. The release highlights coding, visual-design, and analysis improvements, direct audio and video understanding, and extended work on a single request; ChatGPT Plus, Pro, and Business users receive three times the GPT-6.2 Astra usage.",
+   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "model release",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://developers.openai.com/codex/whats-new/gpt-63-astra",
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "8452712ab3f1",
+   "title": "OpenAI publishes the GPT-6.3 Astra System Card",
+   "summary": "OpenAI published the GPT-6.3 Astra System Card on December 11. The publication provides a distinct safety-document release accompanying the model launch.",
+   "source_url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news",
+    "https://deploymentsafety.openai.com/gpt-6-3-astra"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "b18e8171c05c",
+   "title": "Codex CLI 0.177.1 is released",
+   "summary": "OpenAI listed Codex CLI version 0.177.1 as a release dated December 11. The available changelog entry identifies the version but does not describe the patch contents.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog",
+    "https://github.com/openai/codex/releases/tag/rust-v0.177.1"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "e51e248862a3",
+   "title": "Codex CLI 0.177.0 adds plugin search in Cloud",
+   "summary": "Codex CLI 0.177.0 added the ability to search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. This connects plugin discovery and selection to the Codex Cloud workflow.",
+   "source_url": "https://learn.chatgpt.com/docs/changelog",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog"
+   ],
+   "briefing": "2026-12-13"
+  },
   {
    "id": "e9e709dd7903",
    "title": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -153,20 +213,6 @@
     "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
    ],
    "briefing": "2026-12-11"
-  },
-  {
-   "id": "e51e248862a3",
-   "title": "Codex CLI 0.175.0 is listed as a new release",
-   "summary": "OpenAI’s ChatGPT and Codex changelog lists Codex CLI 0.175.0 on December 9. The entry confirms a new developer-tool release, although the changelog listing shown here does not specify its changes.",
-   "source_url": "https://learn.chatgpt.com/docs/changelog",
-   "published_date": "2026-12-09",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://learn.chatgpt.com/docs/changelog"
-   ],
-   "briefing": "2026-12-10"
   },
   {
    "id": "071a9e29e4dd",

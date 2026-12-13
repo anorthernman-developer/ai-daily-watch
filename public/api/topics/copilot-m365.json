@@ -2,8 +2,22 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 52,
+ "count": 53,
  "items": [
+  {
+   "id": "95074ae4004b",
+   "title": "Microsoft explains how Copilot connectors bring on-premises knowledge into Copilot",
+   "summary": "Microsoft's Copilot Blog explains how Copilot connectors can bring on-premises knowledge into Microsoft Copilot without migrating source files. The approach indexes the text and metadata needed for search together with each item's permissions, extending Copilot's reach into systems that remain behind an organization's firewall.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into-microsoft-copilot/4579444",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into-microsoft-copilot/4579444"
+   ],
+   "briefing": "2026-12-13"
+  },
   {
    "id": "0d9a95568d7d",
    "title": "Microsoft makes the nonprofit Copilot Business SKU available",

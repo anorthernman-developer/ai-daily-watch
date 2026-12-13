@@ -2,8 +2,64 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 109,
+ "count": 112,
  "items": [
+  {
+   "id": "53ea7966c36b",
+   "title": "Claude Code 2.1.346 adds sandbox repository access and plugin-removal warnings",
+   "summary": "Claude Code 2.1.346 adds a macOS sandbox option that lets sandboxed commands clone or create Git repositories inside a project. It also warns users when uninstalling a plugin if its saved options or secrets may not have been removed, improving control and visibility around local development workflows.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "579c3cf54486",
+   "title": "Anthropic retires Dispatch in Claude Cowork",
+   "summary": "Anthropic retired Dispatch in Claude Cowork. Users can still export Dispatch memory, chats, and task lists from Claude Desktop for a limited time, with some plans also able to copy the data into a private project.",
+   "source_url": "https://claude.com/changelog/dispatch-is-now-retired",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/dispatch-is-now-retired"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "a4a10b6b7151",
+   "title": "Claude status-page uptime now reflects successful requests",
+   "summary": "Anthropic changed how the Claude status page calculates uptime: it now measures successful requests in five-minute windows rather than relying on posted incidents. The rate is reported separately for Claude API model classes, claude.ai, and Claude Code, with server errors counted as failures and client errors excluded.",
+   "source_url": "https://claude.com/changelog/status-page-uptime-from-requests",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/status-page-uptime-from-requests"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Platform Compliance API adds deletion for new projects",
+   "summary": "The Claude Platform release notes say the Compliance API can now delete projects in the new projects experience and their files. This adds project-lifecycle management through the API for organizations using the new projects experience.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-13"
+  },
   {
    "id": "27d1cb96a513",
    "title": "Anthropic raises its automated AI research risk assessment to uncertain",
@@ -63,21 +119,6 @@
    "citations": [
     "https://claude.com/changelog/claude-duet-out-of-research-preview",
     "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
-   ],
-   "briefing": "2026-12-12"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Platform documents Message Batch tracing and a way to disable spans",
-   "summary": "Claude Platform release notes explain that processing a Message Batch emits OpenTelemetry spans for its individual Messages API requests, potentially producing many spans for a large batch. With Full content, spans can contain prompts and replies; customers can disable the batch spans using a traceparent header with the sampled flag off.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-10",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/feed.xml",
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-12"
   },

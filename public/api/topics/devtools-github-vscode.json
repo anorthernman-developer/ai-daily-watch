@@ -2,8 +2,37 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 165,
+ "count": 167,
  "items": [
+  {
+   "id": "5f0550952013",
+   "title": "GitHub corrects Copilot usage reporting counts",
+   "summary": "GitHub corrected Copilot usage reporting so code review activity is no longer counted as cloud-agent activity, and each code review counts once as a session. The corrected counts apply to reports from December 10 onward; GitHub says billing and actual usage are unchanged.",
+   "source_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+   "published_date": "2026-12-11",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "6aa717d3a13a",
+   "title": "GPT-6.3 Astra arrives in GitHub Copilot",
+   "summary": "GitHub announced GPT-6.3 Astra as a release for GitHub Copilot, making the model available to Copilot users. This adds another model option for developers using Copilot.",
+   "source_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+   "published_date": "2026-12-11",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+    "https://www.changes.watch/channels/open-source"
+   ],
+   "briefing": "2026-12-13"
+  },
   {
    "id": "1e0058fde12f",
    "title": "GitHub Desktop 4.0 adds Copilot-assisted and per-account commits",

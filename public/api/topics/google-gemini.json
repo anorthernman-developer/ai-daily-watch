@@ -2,8 +2,36 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 103,
+ "count": 104,
  "items": [
+  {
+   "id": "34019ad79910",
+   "title": "Google DeepMind presents models for easing power-grid congestion",
+   "summary": "Google DeepMind presented CANOS-PST and CANOS-Switch, research models intended to help uncover untapped capacity for relieving power-grid congestion. The post describes the models as controlling phase-shifting transformers and switches separately and notes that further work is needed before deployment in live grid operations.",
+   "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published_date": "2026-12-11",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "80a567fdb16f",
+   "title": "Google announces a Gemini 4 prompt-cache write fee",
+   "summary": "Google announced that, starting January 12, 2027, cache writes for all Gemini 4 models will cost 1.25 times the base input rate for the applicable service tier. The change is a forthcoming pricing update for Gemini API prompt caching.",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "published_date": "2026-12-11",
+   "company": "Google",
+   "category": "pricing/licensing",
+   "topic": "google-gemini",
+   "citations": [
+    "https://ai.google.dev/gemini-api/docs/changelog"
+   ],
+   "briefing": "2026-12-13"
+  },
   {
    "id": "02884867079c",
    "title": "Gemini in Chrome gains automatic skills and easier creation",
@@ -716,20 +744,6 @@
    "topic": "google-gemini",
    "citations": [
     "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "80a567fdb16f",
-   "title": "Gemini API adds multimodal file processing and selective content slicing",
-   "summary": "Google added direct support for Microsoft Office and OpenDocument files in the Gemini API, along with controls to slice documents, spreadsheets, video, and audio to specific ranges or content layers. The change gives developers more precise control over what the API processes.",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "published_date": "2026-11-18",
-   "company": "Google",
-   "category": "feature update",
-   "topic": "google-gemini",
-   "citations": [
-    "https://ai.google.dev/gemini-api/docs/changelog"
    ],
    "briefing": "2026-11-28"
   },

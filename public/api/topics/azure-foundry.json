@@ -2,8 +2,24 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 36,
+ "count": 37,
  "items": [
+  {
+   "id": "1ab5c6530c06",
+   "title": "Azure Document Intelligence and Content Understanding unify in Foundry",
+   "summary": "Microsoft announced a unified Microsoft Foundry product experience for Azure Document Intelligence and Azure Content Understanding, including a searchable catalog of more than 80 prebuilt analyzers. The post also describes a preview CLI and Advanced Contextualization, expanding document extraction and understanding options for agent and application workflows.",
+   "source_url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+    "https://aiagentnews.io/stories/microsoft-merges-azure-document-intelligence-and-content-understanding-into-one.md",
+    "https://dalao.ai/news/UWbkNcQ3TY"
+   ],
+   "briefing": "2026-12-13"
+  },
   {
    "id": "e6c5cd4e27d8",
    "title": "Microsoft previews MAI Code 2.1 for Foundry and GitHub Copilot",

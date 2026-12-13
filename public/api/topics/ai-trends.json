@@ -2,8 +2,36 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 175,
+ "count": 177,
  "items": [
+  {
+   "id": "09c7e9848bc8",
+   "title": "OpenAI releases GPT-6.3 Astra flagship model",
+   "summary": "OpenAI released GPT-6.3 Astra, a new flagship model that the company says outperforms other leading models on most benchmarks at lower cost. The release also triples usage limits for Plus, Pro, and Business subscribers compared with GPT-6.2 Astra, making it a significant capability and product update.",
+   "source_url": "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "347d71f1c41d",
+   "title": "Hugging Face launches hf-s3ream for large-scale S3 transfers",
+   "summary": "Hugging Face introduced hf-s3ream, a tool for copying data directly from Amazon S3 into Hugging Face Storage Buckets, with the transfer running on HF Jobs. It offers a cloud-based route for moving large datasets into the platform and supports scripted and agent-driven workflows.",
+   "source_url": "https://huggingface.co/blog/hf-s3ream",
+   "published_date": "2026-12-11",
+   "company": "Hugging Face",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://huggingface.co/blog/hf-s3ream"
+   ],
+   "briefing": "2026-12-13"
+  },
   {
    "id": "63f70c8cec8d",
    "title": "Instinct rolls out its own app ahead of WhatsApp agent removal",

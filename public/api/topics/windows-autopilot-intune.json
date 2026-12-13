@@ -2,8 +2,37 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 43,
+ "count": 45,
  "items": [
+  {
+   "id": "781dced674fb",
+   "title": "Microsoft introduces a new collection of Windows wallpapers",
+   "summary": "Microsoft announced a new collection of Windows wallpapers. The release adds a new personalization collection for Windows users.",
+   "source_url": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/feed/",
+    "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/"
+   ],
+   "briefing": "2026-12-13"
+  },
+  {
+   "id": "e45fb6aa061f",
+   "title": "Windows 11 out-of-band update fixes Bluetooth hands-free calling",
+   "summary": "Microsoft released the out-of-band cumulative update KB5143899 for Windows 11 versions 24H2, 25H2, and 26H2. It fixes an issue introduced by the December 8 security update that could prevent some devices from making or receiving Bluetooth hands-free calls, including through Phone Link.",
+   "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update"
+   ],
+   "briefing": "2026-12-13"
+  },
   {
    "id": "7087e5aa398f",
    "title": "Windows 11 version 26H1 receives an out-of-band IIS security fix",

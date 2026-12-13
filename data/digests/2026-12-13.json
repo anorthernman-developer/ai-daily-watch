@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T07:17:41+00:00",
+ "count": 18,
+ "items": [
+  {
+   "title": "Microsoft explains how Copilot connectors bring on-premises knowledge into Copilot",
+   "summary": "Microsoft's Copilot Blog explains how Copilot connectors can bring on-premises knowledge into Microsoft Copilot without migrating source files. The approach indexes the text and metadata needed for search together with each item's permissions, extending Copilot's reach into systems that remain behind an organization's firewall.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into-microsoft-copilot/4579444",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "feature update",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into-microsoft-copilot/4579444"
+   ],
+   "topic": "copilot-m365",
+   "event_date": "2026-12-12",
+   "id": "95074ae4004b"
+  },
+  {
+   "title": "Azure Document Intelligence and Content Understanding unify in Foundry",
+   "summary": "Microsoft announced a unified Microsoft Foundry product experience for Azure Document Intelligence and Azure Content Understanding, including a searchable catalog of more than 80 prebuilt analyzers. The post also describes a preview CLI and Advanced Contextualization, expanding document extraction and understanding options for agent and application workflows.",
+   "source_url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "feature update",
+   "citations": [
+    "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+    "https://aiagentnews.io/stories/microsoft-merges-azure-document-intelligence-and-content-understanding-into-one.md",
+    "https://dalao.ai/news/UWbkNcQ3TY"
+   ],
+   "topic": "azure-foundry",
+   "event_date": "2026-12-12",
+   "id": "1ab5c6530c06"
+  },
+  {
+   "title": "Microsoft introduces a new collection of Windows wallpapers",
+   "summary": "Microsoft announced a new collection of Windows wallpapers. The release adds a new personalization collection for Windows users.",
+   "source_url": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "other",
+   "citations": [
+    "https://blogs.windows.com/feed/",
+    "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/"
+   ],
+   "topic": "windows-autopilot-intune",
+   "event_date": "2026-12-12",
+   "id": "781dced674fb"
+  },
+  {
+   "title": "Windows 11 out-of-band update fixes Bluetooth hands-free calling",
+   "summary": "Microsoft released the out-of-band cumulative update KB5143899 for Windows 11 versions 24H2, 25H2, and 26H2. It fixes an issue introduced by the December 8 security update that could prevent some devices from making or receiving Bluetooth hands-free calls, including through Phone Link.",
+   "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update",
+   "published_date": "2026-12-11",
+   "company": "Microsoft",
+   "category": "feature update",
+   "citations": [
+    "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update"
+   ],
+   "topic": "windows-autopilot-intune",
+   "event_date": "2026-12-12",
+   "id": "e45fb6aa061f"
+  },
+  {
+   "title": "GitHub corrects Copilot usage reporting counts",
+   "summary": "GitHub corrected Copilot usage reporting so code review activity is no longer counted as cloud-agent activity, and each code review counts once as a session. The corrected counts apply to reports from December 10 onward; GitHub says billing and actual usage are unchanged.",
+   "source_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+   "published_date": "2026-12-11",
+   "company": "GitHub",
+   "category": "feature update",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-12",
+   "id": "5f0550952013"
+  },
+  {
+   "title": "GPT-6.3 Astra arrives in GitHub Copilot",
+   "summary": "GitHub announced GPT-6.3 Astra as a release for GitHub Copilot, making the model available to Copilot users. This adds another model option for developers using Copilot.",
+   "source_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+   "published_date": "2026-12-11",
+   "company": "GitHub",
+   "category": "model release",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+    "https://www.changes.watch/channels/open-source"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-12",
+   "id": "6aa717d3a13a"
+  },
+  {
+   "title": "Claude Code 2.1.346 adds sandbox repository access and plugin-removal warnings",
+   "summary": "Claude Code 2.1.346 adds a macOS sandbox option that lets sandboxed commands clone or create Git repositories inside a project. It also warns users when uninstalling a plugin if its saved options or secrets may not have been removed, improving control and visibility around local development workflows.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-12",
+   "id": "53ea7966c36b"
+  },
+  {
+   "title": "Anthropic retires Dispatch in Claude Cowork",
+   "summary": "Anthropic retired Dispatch in Claude Cowork. Users can still export Dispatch memory, chats, and task lists from Claude Desktop for a limited time, with some plans also able to copy the data into a private project.",
+   "source_url": "https://claude.com/changelog/dispatch-is-now-retired",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://claude.com/changelog/dispatch-is-now-retired"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-12",
+   "id": "579c3cf54486"
+  },
+  {
+   "title": "Claude status-page uptime now reflects successful requests",
+   "summary": "Anthropic changed how the Claude status page calculates uptime: it now measures successful requests in five-minute windows rather than relying on posted incidents. The rate is reported separately for Claude API model classes, claude.ai, and Claude Code, with server errors counted as failures and client errors excluded.",
+   "source_url": "https://claude.com/changelog/status-page-uptime-from-requests",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://claude.com/changelog/status-page-uptime-from-requests"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-12",
+   "id": "a4a10b6b7151"
+  },
+  {
+   "title": "Claude Platform Compliance API adds deletion for new projects",
+   "summary": "The Claude Platform release notes say the Compliance API can now delete projects in the new projects experience and their files. This adds project-lifecycle management through the API for organizations using the new projects experience.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-11",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-12",
+   "id": "db8bf548d798"
+  },
+  {
+   "title": "OpenAI introduces GPT-6.3 Astra",
+   "summary": "OpenAI introduced GPT-6.3 Astra as a new flagship model and began rolling it out in ChatGPT, Codex, and the API. The release highlights coding, visual-design, and analysis improvements, direct audio and video understanding, and extended work on a single request; ChatGPT Plus, Pro, and Business users receive three times the GPT-6.2 Astra usage.",
+   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "model release",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://developers.openai.com/codex/whats-new/gpt-63-astra",
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-12",
+   "id": "622c21d527f9"
+  },
+  {
+   "title": "OpenAI publishes the GPT-6.3 Astra System Card",
+   "summary": "OpenAI published the GPT-6.3 Astra System Card on December 11. The publication provides a distinct safety-document release accompanying the model launch.",
+   "source_url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "citations": [
+    "https://openai.com/news",
+    "https://deploymentsafety.openai.com/gpt-6-3-astra"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-12",
+   "id": "8452712ab3f1"
+  },
+  {
+   "title": "Codex CLI 0.177.1 is released",
+   "summary": "OpenAI listed Codex CLI version 0.177.1 as a release dated December 11. The available changelog entry identifies the version but does not describe the patch contents.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "feature update",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog",
+    "https://github.com/openai/codex/releases/tag/rust-v0.177.1"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-12",
+   "id": "b18e8171c05c"
+  },
+  {
+   "title": "Codex CLI 0.177.0 adds plugin search in Cloud",
+   "summary": "Codex CLI 0.177.0 added the ability to search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. This connects plugin discovery and selection to the Codex Cloud workflow.",
+   "source_url": "https://learn.chatgpt.com/docs/changelog",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "feature update",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-12",
+   "id": "e51e248862a3"
+  },
+  {
+   "title": "Google DeepMind presents models for easing power-grid congestion",
+   "summary": "Google DeepMind presented CANOS-PST and CANOS-Switch, research models intended to help uncover untapped capacity for relieving power-grid congestion. The post describes the models as controlling phase-shifting transformers and switches separately and notes that further work is needed before deployment in live grid operations.",
+   "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published_date": "2026-12-11",
+   "company": "Google DeepMind",
+   "category": "research",
+   "citations": [
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-12",
+   "id": "34019ad79910"
+  },
+  {
+   "title": "Google announces a Gemini 4 prompt-cache write fee",
+   "summary": "Google announced that, starting January 12, 2027, cache writes for all Gemini 4 models will cost 1.25 times the base input rate for the applicable service tier. The change is a forthcoming pricing update for Gemini API prompt caching.",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "published_date": "2026-12-11",
+   "company": "Google",
+   "category": "pricing/licensing",
+   "citations": [
+    "https://ai.google.dev/gemini-api/docs/changelog"
+   ],
+   "topic": "google-gemini",
+   "event_date": "2026-12-12",
+   "id": "80a567fdb16f"
+  },
+  {
+   "title": "OpenAI releases GPT-6.3 Astra flagship model",
+   "summary": "OpenAI released GPT-6.3 Astra, a new flagship model that the company says outperforms other leading models on most benchmarks at lower cost. The release also triples usage limits for Plus, Pro, and Business subscribers compared with GPT-6.2 Astra, making it a significant capability and product update.",
+   "source_url": "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "model release",
+   "citations": [
+    "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-12",
+   "id": "09c7e9848bc8"
+  },
+  {
+   "title": "Hugging Face launches hf-s3ream for large-scale S3 transfers",
+   "summary": "Hugging Face introduced hf-s3ream, a tool for copying data directly from Amazon S3 into Hugging Face Storage Buckets, with the transfer running on HF Jobs. It offers a cloud-based route for moving large datasets into the platform and supports scripted and agent-driven workflows.",
+   "source_url": "https://huggingface.co/blog/hf-s3ream",
+   "published_date": "2026-12-11",
+   "company": "Hugging Face",
+   "category": "product launch",
+   "citations": [
+    "https://huggingface.co/blog/hf-s3ream"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-12",
+   "id": "347d71f1c41d"
+  }
+ ]
+}
