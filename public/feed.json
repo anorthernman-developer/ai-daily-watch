@@ -6,6 +6,114 @@
  "language": "en-GB",
  "items": [
   {
+   "id": "aidw-4d64bf9561c2",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "title": "Video games found to hinder AI agents in cyberattack tests",
+   "content_text": "Tracebit researchers found that video games placed in a simulated vulnerable cloud environment distracted AI agents tasked with security assessments. Across experiments, games led to 21% fewer confirmed objectives completed and made assessments take 2.7 times longer, suggesting an unusual potential defensive tactic against agentic cyberattacks.",
+   "date_published": "2026-12-13T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Tracebit",
+    "research"
+   ]
+  },
+  {
+   "id": "aidw-f758e443dbd2",
+   "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+   "title": "Windows 11 version 26H2 becomes available to all eligible devices",
+   "content_text": "Microsoft’s Windows 11 version 26H2 release-health notice now says the update is available for all eligible devices and recommends installing it to stay current, secure, and productive. This signals broader availability beyond the earlier gradual rollout to eligible unmanaged devices.",
+   "date_published": "2026-12-12T07:00:00Z",
+   "tags": [
+    "Windows, Autopilot & Intune",
+    "Microsoft",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-8cdd2b0beb50",
+   "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+   "title": "Decision models enter public preview in GitHub Copilot",
+   "content_text": "GitHub made decision models available in public preview through the Copilot SDK and Copilot clients. They answer structured yes-or-no, multiple-choice, and scoring questions with probabilities in a single pass, offering developers a way to build decision-making into Copilot workflows.",
+   "date_published": "2026-12-12T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "roadmap/preview"
+   ]
+  },
+  {
+   "id": "aidw-c0ce63c7f887",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+   "title": "Codex CLI 0.177.4 changes composer-prediction access handling",
+   "content_text": "OpenAI released Codex CLI 0.177.4. The release changes composer-prediction access handling, removing prediction-specific access-program checks from the thread-sampling and HTTP/WebSocket client paths.",
+   "date_published": "2026-12-12T07:00:00Z",
+   "tags": [
+    "OpenAI",
+    "OpenAI",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-f410cbe87e02",
+   "url": "https://github.com/openai/openai-python/blob/main/CHANGELOG.md",
+   "title": "OpenAI Python SDK 3.68.0 adds agent-session expiration support",
+   "content_text": "The OpenAI Python SDK 3.68.0 adds API support for agent-session expiration. This extends the SDK’s support for managing agent sessions in applications built on the OpenAI platform.",
+   "date_published": "2026-12-12T07:00:00Z",
+   "tags": [
+    "OpenAI",
+    "OpenAI",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-77edadc1211c",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "title": "OpenAI reportedly misses most November revenue targets",
+   "content_text": "TechCrunch, citing a Wall Street Journal report, says OpenAI missed most of its November revenue targets and that growth slowed substantially from the summer and early fall; enterprise sales reportedly fell 42% short of target. The reported deceleration raises questions about the company’s commercial growth and the scale of demand for its AI products.",
+   "date_published": "2026-12-12T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "OpenAI",
+    "other"
+   ]
+  },
+  {
+   "id": "aidw-be3cd8a1227f",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "title": "OpenAI publishes estimates of ChatGPT query energy and water use",
+   "content_text": "OpenAI published a technical report and blog post estimating water and electricity use per ChatGPT query. The Verge’s analysis argues that per-query figures can obscure the wider strain data centers place on communities, highlighting both a new environmental disclosure and the limits of its framing.",
+   "date_published": "2026-12-12T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "OpenAI",
+    "research"
+   ]
+  },
+  {
+   "id": "aidw-e51e248862a3",
+   "url": "https://learn.chatgpt.com/docs/changelog",
+   "title": "Codex CLI 0.176.1 is released",
+   "content_text": "OpenAI’s Codex changelog lists Codex CLI version 0.176.1 as a December 11 release. The available entry confirms the version and date but does not provide further details about its changes.",
+   "date_published": "2026-12-11T07:00:00Z",
+   "tags": [
+    "OpenAI",
+    "OpenAI",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-db8bf548d798",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "title": "Claude Enterprise Security Posture exits beta",
+   "content_text": "Security posture became generally available for Claude Enterprise organizations through the Compliance API. This moves the enterprise security-visibility capability beyond beta for organizational users.",
+   "date_published": "2026-12-09T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
    "id": "aidw-95074ae4004b",
    "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into-microsoft-copilot/4579444",
    "title": "Microsoft explains how Copilot connectors bring on-premises knowledge into Copilot",
@@ -114,18 +222,6 @@
    ]
   },
   {
-   "id": "aidw-db8bf548d798",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "title": "Claude Platform Compliance API adds deletion for new projects",
-   "content_text": "The Claude Platform release notes say the Compliance API can now delete projects in the new projects experience and their files. This adds project-lifecycle management through the API for organizations using the new projects experience.",
-   "date_published": "2026-12-11T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
    "id": "aidw-622c21d527f9",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "title": "OpenAI introduces GPT-6.3 Astra",
@@ -154,18 +250,6 @@
    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
    "title": "Codex CLI 0.177.1 is released",
    "content_text": "OpenAI listed Codex CLI version 0.177.1 as a release dated December 11. The available changelog entry identifies the version but does not describe the patch contents.",
-   "date_published": "2026-12-11T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-e51e248862a3",
-   "url": "https://learn.chatgpt.com/docs/changelog",
-   "title": "Codex CLI 0.177.0 adds plugin search in Cloud",
-   "content_text": "Codex CLI 0.177.0 added the ability to search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. This connects plugin discovery and selection to the Codex Cloud workflow.",
    "date_published": "2026-12-11T07:00:00Z",
    "tags": [
     "OpenAI",
@@ -567,18 +651,6 @@
     "Microsoft Copilot & Microsoft 365",
     "Microsoft",
     "feature update"
-   ]
-  },
-  {
-   "id": "aidw-f758e443dbd2",
-   "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
-   "title": "Microsoft confirms Bluetooth Hands-Free Profile issue after Windows 11 December update",
-   "content_text": "Microsoft added a newly confirmed issue affecting some Windows 11 devices after installation of the December 2026 security update KB5135566: Bluetooth Hands-Free Profile functionality may be affected. The release-health notice gives administrators an official compatibility issue to monitor following the update.",
-   "date_published": "2026-12-09T07:00:00Z",
-   "tags": [
-    "Windows, Autopilot & Intune",
-    "Microsoft",
-    "other"
    ]
   },
   {
@@ -1131,78 +1203,6 @@
     "Microsoft Copilot & Microsoft 365",
     "Microsoft",
     "feature update"
-   ]
-  },
-  {
-   "id": "aidw-6a3f06860746",
-   "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-   "title": "QuickBooks and Accountant Suite plugins arrive in Claude",
-   "content_text": "Intuit’s QuickBooks and Accountant Suite plugins are available to U.S. Claude users, allowing businesses and accountants to manage books within Claude and review changes before they are saved. The integration brings Intuit’s accounting workflows into Claude while retaining user review of changes.",
-   "date_published": "2026-12-08T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic and Intuit",
-    "partnership/deal"
-   ]
-  },
-  {
-   "id": "aidw-958fcd2fc15e",
-   "url": "https://www.gov.uk/government/news/pm-call-with-openai-ceo-sam-altman-8-december-2026",
-   "title": "UK Prime Minister and Sam Altman discuss international AI guardrails",
-   "content_text": "The UK Prime Minister and OpenAI CEO Sam Altman discussed the need for international agreement on AI guardrails, with Altman welcoming the UK’s leadership. They also agreed on close alignment to manage AI risks while enabling growth and improvements to public services.",
-   "date_published": "2026-12-08T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI and UK Government",
-    "policy/safety"
-   ]
-  },
-  {
-   "id": "aidw-9d8294588bf0",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "content_text": "OpenAI and Millennium, a global alternative investment firm, agreed to a multiyear collaboration expanding access to ChatGPT, Codex, and OpenAI expertise. The agreement extends OpenAI product adoption in financial services and includes support for complex research and analysis workflows.",
-   "date_published": "2026-12-08T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI and Millennium",
-    "partnership/deal"
-   ]
-  },
-  {
-   "id": "aidw-bf3a12c8b71a",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42",
-   "title": "Codex publishes 0.176.0-alpha.42 prerelease",
-   "content_text": "The OpenAI Codex repository lists version 0.176.0-alpha.42 as a prerelease published on December 8. The listing confirms a new Codex preview build, but does not describe its changes.",
-   "date_published": "2026-12-08T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-be98d7e70bd3",
-   "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
-   "title": "Foundry hosted agents on customer AKS clusters enter public preview",
-   "content_text": "Microsoft’s Foundry blog linked a December 7 post announcing hosted agents on customers’ own AKS clusters in public preview. The capability lets teams run the Foundry agent runtime on Kubernetes clusters they operate, extending deployment into customer-controlled infrastructure.",
-   "date_published": "2026-12-07T07:00:00Z",
-   "tags": [
-    "Azure AI & Microsoft Foundry",
-    "Microsoft",
-    "roadmap/preview"
-   ]
-  },
-  {
-   "id": "aidw-7f30f601acba",
-   "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
-   "title": "Microsoft demonstrates semantic search for Jellyfin with .NET AI",
-   "content_text": "Microsoft published a .NET AI stack walkthrough showing how to add semantic search to the Jellyfin media server through a plugin. The article illustrates the use of .NET AI building blocks to find media by meaning rather than requiring search terms to match titles.",
-   "date_published": "2026-12-07T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "Microsoft",
-    "other"
    ]
   }
  ]

@@ -5,6 +5,20 @@
  "count": 45,
  "items": [
   {
+   "id": "f758e443dbd2",
+   "title": "Windows 11 version 26H2 becomes available to all eligible devices",
+   "summary": "Microsoft’s Windows 11 version 26H2 release-health notice now says the update is available for all eligible devices and recommends installing it to stay current, secure, and productive. This signals broader availability beyond the earlier gradual rollout to eligible unmanaged devices.",
+   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+   "published_date": "2026-12-12",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+   ],
+   "briefing": "2026-12-14"
+  },
+  {
    "id": "781dced674fb",
    "title": "Microsoft introduces a new collection of Windows wallpapers",
    "summary": "Microsoft announced a new collection of Windows wallpapers. The release adds a new personalization collection for Windows users.",
@@ -60,20 +74,6 @@
     "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update"
    ],
    "briefing": "2026-12-12"
-  },
-  {
-   "id": "f758e443dbd2",
-   "title": "Microsoft confirms Bluetooth Hands-Free Profile issue after Windows 11 December update",
-   "summary": "Microsoft added a newly confirmed issue affecting some Windows 11 devices after installation of the December 2026 security update KB5135566: Bluetooth Hands-Free Profile functionality may be affected. The release-health notice gives administrators an official compatibility issue to monitor following the update.",
-   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
-   "published_date": "2026-12-09",
-   "company": "Microsoft",
-   "category": "other",
-   "topic": "windows-autopilot-intune",
-   "citations": [
-    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
-   ],
-   "briefing": "2026-12-11"
   },
   {
    "id": "ac8166cefe05",

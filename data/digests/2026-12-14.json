@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T07:12:26+00:00",
+ "count": 9,
+ "items": [
+  {
+   "title": "Windows 11 version 26H2 becomes available to all eligible devices",
+   "summary": "Microsoft’s Windows 11 version 26H2 release-health notice now says the update is available for all eligible devices and recommends installing it to stay current, secure, and productive. This signals broader availability beyond the earlier gradual rollout to eligible unmanaged devices.",
+   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+   "published_date": "2026-12-12",
+   "company": "Microsoft",
+   "category": "feature update",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+   ],
+   "topic": "windows-autopilot-intune",
+   "event_date": "2026-12-13",
+   "id": "f758e443dbd2"
+  },
+  {
+   "title": "Decision models enter public preview in GitHub Copilot",
+   "summary": "GitHub made decision models available in public preview through the Copilot SDK and Copilot clients. They answer structured yes-or-no, multiple-choice, and scoring questions with probabilities in a single pass, offering developers a way to build decision-making into Copilot workflows.",
+   "source_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+   "published_date": "2026-12-12",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "citations": [
+    "https://blog.github.com/changelog",
+    "https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f",
+    "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-13",
+   "id": "8cdd2b0beb50"
+  },
+  {
+   "title": "Claude Enterprise Security Posture exits beta",
+   "summary": "Security posture became generally available for Claude Enterprise organizations through the Compliance API. This moves the enterprise security-visibility capability beyond beta for organizational users.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-09",
+   "id": "db8bf548d798"
+  },
+  {
+   "title": "Codex CLI 0.176.1 is released",
+   "summary": "OpenAI’s Codex changelog lists Codex CLI version 0.176.1 as a December 11 release. The available entry confirms the version and date but does not provide further details about its changes.",
+   "source_url": "https://learn.chatgpt.com/docs/changelog",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "feature update",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-12",
+   "id": "e51e248862a3"
+  },
+  {
+   "title": "Codex CLI 0.177.4 changes composer-prediction access handling",
+   "summary": "OpenAI released Codex CLI 0.177.4. The release changes composer-prediction access handling, removing prediction-specific access-program checks from the thread-sampling and HTTP/WebSocket client paths.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+   "published_date": "2026-12-12",
+   "company": "OpenAI",
+   "category": "feature update",
+   "citations": [
+    "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+    "https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-13",
+   "id": "c0ce63c7f887"
+  },
+  {
+   "title": "OpenAI Python SDK 3.68.0 adds agent-session expiration support",
+   "summary": "The OpenAI Python SDK 3.68.0 adds API support for agent-session expiration. This extends the SDK’s support for managing agent sessions in applications built on the OpenAI platform.",
+   "source_url": "https://github.com/openai/openai-python/blob/main/CHANGELOG.md",
+   "published_date": "2026-12-12",
+   "company": "OpenAI",
+   "category": "feature update",
+   "citations": [
+    "https://github.com/openai/openai-python/blob/main/CHANGELOG.md"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-13",
+   "id": "f410cbe87e02"
+  },
+  {
+   "title": "OpenAI reportedly misses most November revenue targets",
+   "summary": "TechCrunch, citing a Wall Street Journal report, says OpenAI missed most of its November revenue targets and that growth slowed substantially from the summer and early fall; enterprise sales reportedly fell 42% short of target. The reported deceleration raises questions about the company’s commercial growth and the scale of demand for its AI products.",
+   "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "published_date": "2026-12-12",
+   "company": "OpenAI",
+   "category": "other",
+   "citations": [
+    "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-13",
+   "id": "77edadc1211c"
+  },
+  {
+   "title": "OpenAI publishes estimates of ChatGPT query energy and water use",
+   "summary": "OpenAI published a technical report and blog post estimating water and electricity use per ChatGPT query. The Verge’s analysis argues that per-query figures can obscure the wider strain data centers place on communities, highlighting both a new environmental disclosure and the limits of its framing.",
+   "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "published_date": "2026-12-12",
+   "company": "OpenAI",
+   "category": "research",
+   "citations": [
+    "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-13",
+   "id": "be3cd8a1227f"
+  },
+  {
+   "title": "Video games found to hinder AI agents in cyberattack tests",
+   "summary": "Tracebit researchers found that video games placed in a simulated vulnerable cloud environment distracted AI agents tasked with security assessments. Across experiments, games led to 21% fewer confirmed objectives completed and made assessments take 2.7 times longer, suggesting an unusual potential defensive tactic against agentic cyberattacks.",
+   "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "published_date": "2026-12-13",
+   "company": "Tracebit",
+   "category": "research",
+   "citations": [
+    "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-13",
+   "id": "4d64bf9561c2"
+  }
+ ]
+}

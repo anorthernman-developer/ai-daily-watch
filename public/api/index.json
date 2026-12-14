@@ -1,9 +1,9 @@
 {
  "name": "AI Daily Watch",
  "site": "https://anorthernman-developer.github.io/ai-daily-watch",
- "updated": "2026-12-13T07:17:41+00:00",
- "latest_briefing": "2026-12-13",
- "items_total": 794,
+ "updated": "2026-12-14T07:12:26+00:00",
+ "latest_briefing": "2026-12-14",
+ "items_total": 800,
  "topics": [
   {
    "key": "copilot-m365",
@@ -32,7 +32,7 @@
   {
    "key": "devtools-github-vscode",
    "name": "VS Code, GitHub & developer tools",
-   "count": 167,
+   "count": 168,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/devtools-github-vscode.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/devtools-github-vscode.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/devtools-github-vscode/"
@@ -48,7 +48,7 @@
   {
    "key": "openai",
    "name": "OpenAI",
-   "count": 99,
+   "count": 101,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/openai.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/openai.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/openai/"
@@ -64,13 +64,19 @@
   {
    "key": "ai-trends",
    "name": "AI news, innovation & trends",
-   "count": 177,
+   "count": 180,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/ai-trends.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/ai-trends.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/ai-trends/"
   }
  ],
  "briefings": [
+  {
+   "date": "2026-12-14",
+   "count": 9,
+   "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/digests/2026-12-14.json",
+   "page": "https://anorthernman-developer.github.io/ai-daily-watch/briefings/2026-12-14/"
+  },
   {
    "date": "2026-12-13",
    "count": 18,

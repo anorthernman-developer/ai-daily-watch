@@ -5,6 +5,20 @@
  "count": 112,
  "items": [
   {
+   "id": "db8bf548d798",
+   "title": "Claude Enterprise Security Posture exits beta",
+   "summary": "Security posture became generally available for Claude Enterprise organizations through the Compliance API. This moves the enterprise security-visibility capability beyond beta for organizational users.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-14"
+  },
+  {
    "id": "53ea7966c36b",
    "title": "Claude Code 2.1.346 adds sandbox repository access and plugin-removal warnings",
    "summary": "Claude Code 2.1.346 adds a macOS sandbox option that lets sandboxed commands clone or create Git repositories inside a project. It also warns users when uninstalling a plugin if its saved options or secrets may not have been removed, improving control and visibility around local development workflows.",
@@ -43,20 +57,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://claude.com/changelog/status-page-uptime-from-requests"
-   ],
-   "briefing": "2026-12-13"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Platform Compliance API adds deletion for new projects",
-   "summary": "The Claude Platform release notes say the Compliance API can now delete projects in the new projects experience and their files. This adds project-lifecycle management through the API for organizations using the new projects experience.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-11",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-13"
   },

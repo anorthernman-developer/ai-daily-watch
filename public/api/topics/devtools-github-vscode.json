@@ -2,8 +2,24 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 167,
+ "count": 168,
  "items": [
+  {
+   "id": "8cdd2b0beb50",
+   "title": "Decision models enter public preview in GitHub Copilot",
+   "summary": "GitHub made decision models available in public preview through the Copilot SDK and Copilot clients. They answer structured yes-or-no, multiple-choice, and scoring questions with probabilities in a single pass, offering developers a way to build decision-making into Copilot workflows.",
+   "source_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+   "published_date": "2026-12-12",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog",
+    "https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f",
+    "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+   ],
+   "briefing": "2026-12-14"
+  },
   {
    "id": "5f0550952013",
    "title": "GitHub corrects Copilot usage reporting counts",

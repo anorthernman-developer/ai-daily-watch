@@ -2,8 +2,51 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 99,
+ "count": 101,
  "items": [
+  {
+   "id": "c0ce63c7f887",
+   "title": "Codex CLI 0.177.4 changes composer-prediction access handling",
+   "summary": "OpenAI released Codex CLI 0.177.4. The release changes composer-prediction access handling, removing prediction-specific access-program checks from the thread-sampling and HTTP/WebSocket client paths.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+   "published_date": "2026-12-12",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+    "https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4"
+   ],
+   "briefing": "2026-12-14"
+  },
+  {
+   "id": "f410cbe87e02",
+   "title": "OpenAI Python SDK 3.68.0 adds agent-session expiration support",
+   "summary": "The OpenAI Python SDK 3.68.0 adds API support for agent-session expiration. This extends the SDK’s support for managing agent sessions in applications built on the OpenAI platform.",
+   "source_url": "https://github.com/openai/openai-python/blob/main/CHANGELOG.md",
+   "published_date": "2026-12-12",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/openai-python/blob/main/CHANGELOG.md"
+   ],
+   "briefing": "2026-12-14"
+  },
+  {
+   "id": "e51e248862a3",
+   "title": "Codex CLI 0.176.1 is released",
+   "summary": "OpenAI’s Codex changelog lists Codex CLI version 0.176.1 as a December 11 release. The available entry confirms the version and date but does not provide further details about its changes.",
+   "source_url": "https://learn.chatgpt.com/docs/changelog",
+   "published_date": "2026-12-11",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://learn.chatgpt.com/docs/changelog"
+   ],
+   "briefing": "2026-12-14"
+  },
   {
    "id": "622c21d527f9",
    "title": "OpenAI introduces GPT-6.3 Astra",
@@ -47,20 +90,6 @@
    "citations": [
     "https://learn.chatgpt.com/docs/changelog",
     "https://github.com/openai/codex/releases/tag/rust-v0.177.1"
-   ],
-   "briefing": "2026-12-13"
-  },
-  {
-   "id": "e51e248862a3",
-   "title": "Codex CLI 0.177.0 adds plugin search in Cloud",
-   "summary": "Codex CLI 0.177.0 added the ability to search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. This connects plugin discovery and selection to the Codex Cloud workflow.",
-   "source_url": "https://learn.chatgpt.com/docs/changelog",
-   "published_date": "2026-12-11",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://learn.chatgpt.com/docs/changelog"
    ],
    "briefing": "2026-12-13"
   },
