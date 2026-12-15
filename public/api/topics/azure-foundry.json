@@ -2,8 +2,23 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 37,
+ "count": 38,
  "items": [
+  {
+   "id": "f5668a5fcf55",
+   "title": "Microsoft Foundry plugin for the GitHub Copilot app reaches GA",
+   "summary": "Microsoft announced that the Microsoft Foundry plugin in the GitHub Copilot app is generally available. The integration brings Foundry agent creation, testing, and deployment into a Copilot-assisted workflow, making the Foundry development path accessible from the app.",
+   "source_url": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-ap/4571842",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blogs",
+    "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-ap/4571842"
+   ],
+   "briefing": "2026-12-15"
+  },
   {
    "id": "1ab5c6530c06",
    "title": "Azure Document Intelligence and Content Understanding unify in Foundry",

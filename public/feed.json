@@ -6,6 +6,54 @@
  "language": "en-GB",
  "items": [
   {
+   "id": "aidw-f5668a5fcf55",
+   "url": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-ap/4571842",
+   "title": "Microsoft Foundry plugin for the GitHub Copilot app reaches GA",
+   "content_text": "Microsoft announced that the Microsoft Foundry plugin in the GitHub Copilot app is generally available. The integration brings Foundry agent creation, testing, and deployment into a Copilot-assisted workflow, making the Foundry development path accessible from the app.",
+   "date_published": "2026-12-14T07:00:00Z",
+   "tags": [
+    "Azure AI & Microsoft Foundry",
+    "Microsoft",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-63861251f390",
+   "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-4",
+   "title": "GitHub Copilot CLI 1.0.126-4 updates Browser Use and fixes sign-in handling",
+   "content_text": "GitHub published Copilot CLI prerelease 1.0.126-4, updating Browser Use to version 0.4.0 with faster script execution, more reliable navigation, and browser authorization preserved across updates. It also fixes reuse of MCP OAuth sign-ins in headless server processes sharing COPILOT_HOME and changes account-wide request-limit handling to ask users to wait.",
+   "date_published": "2026-12-13T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-37b82e6ec4f8",
+   "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+   "title": "Claude can read VS Code terminal context to diagnose build failures",
+   "content_text": "Claude's VS Code integration can now read terminal context, letting users ask why a build failed without copying terminal output into their prompt. This makes build diagnosis more direct from the editor.",
+   "date_published": "2026-12-13T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-db8bf548d798",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "title": "Self-hosted Claude Managed Agents can now be paused",
+   "content_text": "Anthropic added the ability to pause an agent in self-hosted Claude Managed Agents. A pause interrupts its running sessions and refuses new work until it is unpaused, although some work may continue during the pause.",
+   "date_published": "2026-12-09T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
    "id": "aidw-4d64bf9561c2",
    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
    "title": "Video games found to hinder AI agents in cyberattack tests",
@@ -98,18 +146,6 @@
    "tags": [
     "OpenAI",
     "OpenAI",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-db8bf548d798",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "title": "Claude Enterprise Security Posture exits beta",
-   "content_text": "Security posture became generally available for Claude Enterprise organizations through the Compliance API. This moves the enterprise security-visibility capability beyond beta for organizational users.",
-   "date_published": "2026-12-09T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
     "feature update"
    ]
   },
@@ -1167,42 +1203,6 @@
     "AI news, innovation & trends",
     "Google",
     "model release"
-   ]
-  },
-  {
-   "id": "aidw-f2a693c6a944",
-   "url": "https://research.meta.ai/blog/muse-ember-1-1",
-   "title": "Meta updates Muse Ember for stronger agent and coding tasks at lower cost",
-   "content_text": "Meta released Muse Ember 1.1, describing stronger performance across agent, coding, and multimodal work at about half the cost per task of the previous version. It is available through Muse Code and Meta Model API, with introductory free access through December 15.",
-   "date_published": "2026-12-08T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Meta",
-    "model release"
-   ]
-  },
-  {
-   "id": "aidw-a894ca2c48eb",
-   "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
-   "title": "Azure Speech LLM expands to 103 languages across 166 locales",
-   "content_text": "Microsoft announced Azure Speech LLM 11-2026, expanding language coverage from 50 languages to 103 across 166 locales. The release adds coverage across several regions and improves handling of mixed-language and noisy audio, broadening the model’s transcription reach.",
-   "date_published": "2026-12-07T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "Microsoft",
-    "model release"
-   ]
-  },
-  {
-   "id": "aidw-37a337b441a1",
-   "url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019",
-   "title": "Microsoft highlights new Teach in Copilot capabilities for education",
-   "content_text": "Microsoft's December education update highlights new capabilities for Teach in Copilot and updates to the Study and Learn agent. The announcement signals new Copilot functionality for teaching and learning, though the available source excerpt does not detail the individual Teach changes.",
-   "date_published": "2026-12-08T07:00:00Z",
-   "tags": [
-    "Microsoft Copilot & Microsoft 365",
-    "Microsoft",
-    "feature update"
    ]
   }
  ]

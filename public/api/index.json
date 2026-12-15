@@ -1,9 +1,9 @@
 {
  "name": "AI Daily Watch",
  "site": "https://anorthernman-developer.github.io/ai-daily-watch",
- "updated": "2026-12-14T07:12:26+00:00",
- "latest_briefing": "2026-12-14",
- "items_total": 800,
+ "updated": "2026-12-15T07:15:04+00:00",
+ "latest_briefing": "2026-12-15",
+ "items_total": 803,
  "topics": [
   {
    "key": "copilot-m365",
@@ -16,7 +16,7 @@
   {
    "key": "azure-foundry",
    "name": "Azure AI & Microsoft Foundry",
-   "count": 37,
+   "count": 38,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/azure-foundry.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/azure-foundry.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/azure-foundry/"
@@ -32,7 +32,7 @@
   {
    "key": "devtools-github-vscode",
    "name": "VS Code, GitHub & developer tools",
-   "count": 168,
+   "count": 169,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/devtools-github-vscode.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/devtools-github-vscode.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/devtools-github-vscode/"
@@ -40,7 +40,7 @@
   {
    "key": "anthropic-claude",
    "name": "Anthropic & Claude",
-   "count": 112,
+   "count": 113,
    "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/topics/anthropic-claude.json",
    "rss": "https://anorthernman-developer.github.io/ai-daily-watch/feeds/anthropic-claude.xml",
    "page": "https://anorthernman-developer.github.io/ai-daily-watch/topics/anthropic-claude/"
@@ -71,6 +71,12 @@
   }
  ],
  "briefings": [
+  {
+   "date": "2026-12-15",
+   "count": 4,
+   "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/digests/2026-12-15.json",
+   "page": "https://anorthernman-developer.github.io/ai-daily-watch/briefings/2026-12-15/"
+  },
   {
    "date": "2026-12-14",
    "count": 9,

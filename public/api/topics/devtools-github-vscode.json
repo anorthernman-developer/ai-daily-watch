@@ -2,8 +2,22 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 168,
+ "count": 169,
  "items": [
+  {
+   "id": "63861251f390",
+   "title": "GitHub Copilot CLI 1.0.126-4 updates Browser Use and fixes sign-in handling",
+   "summary": "GitHub published Copilot CLI prerelease 1.0.126-4, updating Browser Use to version 0.4.0 with faster script execution, more reliable navigation, and browser authorization preserved across updates. It also fixes reuse of MCP OAuth sign-ins in headless server processes sharing COPILOT_HOME and changes account-wide request-limit handling to ask users to wait.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-4",
+   "published_date": "2026-12-13",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases/tag/v1.0.126-4"
+   ],
+   "briefing": "2026-12-15"
+  },
   {
    "id": "8cdd2b0beb50",
    "title": "Decision models enter public preview in GitHub Copilot",

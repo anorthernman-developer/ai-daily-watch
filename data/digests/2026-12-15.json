@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T07:15:04+00:00",
+ "count": 4,
+ "items": [
+  {
+   "title": "Microsoft Foundry plugin for the GitHub Copilot app reaches GA",
+   "summary": "Microsoft announced that the Microsoft Foundry plugin in the GitHub Copilot app is generally available. The integration brings Foundry agent creation, testing, and deployment into a Copilot-assisted workflow, making the Foundry development path accessible from the app.",
+   "source_url": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-ap/4571842",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "feature update",
+   "citations": [
+    "https://techcommunity.microsoft.com/blogs",
+    "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-ap/4571842"
+   ],
+   "topic": "azure-foundry",
+   "event_date": "2026-12-14",
+   "id": "f5668a5fcf55"
+  },
+  {
+   "title": "GitHub Copilot CLI 1.0.126-4 updates Browser Use and fixes sign-in handling",
+   "summary": "GitHub published Copilot CLI prerelease 1.0.126-4, updating Browser Use to version 0.4.0 with faster script execution, more reliable navigation, and browser authorization preserved across updates. It also fixes reuse of MCP OAuth sign-ins in headless server processes sharing COPILOT_HOME and changes account-wide request-limit handling to ask users to wait.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-4",
+   "published_date": "2026-12-13",
+   "company": "GitHub",
+   "category": "feature update",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases/tag/v1.0.126-4"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-14",
+   "id": "63861251f390"
+  },
+  {
+   "title": "Self-hosted Claude Managed Agents can now be paused",
+   "summary": "Anthropic added the ability to pause an agent in self-hosted Claude Managed Agents. A pause interrupts its running sessions and refuses new work until it is unpaused, although some work may continue during the pause.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-09",
+   "id": "db8bf548d798"
+  },
+  {
+   "title": "Claude can read VS Code terminal context to diagnose build failures",
+   "summary": "Claude's VS Code integration can now read terminal context, letting users ask why a build failed without copying terminal output into their prompt. This makes build diagnosis more direct from the editor.",
+   "source_url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+   "published_date": "2026-12-13",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-14",
+   "id": "37b82e6ec4f8"
+  }
+ ]
+}
