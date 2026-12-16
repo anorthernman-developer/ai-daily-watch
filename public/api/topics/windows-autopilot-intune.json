@@ -2,8 +2,23 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 45,
+ "count": 46,
  "items": [
+  {
+   "id": "7cd62cb7b81e",
+   "title": "Microsoft releases new Windows 11 Insider preview builds",
+   "summary": "Microsoft released new Windows 11 Insider preview builds for the Beta and Experimental (Future Platforms) channels and posted the release notes on the Windows Insider Blog while Learn publishing was unavailable. The announcement covers three build releases, including Beta 26H1; the accompanying changes include accessibility and File Explorer improvements.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026",
+    "https://www.thurrott.com/windows/windows-11/344907/microsoft-releases-three-new-windows-11-insider-builds"
+   ],
+   "briefing": "2026-12-16"
+  },
   {
    "id": "f758e443dbd2",
    "title": "Windows 11 version 26H2 becomes available to all eligible devices",

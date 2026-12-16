@@ -2,8 +2,50 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 104,
+ "count": 107,
  "items": [
+  {
+   "id": "a4534d543522",
+   "title": "Google research examines how scientists use Gemini and other AI tools",
+   "summary": "Google published research on how scientists use AI, combining more than one million de-identified science interactions from Gemini products with Antigravity workflows, specialized science tools and a survey of researchers. The work was co-led with Google DeepMind’s AGI Economics Director and provides evidence about where AI is being used in scientific discovery.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "published_date": "2026-12-15",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "aaba4e5903a3",
+   "title": "ATLAS 2.0 analyzes 60 million AI interactions including Gemini use",
+   "summary": "Google released findings from ATLAS 2.0, analyzing 60 million de-identified interactions across the Gemini app, Search AI Mode and the Gemini API in 151 countries. The report offers a substantially expanded picture of how people and workers are using AI, including Google’s Gemini products.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+   "published_date": "2026-12-15",
+   "company": "Google",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "e1b0f97351f1",
+   "title": "Gemini Live gains proactive personal-agent capabilities",
+   "summary": "Google announced a major upgrade that makes Gemini Live more proactive and agentic, extending it beyond voice conversation toward help that can take action while users talk. The update began rolling out for free in the Gemini app on Android and iOS.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "published_date": "2026-12-14",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+   ],
+   "briefing": "2026-12-16"
+  },
   {
    "id": "34019ad79910",
    "title": "Google DeepMind presents models for easing power-grid congestion",

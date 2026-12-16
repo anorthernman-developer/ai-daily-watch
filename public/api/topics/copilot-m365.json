@@ -2,8 +2,22 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 53,
+ "count": 54,
  "items": [
+  {
+   "id": "3345388c4d99",
+   "title": "Copilot Cowork adds administrator controls for local browser actions",
+   "summary": "Microsoft's December Copilot Cowork updates say administrators can control who uses local browser actions in Edge and which sites those actions may access. This adds more granular governance over Cowork's browser-based tasks.",
+   "source_url": "https://learn.microsoft.com/en-us/copilot/cowork/whats-new",
+   "published_date": "2026-12-15",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://learn.microsoft.com/en-us/copilot/cowork/whats-new"
+   ],
+   "briefing": "2026-12-16"
+  },
   {
    "id": "95074ae4004b",
    "title": "Microsoft explains how Copilot connectors bring on-premises knowledge into Copilot",

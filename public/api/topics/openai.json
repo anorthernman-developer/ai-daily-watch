@@ -2,8 +2,139 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 101,
+ "count": 109,
  "items": [
+  {
+   "id": "6276ecf02783",
+   "title": "OpenAI reports accelerating enterprise AI use and a widening gap",
+   "summary": "OpenAI published a report saying enterprise AI use more than doubled in 2026 and agents spread across industries. The report discusses how leading firms work with AI and preparation for agentic enterprises in 2027.",
+   "source_url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published_date": "2026-12-15",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/enterprise-ai-in-2027"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "596894ac2d3e",
+   "title": "OpenAI and NORAD bring holiday activities to ChatGPT",
+   "summary": "OpenAI and NORAD continued their collaboration with a Holiday Workshop experience in ChatGPT featuring activities to dress an elf, design a toy, and create a holiday story. The collaboration adds family-oriented creative activities to the NORAD Tracks Santa experience.",
+   "source_url": "https://openai.com/index/norad-tracks-santa-2026",
+   "published_date": "2026-12-14",
+   "company": "OpenAI and NORAD",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/norad-tracks-santa-2026"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "6b47347d51fb",
+   "title": "OpenAI essay considers insurance for frontier AI-agent risks",
+   "summary": "An OpenAI-published essay by Dean Ball explores whether insurers could use independent assessments to price the risk of losing control of frontier AI agents in research labs. It brings insurance-based risk assessment into discussion of frontier-agent oversight.",
+   "source_url": "https://openai.com/index/is-insurance-the-answer",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "763f7b94f118",
+   "title": "OpenAI says it will keep recursive self-improvement under human direction",
+   "summary": "OpenAI outlined an approach to keeping AI research understandable and under human direction, including human review of evidence and safety cases before research is scaled or deployed. It said it is not pursuing full recursive self-improvement, in which AI systems develop successive generations without human assessment.",
+   "source_url": "https://openai.com/index/preserving-human-understanding",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/preserving-human-understanding",
+    "https://openai.com/news/rss.xml"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "9c6dcac455d4",
+   "title": "CodeRabbit designer takes ideas to production with Codex",
+   "summary": "OpenAI highlighted CodeRabbit designer Isabella Wang’s use of Codex to turn design ideas into production software, including her first production change and customer-facing animation. The story shows Codex supporting software development beyond engineering roles.",
+   "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "https://openai.com/news/rss.xml"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "a05cb07b4c06",
+   "title": "OpenAI launches Skydive for real-time Mac computer use",
+   "summary": "OpenAI introduced Skydive, a real-time computer-use interface that lets users direct their Mac by voice or text while watching, guiding, and changing its actions. It began rolling out in the ChatGPT macOS app to Pro users outside the EEA, UK, and Switzerland, and to Business Premium users globally.",
+   "source_url": "https://openai.com/index/meet-skydive/",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/meet-skydive/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "b14c2b6f4293",
+   "title": "OpenAI details how MIXI teams build software with Codex",
+   "summary": "OpenAI profiled how Japanese technology company MIXI uses Codex to test mobile games and help teams build software prototypes, including work by employees outside engineering. The story illustrates Codex adoption across varied product and experimentation workflows.",
+   "source_url": "https://openai.com/business/customer-stories/mixi-codex",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/business/customer-stories/mixi-codex",
+    "https://openai.com/news/rss.xml"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT combines Chat and Work in one conversation",
+   "summary": "OpenAI brought Chat and Work together so users can ask questions, create files, and take action on the web in one conversation, removing the need to switch between separate tabs. The change streamlines the ChatGPT workflow.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "e7d1442e1656",
+   "title": "Ollive AI uses OpenAI’s Decisions API and Codex for agent oversight",
+   "summary": "OpenAI profiled Ollive AI’s use of the Decisions API to flag potential policy violations and Codex to test fixes as it builds an insurance layer for AI liability. The case connects the API and Codex with a new agent-governance use case.",
+   "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+   ],
+   "briefing": "2026-12-16"
+  },
   {
    "id": "c0ce63c7f887",
    "title": "Codex CLI 0.177.4 changes composer-prediction access handling",
@@ -164,20 +295,6 @@
    "topic": "openai",
    "citations": [
     "https://status.openai.com/incidents/c2mx5gsw"
-   ],
-   "briefing": "2026-12-12"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT Images adds ordering for custom-designed merchandise",
-   "summary": "OpenAI added an option to order custom gifts featuring designs created with ChatGPT Images. The U.S.-only rollout lets users select a product and check out through its printing and shipping partner, Fourthwall.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-12-10",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-12-12"
   },

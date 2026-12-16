@@ -2,8 +2,38 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 38,
+ "count": 40,
  "items": [
+  {
+   "id": "3f1d3c12ab72",
+   "title": "GPT-image-2.6 Flare and Sunburst begin rolling out in Microsoft Foundry",
+   "summary": "Microsoft announced the rollout of GPT-image-2.6 Flare and GPT-image-2.6 Sunburst in Microsoft Foundry as Global Standard deployments. The models add direct SVG export, markup-guided image editing, and controls for image detail, expanding the image-generation options available to Azure developers.",
+   "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-gpt-image-2-6-flare-and-sunburst-in-microsoft-foundry/4582107",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/tag/ai",
+    "https://www.zeniteq.com/news/microsoft-foundry-rolls-out-gpt-image-2-6-with-svg-export-jdtb4e",
+    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-gpt-image-2-6-flare-and-sunburst-in-microsoft-foundry/4582107"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "ccc9f63db26b",
+   "title": "Azure AI AgentServer Core 2.4.0 improves resilient-task recovery",
+   "summary": "Azure AI AgentServer Core 2.4.0 adds deferral of resilient tasks during memory snapshot capture and permits submissions from the after-restore handler, with automatic recovery starting after that callback. These changes improve recovery behavior for Foundry agent workloads.",
+   "source_url": "https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/agentserver/azure-ai-agentserver-core/CHANGELOG.md",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/agentserver/azure-ai-agentserver-core/CHANGELOG.md"
+   ],
+   "briefing": "2026-12-16"
+  },
   {
    "id": "f5668a5fcf55",
    "title": "Microsoft Foundry plugin for the GitHub Copilot app reaches GA",

@@ -2,8 +2,164 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 113,
+ "count": 123,
  "items": [
+  {
+   "id": "4bea77cb7ad8",
+   "title": "Anthropic begins publishing Economic Index data monthly",
+   "summary": "Anthropic’s December Economic Index release establishes monthly data publication, with releases planned about 45 days after each month ends. The datasets cover Chat and Cowork, the first-party API, and Claude Code, providing more frequent data for researchers and policymakers studying Claude usage.",
+   "source_url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+   "published_date": "2026-12-15",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "ba69678fc758",
+   "title": "Anthropic reports evidence from scaling internal agent teams",
+   "summary": "Anthropic’s study describes internal agent teams and reports that its most-used platform ran about 43,000 agents at once by October 2026, compared with about 5,300 employees. It finds that larger teams can reach comparable performance faster across tested tasks and reports an early drug-development test in which 100 agents matched a 10-agent team’s predicted antibody-design quality in about half the time.",
+   "source_url": "https://www.anthropic.com/institute/scaling-agents",
+   "published_date": "2026-12-15",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/institute/scaling-agents"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "0cf8f271a899",
+   "title": "Claude Enterprise Plugins API becomes generally available",
+   "summary": "Enterprise administrators can use the Plugins API to inventory plugins, publish plugin versions, choose which version members receive, and control access. The API leaving beta enables organizations to manage plugin lifecycle through their own tools and release pipelines.",
+   "source_url": "https://claude.com/changelog/plugins-api-is-generally-available",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/plugins-api-is-generally-available"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "0d85f8c3f3c7",
+   "title": "Anthropic launches a Claude reseller program in Japan and Korea",
+   "summary": "Anthropic introduced a reseller program for the Claude Partner Network with nine initial partners in Japan and South Korea. Resellers will sell Claude and hold the customer commercial relationship, helping provide local-language and local-currency sales through established partner relationships.",
+   "source_url": "https://claude.com/resources/articles/introducing-reseller-program",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "partnership/deal",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/introducing-reseller-program"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "24f657245c39",
+   "title": "Claude adds an organization Home page for administrators",
+   "summary": "The Home page gives Team and Enterprise administrators one place to see recommended next steps for their organization. It became generally available on those plans, with rollout starting December 14.",
+   "source_url": "https://claude.com/changelog/home-in-organization-settings",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/home-in-organization-settings"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "552227d0622e",
+   "title": "Claude beta lets users create Home Screen widgets by asking Claude",
+   "summary": "The Claude app for iPhone, iPad, and Android now lets users ask Claude to create a personal Home Screen widget. The beta is available to Pro, Max, and Ultra subscribers, extending Claude-generated experiences onto mobile home screens.",
+   "source_url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/home-screen-widgets-from-claude"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "77b4c83c9334",
+   "title": "Claude users can move chats into private projects",
+   "summary": "Claude introduced beta support for moving a user’s own chats into private projects. The feature is available on Pro, Max, and Ultra plans, making it easier to organize existing conversations within project workspaces.",
+   "source_url": "https://claude.com/changelog/move-chats-into-projects",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/move-chats-into-projects"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "b8571cc3464b",
+   "title": "Claude Enterprise adds Auto model routing in beta",
+   "summary": "Eligible Enterprise administrators can enable Auto, which selects among Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5 and an effort level based on the first message in a new chat. Members can still switch models, and each chat is billed at the selected model’s standard rate.",
+   "source_url": "https://claude.com/changelog/auto-model-router-beta",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/auto-model-router-beta"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "cdc4b529722d",
+   "title": "Claude Code 2.1.347 adds a code-review evaluation builder and safety controls",
+   "summary": "Claude Code 2.1.347 adds the beta /eval-builder to test code reviews against past pull requests and introduces new prompts when auto mode blocks an action. The release also adds protections against deleting critical system locations and session handoff to Claude Desktop for API-key and Console users.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "e99431319120",
+   "title": "Claude Design is now built into Claude",
+   "summary": "Claude Design can now be used inside a Claude conversation, Claude Code, or the Artifacts page, and new designs open on a full canvas. Anthropic closed the separate claude.ai/design site, consolidating design work into Claude.",
+   "source_url": "https://claude.com/changelog/claude-design-built-into-claude",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/claude-design-built-into-claude"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Workload Authorization Grant beta expands to self-hosted Claude Managed Agents",
+   "summary": "Anthropic added beta support for Workload Authorization Grants to self-hosted Claude Managed Agents. Each agent can obtain its own OAuth access token and call MCP servers protected by an authorization server, instead of using a token supplied and stored by the customer.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-16"
+  },
   {
    "id": "37b82e6ec4f8",
    "title": "Claude can read VS Code terminal context to diagnose build failures",
@@ -16,20 +172,6 @@
    "citations": [
     "https://claude.com/changelog",
     "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
-   ],
-   "briefing": "2026-12-15"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Self-hosted Claude Managed Agents can now be paused",
-   "summary": "Anthropic added the ability to pause an agent in self-hosted Claude Managed Agents. A pause interrupts its running sessions and refuses new work until it is unpaused, although some work may continue during the pause.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-09",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-15"
   },

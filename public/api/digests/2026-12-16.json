@@ -1,0 +1,565 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T07:12:21+00:00",
+ "count": 39,
+ "items": [
+  {
+   "id": "3345388c4d99",
+   "title": "Copilot Cowork adds administrator controls for local browser actions",
+   "summary": "Microsoft's December Copilot Cowork updates say administrators can control who uses local browser actions in Edge and which sites those actions may access. This adds more granular governance over Cowork's browser-based tasks.",
+   "source_url": "https://learn.microsoft.com/en-us/copilot/cowork/whats-new",
+   "published_date": "2026-12-15",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://learn.microsoft.com/en-us/copilot/cowork/whats-new"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "3f1d3c12ab72",
+   "title": "GPT-image-2.6 Flare and Sunburst begin rolling out in Microsoft Foundry",
+   "summary": "Microsoft announced the rollout of GPT-image-2.6 Flare and GPT-image-2.6 Sunburst in Microsoft Foundry as Global Standard deployments. The models add direct SVG export, markup-guided image editing, and controls for image detail, expanding the image-generation options available to Azure developers.",
+   "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-gpt-image-2-6-flare-and-sunburst-in-microsoft-foundry/4582107",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/tag/ai",
+    "https://www.zeniteq.com/news/microsoft-foundry-rolls-out-gpt-image-2-6-with-svg-export-jdtb4e",
+    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-gpt-image-2-6-flare-and-sunburst-in-microsoft-foundry/4582107"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "ccc9f63db26b",
+   "title": "Azure AI AgentServer Core 2.4.0 improves resilient-task recovery",
+   "summary": "Azure AI AgentServer Core 2.4.0 adds deferral of resilient tasks during memory snapshot capture and permits submissions from the after-restore handler, with automatic recovery starting after that callback. These changes improve recovery behavior for Foundry agent workloads.",
+   "source_url": "https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/agentserver/azure-ai-agentserver-core/CHANGELOG.md",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/agentserver/azure-ai-agentserver-core/CHANGELOG.md"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "7cd62cb7b81e",
+   "title": "Microsoft releases new Windows 11 Insider preview builds",
+   "summary": "Microsoft released new Windows 11 Insider preview builds for the Beta and Experimental (Future Platforms) channels and posted the release notes on the Windows Insider Blog while Learn publishing was unavailable. The announcement covers three build releases, including Beta 26H1; the accompanying changes include accessibility and File Explorer improvements.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026",
+    "https://www.thurrott.com/windows/windows-11/344907/microsoft-releases-three-new-windows-11-insider-builds"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "0714110f4961",
+   "title": "Aspire introduces a Go AppHost",
+   "summary": "Microsoft Aspire published a developer announcement introducing a Go AppHost, extending Aspire’s application-hosting approach to Go projects. The item brings Go developers into the Aspire development workflow.",
+   "source_url": "https://devblogs.microsoft.com/aspire/aspire-go-apphost/",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/aspire/aspire-go-apphost/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "2693b236a285",
+   "title": "npm plans to end direct publishing with bypass-2FA tokens",
+   "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens that bypass two-factor authentication, and says it will expire tokens with direct-publishing access when the change takes effect. CI workflows can migrate to trusted publishing or use staged publishing with maintainer approval, while direct publishing with 2FA remains available.",
+   "source_url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+   "published_date": "2026-12-14",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "4d2cb8b53a01",
+   "title": "GitHub adds a webhook for completed code-scanning SARIF uploads",
+   "summary": "GitHub introduced a public-preview `code_scanning_analysis` webhook that emits a completed event when SARIF processing succeeds or fails. Integrations can use it instead of polling, and the payload can include analysis API details, sanitized errors, and GitHub Actions workflow-run information.",
+   "source_url": "https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion/",
+   "published_date": "2026-12-14",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "7be95c5f7be0",
+   "title": "Copilot CLI 1.0.126 adds model and reasoning-summary controls",
+   "summary": "GitHub’s Copilot CLI 1.0.126 release adds GPT-6.3 Astra to the model picker for accounts with access and introduces a `reasoningSummary` setting for automatic, concise, detailed, or no reasoning summaries. The release also notes improvements to shared MCP OAuth sign-ins and Browser Use.",
+   "source_url": "https://github.com/github/copilot-cli/releases",
+   "published_date": "2026-12-14",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "b4758de8f7ae",
+   "title": "VS Code lets developers attach debug sessions to chat",
+   "summary": "The Visual Studio Code account announced that a debug session can now be attached to chat. Agents can use the call stack, variables, breakpoints, and other debugging context to diagnose and fix bugs.",
+   "source_url": "https://x.com/code/status/2132508916307120636",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://x.com/code/status/2132508916307120636"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "d0687ad5772f",
+   "title": "GitHub package firewall extends policy checks to PyPI",
+   "summary": "GitHub package firewall now checks Python packages pulled from PyPI against enterprise package policies, extending protection previously available for npm packages. Administrators can allow or block packages and review exception requests, while packages that violate policy are blocked automatically.",
+   "source_url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+   "published_date": "2026-12-14",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "f53ea3b60c5a",
+   "title": "GitHub Copilot gains access to Microsoft IQ enterprise context",
+   "summary": "Microsoft described how Microsoft IQ—comprising Work IQ, Foundry IQ, Fabric IQ, and Web IQ—brings authorized enterprise context to agents including GitHub Copilot. The post highlights Work IQ in Copilot, connecting organizational context with the coding assistant.",
+   "source_url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "c1c3550a5101",
+   "title": "Dependabot version updates become triggerable through the REST API",
+   "summary": "GitHub made REST API triggers for Dependabot version updates generally available on GitHub.com for all plans. The API can trigger a single `dependabot.yml` entry or a multi-ecosystem group, and support is planned for GitHub Enterprise Server 3.25.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Workload Authorization Grant beta expands to self-hosted Claude Managed Agents",
+   "summary": "Anthropic added beta support for Workload Authorization Grants to self-hosted Claude Managed Agents. Each agent can obtain its own OAuth access token and call MCP servers protected by an authorization server, instead of using a token supplied and stored by the customer.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-09",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "0cf8f271a899",
+   "title": "Claude Enterprise Plugins API becomes generally available",
+   "summary": "Enterprise administrators can use the Plugins API to inventory plugins, publish plugin versions, choose which version members receive, and control access. The API leaving beta enables organizations to manage plugin lifecycle through their own tools and release pipelines.",
+   "source_url": "https://claude.com/changelog/plugins-api-is-generally-available",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/plugins-api-is-generally-available"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "0d85f8c3f3c7",
+   "title": "Anthropic launches a Claude reseller program in Japan and Korea",
+   "summary": "Anthropic introduced a reseller program for the Claude Partner Network with nine initial partners in Japan and South Korea. Resellers will sell Claude and hold the customer commercial relationship, helping provide local-language and local-currency sales through established partner relationships.",
+   "source_url": "https://claude.com/resources/articles/introducing-reseller-program",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "partnership/deal",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/introducing-reseller-program"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "24f657245c39",
+   "title": "Claude adds an organization Home page for administrators",
+   "summary": "The Home page gives Team and Enterprise administrators one place to see recommended next steps for their organization. It became generally available on those plans, with rollout starting December 14.",
+   "source_url": "https://claude.com/changelog/home-in-organization-settings",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/home-in-organization-settings"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "552227d0622e",
+   "title": "Claude beta lets users create Home Screen widgets by asking Claude",
+   "summary": "The Claude app for iPhone, iPad, and Android now lets users ask Claude to create a personal Home Screen widget. The beta is available to Pro, Max, and Ultra subscribers, extending Claude-generated experiences onto mobile home screens.",
+   "source_url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/home-screen-widgets-from-claude"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "77b4c83c9334",
+   "title": "Claude users can move chats into private projects",
+   "summary": "Claude introduced beta support for moving a user’s own chats into private projects. The feature is available on Pro, Max, and Ultra plans, making it easier to organize existing conversations within project workspaces.",
+   "source_url": "https://claude.com/changelog/move-chats-into-projects",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/move-chats-into-projects"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "b8571cc3464b",
+   "title": "Claude Enterprise adds Auto model routing in beta",
+   "summary": "Eligible Enterprise administrators can enable Auto, which selects among Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5 and an effort level based on the first message in a new chat. Members can still switch models, and each chat is billed at the selected model’s standard rate.",
+   "source_url": "https://claude.com/changelog/auto-model-router-beta",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/auto-model-router-beta"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "cdc4b529722d",
+   "title": "Claude Code 2.1.347 adds a code-review evaluation builder and safety controls",
+   "summary": "Claude Code 2.1.347 adds the beta /eval-builder to test code reviews against past pull requests and introduces new prompts when auto mode blocks an action. The release also adds protections against deleting critical system locations and session handoff to Claude Desktop for API-key and Console users.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "e99431319120",
+   "title": "Claude Design is now built into Claude",
+   "summary": "Claude Design can now be used inside a Claude conversation, Claude Code, or the Artifacts page, and new designs open on a full canvas. Anthropic closed the separate claude.ai/design site, consolidating design work into Claude.",
+   "source_url": "https://claude.com/changelog/claude-design-built-into-claude",
+   "published_date": "2026-12-14",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/claude-design-built-into-claude"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "4bea77cb7ad8",
+   "title": "Anthropic begins publishing Economic Index data monthly",
+   "summary": "Anthropic’s December Economic Index release establishes monthly data publication, with releases planned about 45 days after each month ends. The datasets cover Chat and Cowork, the first-party API, and Claude Code, providing more frequent data for researchers and policymakers studying Claude usage.",
+   "source_url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+   "published_date": "2026-12-15",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "ba69678fc758",
+   "title": "Anthropic reports evidence from scaling internal agent teams",
+   "summary": "Anthropic’s study describes internal agent teams and reports that its most-used platform ran about 43,000 agents at once by October 2026, compared with about 5,300 employees. It finds that larger teams can reach comparable performance faster across tested tasks and reports an early drug-development test in which 100 agents matched a 10-agent team’s predicted antibody-design quality in about half the time.",
+   "source_url": "https://www.anthropic.com/institute/scaling-agents",
+   "published_date": "2026-12-15",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/institute/scaling-agents"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "596894ac2d3e",
+   "title": "OpenAI and NORAD bring holiday activities to ChatGPT",
+   "summary": "OpenAI and NORAD continued their collaboration with a Holiday Workshop experience in ChatGPT featuring activities to dress an elf, design a toy, and create a holiday story. The collaboration adds family-oriented creative activities to the NORAD Tracks Santa experience.",
+   "source_url": "https://openai.com/index/norad-tracks-santa-2026",
+   "published_date": "2026-12-14",
+   "company": "OpenAI and NORAD",
+   "category": "partnership/deal",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/norad-tracks-santa-2026"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "6b47347d51fb",
+   "title": "OpenAI essay considers insurance for frontier AI-agent risks",
+   "summary": "An OpenAI-published essay by Dean Ball explores whether insurers could use independent assessments to price the risk of losing control of frontier AI agents in research labs. It brings insurance-based risk assessment into discussion of frontier-agent oversight.",
+   "source_url": "https://openai.com/index/is-insurance-the-answer",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "763f7b94f118",
+   "title": "OpenAI says it will keep recursive self-improvement under human direction",
+   "summary": "OpenAI outlined an approach to keeping AI research understandable and under human direction, including human review of evidence and safety cases before research is scaled or deployed. It said it is not pursuing full recursive self-improvement, in which AI systems develop successive generations without human assessment.",
+   "source_url": "https://openai.com/index/preserving-human-understanding",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/preserving-human-understanding",
+    "https://openai.com/news/rss.xml"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "9c6dcac455d4",
+   "title": "CodeRabbit designer takes ideas to production with Codex",
+   "summary": "OpenAI highlighted CodeRabbit designer Isabella Wang’s use of Codex to turn design ideas into production software, including her first production change and customer-facing animation. The story shows Codex supporting software development beyond engineering roles.",
+   "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "https://openai.com/news/rss.xml"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "a05cb07b4c06",
+   "title": "OpenAI launches Skydive for real-time Mac computer use",
+   "summary": "OpenAI introduced Skydive, a real-time computer-use interface that lets users direct their Mac by voice or text while watching, guiding, and changing its actions. It began rolling out in the ChatGPT macOS app to Pro users outside the EEA, UK, and Switzerland, and to Business Premium users globally.",
+   "source_url": "https://openai.com/index/meet-skydive/",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/meet-skydive/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "b14c2b6f4293",
+   "title": "OpenAI details how MIXI teams build software with Codex",
+   "summary": "OpenAI profiled how Japanese technology company MIXI uses Codex to test mobile games and help teams build software prototypes, including work by employees outside engineering. The story illustrates Codex adoption across varied product and experimentation workflows.",
+   "source_url": "https://openai.com/business/customer-stories/mixi-codex",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/business/customer-stories/mixi-codex",
+    "https://openai.com/news/rss.xml"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT combines Chat and Work in one conversation",
+   "summary": "OpenAI brought Chat and Work together so users can ask questions, create files, and take action on the web in one conversation, removing the need to switch between separate tabs. The change streamlines the ChatGPT workflow.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "e7d1442e1656",
+   "title": "Ollive AI uses OpenAI’s Decisions API and Codex for agent oversight",
+   "summary": "OpenAI profiled Ollive AI’s use of the Decisions API to flag potential policy violations and Codex to test fixes as it builds an insurance layer for AI liability. The case connects the API and Codex with a new agent-governance use case.",
+   "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "6276ecf02783",
+   "title": "OpenAI reports accelerating enterprise AI use and a widening gap",
+   "summary": "OpenAI published a report saying enterprise AI use more than doubled in 2026 and agents spread across industries. The report discusses how leading firms work with AI and preparation for agentic enterprises in 2027.",
+   "source_url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published_date": "2026-12-15",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/enterprise-ai-in-2027"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "e1b0f97351f1",
+   "title": "Gemini Live gains proactive personal-agent capabilities",
+   "summary": "Google announced a major upgrade that makes Gemini Live more proactive and agentic, extending it beyond voice conversation toward help that can take action while users talk. The update began rolling out for free in the Gemini app on Android and iOS.",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "published_date": "2026-12-14",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "a4534d543522",
+   "title": "Google research examines how scientists use Gemini and other AI tools",
+   "summary": "Google published research on how scientists use AI, combining more than one million de-identified science interactions from Gemini products with Antigravity workflows, specialized science tools and a survey of researchers. The work was co-led with Google DeepMind’s AGI Economics Director and provides evidence about where AI is being used in scientific discovery.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "published_date": "2026-12-15",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "aaba4e5903a3",
+   "title": "ATLAS 2.0 analyzes 60 million AI interactions including Gemini use",
+   "summary": "Google released findings from ATLAS 2.0, analyzing 60 million de-identified interactions across the Gemini app, Search AI Mode and the Gemini API in 151 countries. The report offers a substantially expanded picture of how people and workers are using AI, including Google’s Gemini products.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+   "published_date": "2026-12-15",
+   "company": "Google",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "5e22ab581a00",
+   "title": "Perplexity discloses Nvidia-backed funding at a $35 billion valuation",
+   "summary": "Perplexity disclosed that its latest funding round closed at a $35 billion valuation with substantial backing from Nvidia; the funding amount was not specified in the report. The disclosure signals continued investor commitment to a major AI search company at a very high valuation.",
+   "source_url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+   "published_date": "2026-12-14",
+   "company": "Perplexity",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "742859f1a4ed",
+   "title": "DeepSeek releases V4.1-Flash-1214 with improved agent capabilities",
+   "summary": "DeepSeek released V4.1-Flash-1214 across its web, app, and API services, citing stronger agentic capabilities and faster task completion through parallel tool calls. The company also made the model weights available as an open release, expanding developer access to the updated model.",
+   "source_url": "https://x.com/deepseek_ai/status/2132452693746864478",
+   "published_date": "2026-12-14",
+   "company": "DeepSeek",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://x.com/deepseek_ai/status/2132452693746864478",
+    "https://x.com/deepseek_ai/status/2132452707676094917"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "9c625edf745d",
+   "title": "Google introduces a proactive Gemini agent for everyday tasks",
+   "summary": "Google introduced a new Gemini agent that connects with services such as Gmail, Calendar, and Drive to research or monitor products, place orders, and handle other tasks. It marks a move toward a proactive assistant that can act across personal apps and the web.",
+   "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "published_date": "2026-12-14",
+   "company": "Google",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "d23152bb1320",
+   "title": "UK regulator orders Meta to keep WhatsApp open to rival AI agents",
+   "summary": "The CMA imposed interim measures requiring Meta to allow rival AI assistants and agents to continue operating through WhatsApp while the regulator investigates possible competition-law violations. The order is a consequential intervention in how third-party agents can reach users through a major messaging platform.",
+   "source_url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+   "published_date": "2026-12-14",
+   "company": "UK Competition and Markets Authority",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+    "https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf"
+   ],
+   "briefing": "2026-12-16"
+  }
+ ]
+}

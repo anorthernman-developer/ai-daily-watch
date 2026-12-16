@@ -2,8 +2,120 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 169,
+ "count": 176,
  "items": [
+  {
+   "id": "c1c3550a5101",
+   "title": "Dependabot version updates become triggerable through the REST API",
+   "summary": "GitHub made REST API triggers for Dependabot version updates generally available on GitHub.com for all plans. The API can trigger a single `dependabot.yml` entry or a multi-ecosystem group, and support is planned for GitHub Enterprise Server 3.25.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "0714110f4961",
+   "title": "Aspire introduces a Go AppHost",
+   "summary": "Microsoft Aspire published a developer announcement introducing a Go AppHost, extending Aspire’s application-hosting approach to Go projects. The item brings Go developers into the Aspire development workflow.",
+   "source_url": "https://devblogs.microsoft.com/aspire/aspire-go-apphost/",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/aspire/aspire-go-apphost/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "2693b236a285",
+   "title": "npm plans to end direct publishing with bypass-2FA tokens",
+   "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens that bypass two-factor authentication, and says it will expire tokens with direct-publishing access when the change takes effect. CI workflows can migrate to trusted publishing or use staged publishing with maintainer approval, while direct publishing with 2FA remains available.",
+   "source_url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+   "published_date": "2026-12-14",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "4d2cb8b53a01",
+   "title": "GitHub adds a webhook for completed code-scanning SARIF uploads",
+   "summary": "GitHub introduced a public-preview `code_scanning_analysis` webhook that emits a completed event when SARIF processing succeeds or fails. Integrations can use it instead of polling, and the payload can include analysis API details, sanitized errors, and GitHub Actions workflow-run information.",
+   "source_url": "https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion/",
+   "published_date": "2026-12-14",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "7be95c5f7be0",
+   "title": "Copilot CLI 1.0.126 adds model and reasoning-summary controls",
+   "summary": "GitHub’s Copilot CLI 1.0.126 release adds GPT-6.3 Astra to the model picker for accounts with access and introduces a `reasoningSummary` setting for automatic, concise, detailed, or no reasoning summaries. The release also notes improvements to shared MCP OAuth sign-ins and Browser Use.",
+   "source_url": "https://github.com/github/copilot-cli/releases",
+   "published_date": "2026-12-14",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "b4758de8f7ae",
+   "title": "VS Code lets developers attach debug sessions to chat",
+   "summary": "The Visual Studio Code account announced that a debug session can now be attached to chat. Agents can use the call stack, variables, breakpoints, and other debugging context to diagnose and fix bugs.",
+   "source_url": "https://x.com/code/status/2132508916307120636",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://x.com/code/status/2132508916307120636"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "d0687ad5772f",
+   "title": "GitHub package firewall extends policy checks to PyPI",
+   "summary": "GitHub package firewall now checks Python packages pulled from PyPI against enterprise package policies, extending protection previously available for npm packages. Administrators can allow or block packages and review exception requests, while packages that violate policy are blocked automatically.",
+   "source_url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+   "published_date": "2026-12-14",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/"
+   ],
+   "briefing": "2026-12-16"
+  },
+  {
+   "id": "f53ea3b60c5a",
+   "title": "GitHub Copilot gains access to Microsoft IQ enterprise context",
+   "summary": "Microsoft described how Microsoft IQ—comprising Work IQ, Foundry IQ, Fabric IQ, and Web IQ—brings authorized enterprise context to agents including GitHub Copilot. The post highlights Work IQ in Copilot, connecting organizational context with the coding assistant.",
+   "source_url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/",
+   "published_date": "2026-12-14",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/"
+   ],
+   "briefing": "2026-12-16"
+  },
   {
    "id": "63861251f390",
    "title": "GitHub Copilot CLI 1.0.126-4 updates Browser Use and fixes sign-in handling",
@@ -678,20 +790,6 @@
    "topic": "devtools-github-vscode",
    "citations": [
     "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/"
-   ],
-   "briefing": "2026-11-28"
-  },
-  {
-   "id": "7be95c5f7be0",
-   "title": "GitHub publishes Copilot CLI v1.0.116",
-   "summary": "GitHub's Copilot CLI release listing shows version 1.0.116 published on November 25, with a listed change adding a build-time JSON Schema for extension manifests. The release adds another dated update to the CLI's release stream.",
-   "source_url": "https://github.com/github/copilot-cli/releases",
-   "published_date": "2026-11-25",
-   "company": "GitHub",
-   "category": "feature update",
-   "topic": "devtools-github-vscode",
-   "citations": [
-    "https://github.com/github/copilot-cli/releases"
    ],
    "briefing": "2026-11-28"
   },
