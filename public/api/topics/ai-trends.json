@@ -2,8 +2,154 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 184,
+ "count": 194,
  "items": [
+  {
+   "id": "c871c7e258dc",
+   "title": "Adobe adds an option to disable generative AI in Photoshop and Lightroom",
+   "summary": "Adobe is rolling out a setting in Creative Cloud apps including Photoshop and Lightroom that lets users turn off all generative AI features. The change adds user control over AI functionality in widely used creative software, amid concerns from some photographers about the integration of generative tools.",
+   "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+   "published_date": "2026-12-16",
+   "company": "Adobe",
+   "category": "feature update",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "3b90eb31b21f",
+   "title": "Cloudflare signs reported $8.6 billion AI computing deal",
+   "summary": "Cloudflare signed a seven-year AI computing agreement worth more than $8.6 billion with an unnamed U.S.-based AI company. The reported arrangement includes $7.9 billion for CPU infrastructure and more than $750 million in cloud services, underscoring the scale of long-term infrastructure spending to serve AI demand.",
+   "source_url": "http://telecom.economictimes.indiatimes.com/news/internet/cloudflare-signs-8-6-billion-ai-deal-raises-revenue-forecasts/136751931",
+   "published_date": "2026-12-15",
+   "company": "Cloudflare",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "http://telecom.economictimes.indiatimes.com/news/internet/cloudflare-signs-8-6-billion-ai-deal-raises-revenue-forecasts/136751931"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "3dbc9d27b5dc",
+   "title": "Goodfire raises $200 million for AI interpretability research",
+   "summary": "Goodfire announced a $200 million Series C to advance its work on understanding and aligning advanced AI models. The funding backs a company focused on interpretability, a research area with potential relevance to understanding and improving the safety of frontier systems.",
+   "source_url": "https://www.goodfire.com/blog/our-series-c",
+   "published_date": "2026-12-15",
+   "company": "Goodfire",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.eznewswire.com/newsroom/goodfire-raises-200m-series-c-ai-interpretability",
+    "https://www.goodfire.com/blog/our-series-c"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "5b1a88e67387",
+   "title": "Sakana AI open-sources its Sakana Code coding agent",
+   "summary": "Sakana AI launched Sakana Code, a coding agent whose core engine and command-line interface are open-sourced under Apache 2.0, alongside its Fugu Max v2 orchestration model. The agent is designed to use multiple models for software tasks, while the open release gives developers a way to inspect, extend, and run its core tooling.",
+   "source_url": "https://sakana.ai/sakana-code-release/",
+   "published_date": "2026-12-15",
+   "company": "Sakana AI",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://news.yahoo.co.jp/articles/e75c2e235015bf0e0af0b1df289d22e1bac5eb12",
+    "https://sakana.ai/sakana-code-release/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "5bd7598fafbd",
+   "title": "NVIDIA releases open Nemotron 3.5 Decision model for agents",
+   "summary": "NVIDIA released Nemotron 3.5 Decision, an open, customizable 8B model that returns choices and their probabilities for predefined options rather than generating ordinary prose. NVIDIA positions it for routine decisions within agent workflows, such as routing and security checks, potentially reserving larger models for more complex steps.",
+   "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+   "published_date": "2026-12-15",
+   "company": "NVIDIA",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "809a3077f821",
+   "title": "NVIDIA reportedly pauses shipments of several AI chips to China",
+   "summary": "TechCrunch, citing Reuters, reported that NVIDIA would suspend shipments to China of several AI chips, including the L20 and RTX Pro 6000D, and had canceled some planned December shipments of another chip. The reported move marks a significant change in supply to the Chinese market and could affect access to hardware used for AI inference and training.",
+   "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "published_date": "2026-12-15",
+   "company": "NVIDIA",
+   "category": "other",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "b4a7dbed6aa8",
+   "title": "Meta launches its Muse AI agent in India",
+   "summary": "Meta launched its Muse AI agent in India, where users can access it through WhatsApp and a dedicated app; the initial app rollout is limited to iOS. The expansion brings Meta’s task-oriented assistant to a major market with extensive WhatsApp use, even as the platform’s restrictions have disrupted distribution for rival agents.",
+   "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+   "published_date": "2026-12-15",
+   "company": "Meta",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.bellinghamherald.com/news/business/article318579899.html",
+    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "ba69678fc758",
+   "title": "Anthropic reports 43,000 agents running internally at once",
+   "summary": "Anthropic published an analysis of eight months of internal agent use, reporting that its most-used platform ran about 43,000 agents at once in October, compared with roughly 5,300 employees. The report also describes agents increasingly working in large teams and taking on longer tasks, offering rare operational evidence about enterprise-scale agent use while cautioning against equating activity with productivity.",
+   "source_url": "https://www.anthropic.com/institute/scaling-agents",
+   "published_date": "2026-12-15",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.anthropic.com/institute/scaling-agents",
+    "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "d2e5e381a1ad",
+   "title": "Google and MIT report on how scientists are using AI",
+   "summary": "Google, Google DeepMind, and MIT FutureTech published an analysis of scientific AI use based on more than one million AI interactions, 185,000 Antigravity research workflows, and a survey of over 1,600 scientists. The report offers new evidence about how AI and agentic workflows are entering scientific work, while documenting substantial differences in adoption across fields.",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+   "published_date": "2026-12-15",
+   "company": "Google, Google DeepMind, and MIT FutureTech",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "250fe17bbcbb",
+   "title": "OpenAI launches Skydive computer-use agent for Mac",
+   "summary": "OpenAI introduced Skydive in the ChatGPT macOS desktop app, letting users direct computer tasks by voice or text while the agent operates the computer. The launch brings real-time computer-use capabilities into ChatGPT, with an initial rollout to eligible paid users.",
+   "source_url": "https://openai.com/index/meet-skydive",
+   "published_date": "2026-12-14",
+   "company": "OpenAI",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+    "https://openai.com/index/meet-skydive",
+    "https://x.com/OpenAI/status/2132557293476823050"
+   ],
+   "briefing": "2026-12-17"
+  },
   {
    "id": "5e22ab581a00",
    "title": "Perplexity discloses Nvidia-backed funding at a $35 billion valuation",

@@ -2,8 +2,36 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 40,
+ "count": 42,
  "items": [
+  {
+   "id": "956da7eeb5f5",
+   "title": "GPT-6.3 Astra becomes broadly available in Microsoft Foundry",
+   "summary": "Microsoft announced that GPT-6.3 Astra is broadly available in Microsoft Foundry. This adds a production-ready model option for developers building and deploying AI applications on Azure.",
+   "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+   "published_date": "2026-12-15",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "e906f69b1061",
+   "title": "Azure Boost updates extend across VM series and add high-throughput networking",
+   "summary": "Microsoft described Azure Boost updates: the system now ships on every new VM series and delivers up to 400 Gbps networking on generally available VMs. The post also reports engineering demonstrations of next-generation Azure Boost reaching up to 117 GB/s local NVMe throughput and 20 million IOPS, highlighting infrastructure performance advances for Azure workloads.",
+   "source_url": "https://techcommunity.microsoft.com/blog/azurecompute/what%E2%80%99s-new-in-azure-boost-%E2%80%94-ignite-2026/4582230",
+   "published_date": "2026-12-15",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/azurecompute/what%E2%80%99s-new-in-azure-boost-%E2%80%94-ignite-2026/4582230"
+   ],
+   "briefing": "2026-12-17"
+  },
   {
    "id": "3f1d3c12ab72",
    "title": "GPT-image-2.6 Flare and Sunburst begin rolling out in Microsoft Foundry",

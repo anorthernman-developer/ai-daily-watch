@@ -2,12 +2,12 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 54,
+ "count": 55,
  "items": [
   {
    "id": "3345388c4d99",
-   "title": "Copilot Cowork adds administrator controls for local browser actions",
-   "summary": "Microsoft's December Copilot Cowork updates say administrators can control who uses local browser actions in Edge and which sites those actions may access. This adds more granular governance over Cowork's browser-based tasks.",
+   "title": "Copilot Cowork and Chat add shared project context",
+   "summary": "Microsoft's December Copilot Cowork updates introduce projects for use in both Cowork and Chat, keeping related tasks, instructions, and context together. This gives users a shared way to maintain context across the two experiences.",
    "source_url": "https://learn.microsoft.com/en-us/copilot/cowork/whats-new",
    "published_date": "2026-12-15",
    "company": "Microsoft",
@@ -16,7 +16,22 @@
    "citations": [
     "https://learn.microsoft.com/en-us/copilot/cowork/whats-new"
    ],
-   "briefing": "2026-12-16"
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "38177186a634",
+   "title": "Mistral Large 4 begins rolling out in Copilot Cowork",
+   "summary": "Microsoft says Mistral Large 4 is starting to roll out in Copilot Cowork for customers in the Frontier program. It joins the Mistral models already available in Copilot Studio, expanding model choice across these Copilot experiences.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112",
+   "published_date": "2026-12-15",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/category/microsoft-copilot/blog/microsoft-copilot-blog",
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112"
+   ],
+   "briefing": "2026-12-17"
   },
   {
    "id": "95074ae4004b",

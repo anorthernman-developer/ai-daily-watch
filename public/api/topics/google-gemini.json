@@ -2,8 +2,79 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 107,
+ "count": 112,
  "items": [
+  {
+   "id": "49d14c1f92e5",
+   "title": "Google introduces Gemini Titanium for cyber defense",
+   "summary": "Google introduced Gemini Titanium as a model focused on frontier cyber defense, describing its use in Google security work and collaboration with security researchers. Access is being provided through vetted partner channels, with further API availability planned for selected partners, government agencies and critical-infrastructure providers.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "published_date": "2026-12-16",
+   "company": "Google",
+   "category": "model release",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "4a027f04eea3",
+   "title": "Google DeepMind details Gemini 4 research workflows for science",
+   "summary": "Google DeepMind described scientists using Gemini 4 within Google Antigravity across quantum physics, protein prediction, enzyme design and scientific software. The examples include a Lean 4-formally verified quantum proof and reported improvements to AlphaFold 3 predictions, illustrating applied research workflows with Gemini.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+   "published_date": "2026-12-15",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "c061f56dae5c",
+   "title": "Google DeepMind introduces Lyria 4 for collaborative music creation",
+   "summary": "Google DeepMind introduced Lyria 4, a music-generation model designed for iterative co-production, including generating and editing music from text and audio inputs. Google said it is available through Flow Music, Google AI Studio, the Gemini API and the Gemini app, bringing the model into the requested Gemini developer and app surfaces.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+   "published_date": "2026-12-15",
+   "company": "Google DeepMind",
+   "category": "model release",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "d261f3833698",
+   "title": "Google begins rolling out the Gemini agent in Australia",
+   "summary": "Google announced that its new Gemini agent was rolling out in Australia, free for eligible personal-account users across Android, iOS, web, macOS and Windows. This is a dated regional availability development for the Gemini app.",
+   "source_url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia",
+   "published_date": "2026-12-15",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "deacf32a6447",
+   "title": "Gemini desktop adds Apple app connections on Mac and mini-chat on Windows",
+   "summary": "Google’s Gemini app release notes list new Mac connections to Apple Mail, Notes, Reminders, Calendar and Messages, plus a Windows mini-chat opened with Alt+G. These desktop integrations and shortcut make Gemini more accessible across users’ existing apps and work; the item is listed on Google’s release-notes page.",
+   "source_url": "https://gemini.google/us/release-notes/?entree=try-computer-use-in-the-gemini-app-for-mac-for-free&hl=en",
+   "published_date": "2026-12-15",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://gemini.google/us/release-notes/?entree=try-computer-use-in-the-gemini-app-for-mac-for-free&hl=en",
+    "https://9to5google.com/2026/12/15/gemini-mac-messages-mail"
+   ],
+   "briefing": "2026-12-17"
+  },
   {
    "id": "a4534d543522",
    "title": "Google research examines how scientists use Gemini and other AI tools",

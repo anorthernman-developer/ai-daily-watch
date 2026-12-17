@@ -2,8 +2,53 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 109,
+ "count": 112,
  "items": [
+  {
+   "id": "4c652b419848",
+   "title": "Brex tests OpenAI Daybreak for security reviews",
+   "summary": "OpenAI reported that Brex is testing Daybreak in application security and shared early lessons about prioritizing security alerts. The customer story provides a concrete example of Daybreak being evaluated in a software-security workflow.",
+   "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published_date": "2026-12-16",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "bab42aca1526",
+   "title": "Deutsche Telekom uses OpenAI models and Codex for call translation",
+   "summary": "OpenAI profiled how Deutsche Telekom uses its models and Codex to build real-time AI translation into phone calls. The work is aimed at breaking language barriers and accelerating product innovation, showing a customer deployment involving Codex.",
+   "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published_date": "2026-12-16",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "4474ad40f155",
+   "title": "OpenAI uses GPT-6 Cyber to assess an NGINX vulnerability",
+   "summary": "OpenAI described using GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. The analysis suggests some flaws may be more reliably exploitable than previously thought, underscoring the security implications of the work.",
+   "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published_date": "2026-12-15",
+   "company": "OpenAI",
+   "category": "security",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/dynamic-weird-machine-programming"
+   ],
+   "briefing": "2026-12-17"
+  },
   {
    "id": "6276ecf02783",
    "title": "OpenAI reports accelerating enterprise AI use and a widening gap",

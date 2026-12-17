@@ -2,8 +2,260 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 176,
+ "count": 193,
  "items": [
+  {
+   "id": "2b95c6403f60",
+   "title": "Code scanning adds automatic triggers for full-repository AI scans",
+   "summary": "GitHub announced automatic triggers for full-repository AI scans in public preview, including support for scheduling weekly scans on repository default branches. This gives teams a recurring way to scan repositories without manually starting each run.",
+   "source_url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+   "published_date": "2026-12-16",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://www.changes.watch/updates/daily/2026-12-16",
+    "https://blog.github.com/changelog/feed",
+    "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "39f50b944522",
+   "title": "GitHub adds secret-scanning detectors for Datadog and Siemens credentials",
+   "summary": "GitHub added secret-scanning alerts for Datadog v2 application keys and Siemens code tokens. The detectors expand credential exposure detection for repositories; the observed listing identifies the official Changelog item but its full article text was not retrieved.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+   "published_date": "2026-12-16",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://www.changes.watch/updates/daily/2026-12-16",
+    "https://spyingbee.com/updates/github/2026-12",
+    "https://blog.github.com/changelog/feed",
+    "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "0aef98838fe5",
+   "title": "GitHub Noodles enters technical preview",
+   "summary": "GitHub announced Noodles in technical preview as a workspace for organizing plans and work, including turning checklist items into GitHub issues. It can connect to local coding agents through a plugin with an MCP server, tools, and skills.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "0b09d55e5313",
+   "title": "Microsoft 365 Developer Blog posts a secure-by-design app-access update",
+   "summary": "Microsoft published part two of its “Secure by design” series on staying in control of independent software vendor app access. The available listing confirms the developer-focused announcement and date, but provides no further specifics about the controls.",
+   "source_url": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/",
+   "published_date": "2026-12-15",
+   "company": "Microsoft",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/microsoft365dev/",
+    "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "21a455ad16ce",
+   "title": "Kimi K3.1 Pro becomes available in GitHub Copilot",
+   "summary": "GitHub began rolling out Moonshot AI’s Kimi K3.1 Pro to eligible Copilot Pro, Pro+, Max, Business, and Enterprise plans with usage-based billing. The model adds another option for Copilot users, subject to plan eligibility and client availability.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "4792e6df9edd",
+   "title": "Copilot Automations adds sharing, artifact work, and branch switching",
+   "summary": "GitHub added the ability to copy automations between repositories and share them by link. Automations can also read, create, and manage issue and pull-request artifacts, and switch branches, broadening their usefulness for team workflows.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "4c59ef010807",
+   "title": "Microsoft introduces experimental IDecisionClient for .NET",
+   "summary": "Microsoft introduced experimental IDecisionClient, a .NET API for asking AI models to make decisions. The new client brings a decision-oriented model interaction into .NET developer workflows.",
+   "source_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+   "published_date": "2026-12-15",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/dotnet",
+    "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "59318741f0d8",
+   "title": "Agent Merge in the cloud can address Copilot review feedback",
+   "summary": "Agent Merge can now automatically address pull-request feedback from Copilot code review, in addition to failed Actions workflows and merge conflicts. GitHub also added pull-request policies to enable Agent Merge across repositories and select which issues it should address.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "812ca4ae6efe",
+   "title": "VS Code Insiders extends Dev Container idle timeout",
+   "summary": "The December 15 Insiders notes extend the default Dev Container idle timeout to 15 minutes, show idle-stopped containers as stopped, and restart them when interacted with. This improves clarity and reduces unnecessary interruptions in container-based development.",
+   "source_url": "https://code.visualstudio.com/updates/v1_152",
+   "published_date": "2026-12-15",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/microsoft/vscode-docs/blob/main/release-notes/v1_152.md",
+    "https://code.visualstudio.com/updates/v1_152"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "85be15fa7b85",
+   "title": "Copilot code review makes Adaptive effort and security scans generally available",
+   "summary": "GitHub announced general availability for Adaptive review effort and security scans in Copilot code review, alongside a limited-time 30% discount on automatic Adaptive reviews through December 31. The changes expand review capabilities and temporarily reduce the cost of eligible automated reviews.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "89d93e8c9fdc",
+   "title": "GitHub Copilot adds computer use in cloud sessions",
+   "summary": "Copilot can now run, test, and debug applications in cloud sessions by interacting with desktop applications and a preinstalled browser. It can share screenshots and videos, and the capability is available across supported cloud-session surfaces including VS Code and GitHub Mobile.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "8c4677a18131",
+   "title": "GitHub deprecates several Copilot models across most experiences",
+   "summary": "GitHub announced that several models were deprecated across most Copilot experiences as of December 14, including chat, inline edits, agent modes, and code completions. The announcement gives Copilot users notice that they must use supported alternatives in affected experiences.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://spyingbee.com/updates/github/2026",
+    "https://github.blog/changelog",
+    "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "8d580650b007",
+   "title": "On-demand secret scanning expands to VS Code Chat",
+   "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, complementing support in Copilot CLI, the Copilot app, and supported SDK integrations. The announcement also says secret scanning in security review will become generally available and run by default starting January 29, 2027.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+    "https://blog.github.com/changelog/feed"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "9c607104a2cb",
+   "title": "Pull-request artifacts enter public preview",
+   "summary": "GitHub introduced a public-preview Artifacts tab on pull requests where people, apps, and agents can attach analysis, demonstrations, and other interactive evidence. The feature gives reviewers a dedicated place to inspect context about proposed changes.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "bd89c1dee762",
+   "title": "Aspire publishes an Entra ID integration update",
+   "summary": "The Aspire Blog published a December 15 post about Aspire’s Entra ID integration. The available listing identifies the integration topic and announcement, but does not provide further implementation details.",
+   "source_url": "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration/",
+   "published_date": "2026-12-15",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/",
+    "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "dd640729715e",
+   "title": "Power Platform team outlines ALM for model-driven apps from day one",
+   "summary": "Microsoft published guidance on designing model-driven apps for application lifecycle management from the outset. The article notes that apps often begin informally and later grow in users and complexity, making early ALM planning relevant to maintainable Power Platform development.",
+   "source_url": "https://devblogs.microsoft.com/powerplatform/designing-model-driven-apps-for-alm-from-day-one/",
+   "published_date": "2026-12-15",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/powerplatform/category/powerplatform/",
+    "https://devblogs.microsoft.com/",
+    "https://devblogs.microsoft.com/powerplatform/designing-model-driven-apps-for-alm-from-day-one/"
+   ],
+   "briefing": "2026-12-17"
+  },
+  {
+   "id": "f03449fe69ae",
+   "title": "GitHub expands Copilot cloud sessions with filesystem, terminal, and network tools",
+   "summary": "Developers can now inspect and manipulate files, use a terminal, forward ports, and connect Copilot cloud sessions to a Tailscale private network. These additions let agents build and test more directly in cloud sandboxes and reach internal resources such as private package registries and staging environments.",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+   "published_date": "2026-12-15",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud"
+   ],
+   "briefing": "2026-12-17"
+  },
   {
    "id": "c1c3550a5101",
    "title": "Dependabot version updates become triggerable through the REST API",
