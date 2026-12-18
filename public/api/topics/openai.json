@@ -2,8 +2,50 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 112,
+ "count": 115,
  "items": [
+  {
+   "id": "1f0fa2569a65",
+   "title": "OpenAI says more websites are allowing access for ChatGPT agents",
+   "summary": "Bloomberg reported that OpenAI said it had persuaded more website owners to unblock its AI assistant. The increased access addresses a practical barrier to bringing ChatGPT agents into wider use.",
+   "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+   "published_date": "2026-12-16",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "29ae246696e3",
+   "title": "OpenAI leaders pitch a federal AI regulator with model-inspection powers",
+   "summary": "The Associated Press reported that OpenAI CEO Sam Altman and President Greg Brockman were pitching a U.S. federal agency to regulate AI, with powers to inspect models and enforce safety standards. The proposal signals a concrete position by senior OpenAI leaders on federal AI oversight.",
+   "source_url": "https://www.cnbctv18.com/technology/openai-proposes-us-federal-ai-regulatory-agency-20055219.htm",
+   "published_date": "2026-12-16",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://www.cnbctv18.com/technology/openai-proposes-us-federal-ai-regulatory-agency-20055219.htm"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "ab234efe6722",
+   "title": "OpenAI’s Human Rights Commitment takes effect",
+   "summary": "OpenAI’s Human Rights Commitment took effect on December 16, grounding its approach in internationally recognized human rights and stating that AI should expand what people can do while keeping them in control. The policy also points to model-behavior principles, safety assessments, and safeguards as parts of that approach.",
+   "source_url": "https://openai.com/policies/human-rights-commitment",
+   "published_date": "2026-12-16",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/policies/human-rights-commitment"
+   ],
+   "briefing": "2026-12-18"
+  },
   {
    "id": "4c652b419848",
    "title": "Brex tests OpenAI Daybreak for security reviews",

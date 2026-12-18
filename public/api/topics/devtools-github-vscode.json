@@ -2,8 +2,149 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 193,
+ "count": 203,
  "items": [
+  {
+   "id": "e400bfed8206",
+   "title": "GitHub Code Quality requires billing setup before enablement",
+   "summary": "GitHub now requires billing to be set up for an organization or enterprise before enabling GitHub Code Quality on private or internal repositories under GitHub Team or Enterprise Cloud. This introduces a billing prerequisite for enabling the feature on those repositories.",
+   "source_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+   "published_date": "2026-12-17",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "1cafd78c4431",
+   "title": "VS Code announces its final 2026 release and agent-work updates",
+   "summary": "The Visual Studio Code account announced its final VS Code release of the year, highlighting cross-device agent work through GitHub Environments and scheduled automations that continue when clients disconnect. It also called out editor-gutter shortcuts for inserting tables, code blocks, and Mermaid diagrams.",
+   "source_url": "https://x.com/code/status/2132935026455331041",
+   "published_date": "2026-12-16",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://x.com/code",
+    "https://x.com/code/status/2132935026455331041"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "4015b3cb56ff",
+   "title": "Code-scanning alerts can be assigned to Autofix through the REST API",
+   "summary": "The GitHub REST API can now assign up to 25 code-scanning alerts from one repository to a single agentic Autofix session. This makes it possible to automate a workflow that previously required selecting alerts in the alert list.",
+   "source_url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+   "published_date": "2026-12-16",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "69fc2fefe470",
+   "title": "GitHub Enterprise Importer announces six new migration IP ranges",
+   "summary": "GitHub announced six new outbound IP ranges for GitHub Enterprise Importer as part of an infrastructure transition. Organizations with migration allowlists need to add the ranges to avoid blocking migrations; they become required beginning January 15, 2027.",
+   "source_url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+   "published_date": "2026-12-16",
+   "company": "GitHub",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "8ba0b5150a93",
+   "title": "GitHub adds REST API downloads for Enterprise Server licenses",
+   "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license using the REST API. The endpoint supports automated retrieval of an existing license, rather than creating or renewing one.",
+   "source_url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+   "published_date": "2026-12-16",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "8dcbd0184e43",
+   "title": "GitHub CLI defaults new sign-ins to expiring tokens",
+   "summary": "GitHub CLI will use expiring tokens by default for new sign-ins, as described in the Changelog announcement. The change updates the default authentication behavior for new CLI logins.",
+   "source_url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+   "published_date": "2026-12-16",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "9bbeef7301a1",
+   "title": "MSVC Build Tools Preview receives its December update",
+   "summary": "Microsoft published a December update for the MSVC Build Tools Preview, which receives ongoing features and fixes from the MSVC team. The announcement directs users to report issues through Visual Studio Developer Community.",
+   "source_url": "https://devblogs.microsoft.com/cppblog/msvc-build-tools-preview-updates-december-2026/",
+   "published_date": "2026-12-16",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/cppblog/msvc-build-tools-preview-updates-december-2026/"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "bd0bba0d9dce",
+   "title": "GitHub Enterprise teams raise member limit to 15,000",
+   "summary": "GitHub Enterprise Cloud raised the default maximum size of an enterprise team from 5,000 to 15,000 members. Larger groups can now manage access and assign Copilot seats without being split across multiple teams.",
+   "source_url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+   "published_date": "2026-12-16",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "f2271f3f7f5d",
+   "title": "GitHub Copilot app previews interactive MCP Apps",
+   "summary": "Interactive Model Context Protocol (MCP) Apps are now available in public preview in the GitHub Copilot app. This gives users of connected MCP servers interactive views for supported tool results.",
+   "source_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+   "published_date": "2026-12-16",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "fb3d6ee26fd8",
+   "title": "GitHub Copilot becomes generally available in Xcode",
+   "summary": "GitHub Copilot is generally available in Xcode 27.3’s built-in coding assistant, without requiring a beta Xcode version. The integration brings Copilot’s agentic coding into Xcode’s native workflow, while the separate Copilot for Xcode extension remains available.",
+   "source_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+   "published_date": "2026-12-16",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+   ],
+   "briefing": "2026-12-18"
+  },
   {
    "id": "2b95c6403f60",
    "title": "Code scanning adds automatic triggers for full-repository AI scans",

@@ -6,6 +6,474 @@
  "language": "en-GB",
  "items": [
   {
+   "id": "aidw-e400bfed8206",
+   "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+   "title": "GitHub Code Quality requires billing setup before enablement",
+   "content_text": "GitHub now requires billing to be set up for an organization or enterprise before enabling GitHub Code Quality on private or internal repositories under GitHub Team or Enterprise Cloud. This introduces a billing prerequisite for enabling the feature on those repositories.",
+   "date_published": "2026-12-17T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-2a15093dc3a4",
+   "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with-copilot/4582460",
+   "title": "Copilot brings Slack, Zoom, and Workday context into its experience",
+   "content_text": "Microsoft announced that Copilot can bring conversations, meetings, and people information from Slack, Zoom, and Workday into its experience. The integrations broaden the work context available to Copilot across commonly used third-party services.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Microsoft Copilot & Microsoft 365",
+    "Microsoft",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-76766895d8bd",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december",
+   "title": "Microsoft announces Copilot Credit Capacity Pack pricing changes for January",
+   "content_text": "Microsoft said that, starting January 1, 2027, it will change the availability of certain AI Pre-Purchase Plans and the pricing of Copilot Credit Capacity Packs. The announcement signals changes to how partners can procure Copilot capacity, although it does not state the revised prices or specific plan details in the available excerpt.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Microsoft Copilot & Microsoft 365",
+    "Microsoft",
+    "pricing/licensing"
+   ]
+  },
+  {
+   "id": "aidw-e469d189dbc4",
+   "url": "https://mc.merill.net/message/MC1595002",
+   "title": "Microsoft expands Grok availability in Copilot beyond Frontier",
+   "content_text": "Microsoft is expanding access to Grok models in Microsoft Copilot beyond the Frontier program through SpaceXSI as a subprocessor. Eligible organizations receive an administrator setting, initially disabled, that Microsoft says will be enabled for all users by January 21, 2027.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Microsoft Copilot & Microsoft 365",
+    "Microsoft",
+    "model release"
+   ]
+  },
+  {
+   "id": "aidw-99ac9ae23020",
+   "url": "https://techcommunity.microsoft.com/blog/perception-blog/extend-agentic-security-into-your-workflows-with-the-new-microsoft-perception-mc/4582081",
+   "title": "Microsoft Perception MCP server reaches GA with native Foundry integration",
+   "content_text": "Microsoft announced that the Perception MCP server is generally available for security workflows across tools including Microsoft Foundry. In Foundry, its tools are available natively for agent builders, enabling agents to triage alerts, investigate threats, prioritize remediation, and return findings into existing workflows.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Azure AI & Microsoft Foundry",
+    "Microsoft",
+    "product launch"
+   ]
+  },
+  {
+   "id": "aidw-2acbf2368b55",
+   "url": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026",
+   "title": "Windows 11 Insider Experimental build expands Windows Search actions",
+   "content_text": "Microsoft released Windows 11 Insider Preview build 26340.10280 to the Experimental channel. The preview expands Windows Search with inline calculations and unit conversions, plus actions to open Terminal or Command Prompt as administrator, connect to a VPN, and adjust taskbar position.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Windows, Autopilot & Intune",
+    "Microsoft",
+    "roadmap/preview"
+   ]
+  },
+  {
+   "id": "aidw-c102a39ffb1f",
+   "url": "https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-%E2%80%93-december/4537398",
+   "title": "Intune makes Windows update maintenance windows generally available",
+   "content_text": "Microsoft’s December Intune roundup announced that maintenance windows for Windows updates are generally available. Administrators can schedule automatic update actions in device-local time, covering Windows Update content such as security and Hotpatch updates, .NET and Defender updates, drivers, firmware, and feature updates.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Windows, Autopilot & Intune",
+    "Microsoft",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-1cafd78c4431",
+   "url": "https://x.com/code/status/2132935026455331041",
+   "title": "VS Code announces its final 2026 release and agent-work updates",
+   "content_text": "The Visual Studio Code account announced its final VS Code release of the year, highlighting cross-device agent work through GitHub Environments and scheduled automations that continue when clients disconnect. It also called out editor-gutter shortcuts for inserting tables, code blocks, and Mermaid diagrams.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "Microsoft",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-4015b3cb56ff",
+   "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+   "title": "Code-scanning alerts can be assigned to Autofix through the REST API",
+   "content_text": "The GitHub REST API can now assign up to 25 code-scanning alerts from one repository to a single agentic Autofix session. This makes it possible to automate a workflow that previously required selecting alerts in the alert list.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-69fc2fefe470",
+   "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+   "title": "GitHub Enterprise Importer announces six new migration IP ranges",
+   "content_text": "GitHub announced six new outbound IP ranges for GitHub Enterprise Importer as part of an infrastructure transition. Organizations with migration allowlists need to add the ranges to avoid blocking migrations; they become required beginning January 15, 2027.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "other"
+   ]
+  },
+  {
+   "id": "aidw-8ba0b5150a93",
+   "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+   "title": "GitHub adds REST API downloads for Enterprise Server licenses",
+   "content_text": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license using the REST API. The endpoint supports automated retrieval of an existing license, rather than creating or renewing one.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-8dcbd0184e43",
+   "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+   "title": "GitHub CLI defaults new sign-ins to expiring tokens",
+   "content_text": "GitHub CLI will use expiring tokens by default for new sign-ins, as described in the Changelog announcement. The change updates the default authentication behavior for new CLI logins.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "security"
+   ]
+  },
+  {
+   "id": "aidw-9bbeef7301a1",
+   "url": "https://devblogs.microsoft.com/cppblog/msvc-build-tools-preview-updates-december-2026/",
+   "title": "MSVC Build Tools Preview receives its December update",
+   "content_text": "Microsoft published a December update for the MSVC Build Tools Preview, which receives ongoing features and fixes from the MSVC team. The announcement directs users to report issues through Visual Studio Developer Community.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "Microsoft",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-bd0bba0d9dce",
+   "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+   "title": "GitHub Enterprise teams raise member limit to 15,000",
+   "content_text": "GitHub Enterprise Cloud raised the default maximum size of an enterprise team from 5,000 to 15,000 members. Larger groups can now manage access and assign Copilot seats without being split across multiple teams.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-f2271f3f7f5d",
+   "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+   "title": "GitHub Copilot app previews interactive MCP Apps",
+   "content_text": "Interactive Model Context Protocol (MCP) Apps are now available in public preview in the GitHub Copilot app. This gives users of connected MCP servers interactive views for supported tool results.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "roadmap/preview"
+   ]
+  },
+  {
+   "id": "aidw-fb3d6ee26fd8",
+   "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+   "title": "GitHub Copilot becomes generally available in Xcode",
+   "content_text": "GitHub Copilot is generally available in Xcode 27.3’s built-in coding assistant, without requiring a beta Xcode version. The integration brings Copilot’s agentic coding into Xcode’s native workflow, while the separate Copilot for Xcode extension remains available.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "VS Code, GitHub & developer tools",
+    "GitHub",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-03613f4deef3",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "title": "Anthropic and Arm advance a standard for AI-operated hardware",
+   "content_text": "Anthropic says it has worked with Arm and HHMI Janelia to extend the Model Hardware Standard to more physical equipment, from sensors to robots. The research-preview standard is intended to let AI agents operate devices through a common, safety-conscious framework.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "partnership/deal"
+   ]
+  },
+  {
+   "id": "aidw-063456e38841",
+   "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+   "title": "Claude for Outlook becomes generally available on paid plans",
+   "content_text": "Anthropic announced that Claude for Outlook is generally available on all paid plans, joining its Excel, PowerPoint, and Word integrations. This broadens access to Claude within Microsoft 365 workflows.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-40b192fbb4a0",
+   "url": "https://claude.com/changelog/desktop-3p-mcp-file-transfers",
+   "title": "Claude Desktop adds file transfers to managed MCP servers",
+   "content_text": "In Claude Desktop on third-party deployments, users can send files to managed HTTP MCP servers and save files returned by those servers. This expands managed MCP workflows to include file exchange.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-75512a333c88",
+   "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+   "title": "Claude adds beta sign-in with Claude for third-party apps",
+   "content_text": "Developers can let users sign up or sign in to a connector, app, or website with their Claude account. Anthropic also opened sign-in app creation in the Claude Console, with testing for up to 10 users before review.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-77db4f0d7a74",
+   "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+   "title": "OpenTelemetry for the Claude Platform becomes generally available",
+   "content_text": "OpenTelemetry tracing for Claude Platform is now generally available, and the telemetry destinations API no longer requires its beta header. This moves the observability capability beyond beta for developers integrating Claude requests with their monitoring systems.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-a63e7c1463cf",
+   "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+   "title": "MCP tunnels become generally available on Claude Enterprise",
+   "content_text": "Claude Enterprise customers can now use MCP tunnels to connect Claude to MCP servers inside a private network. General availability makes the private-network connection option broadly available to Enterprise users.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-bbb63d960ecd",
+   "url": "https://claude.com/changelog/rust-sdk-for-claude-api",
+   "title": "Anthropic releases a public-beta Rust SDK for the Claude API",
+   "content_text": "The Claude API Rust SDK is available in public beta with typed requests and responses. The Platform release notes also describe streaming, structured outputs, retries, pagination, OpenTelemetry tracing, and authentication options.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-c837f7b2d68c",
+   "url": "https://claude.com/changelog/claude-for-word-redlining",
+   "title": "Claude for Word consolidates tracked redlines",
+   "content_text": "Claude for Word now gathers its edits to a counterparty’s markup as tracked changes in one place. Users can review and accept or reject each change from that consolidated view.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-db8bf548d798",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "title": "Claude API tracing adds visibility into advisor and agent compaction calls",
+   "content_text": "API tracing now records advisor-tool model calls with model and token-usage details, and covers compactions in Managed Agents sessions. The added spans give developers more granular visibility into model usage in agent workflows.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-f90d83c2681c",
+   "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+   "title": "Claude for PowerPoint can build slides in parallel",
+   "content_text": "Claude for PowerPoint can now generate several slides at once rather than building them sequentially. Anthropic says this helps users receive a complete deck sooner.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Anthropic & Claude",
+    "Anthropic",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-1f0fa2569a65",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+   "title": "OpenAI says more websites are allowing access for ChatGPT agents",
+   "content_text": "Bloomberg reported that OpenAI said it had persuaded more website owners to unblock its AI assistant. The increased access addresses a practical barrier to bringing ChatGPT agents into wider use.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "OpenAI",
+    "OpenAI",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-29ae246696e3",
+   "url": "https://www.cnbctv18.com/technology/openai-proposes-us-federal-ai-regulatory-agency-20055219.htm",
+   "title": "OpenAI leaders pitch a federal AI regulator with model-inspection powers",
+   "content_text": "The Associated Press reported that OpenAI CEO Sam Altman and President Greg Brockman were pitching a U.S. federal agency to regulate AI, with powers to inspect models and enforce safety standards. The proposal signals a concrete position by senior OpenAI leaders on federal AI oversight.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "OpenAI",
+    "OpenAI",
+    "policy/safety"
+   ]
+  },
+  {
+   "id": "aidw-ab234efe6722",
+   "url": "https://openai.com/policies/human-rights-commitment",
+   "title": "OpenAI’s Human Rights Commitment takes effect",
+   "content_text": "OpenAI’s Human Rights Commitment took effect on December 16, grounding its approach in internationally recognized human rights and stating that AI should expand what people can do while keeping them in control. The policy also points to model-behavior principles, safety assessments, and safeguards as parts of that approach.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "OpenAI",
+    "OpenAI",
+    "policy/safety"
+   ]
+  },
+  {
+   "id": "aidw-05865f2fd7b5",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1",
+   "content_text": "Google announced Gemini Live 1, an upgraded real-time voice model, and Gemini Live Duplex 1, a full-duplex model that can see, listen and speak at once. Gemini Live 1 is rolling out in the Gemini mobile app, while both models are available through Google AI Studio and the Live Interactions API.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Google Gemini & DeepMind",
+    "Google",
+    "model release"
+   ]
+  },
+  {
+   "id": "aidw-05dd1f8f8af1",
+   "url": "https://x.com/GeminiApp/status/2133238511910396355",
+   "title": "Gemini for Mac makes computer use free",
+   "content_text": "Google made computer use in the Gemini app for Mac available at no charge, allowing Gemini to carry out multi-step work across local files, desktop apps and the web while users keep using their screen. The free rollout applies to eligible personal accounts in supported regions and English.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Google Gemini & DeepMind",
+    "Google",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-0bb7759f1f2a",
+   "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+   "title": "Google adds Gemini for business and new admin controls to Workspace plans",
+   "content_text": "Google announced that Gemini for business, including its multi-step-work agent, is being included in eligible Workspace Business plans, with new administrative controls. Existing Business Starter, Standard and Plus customers can opt in as rollout expands through January 2027, bringing Gemini assistance across web, mobile and Workspace apps.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Google Gemini & DeepMind",
+    "Google",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-46249991485d",
+   "url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
+   "title": "Google brings Antigravity and an AI discovery hub to Workspace",
+   "content_text": "Google brought Google Antigravity and Gemini 4 Neon to Workspace customers, adding simpler user access to Antigravity and an AI discovery hub for approved tools. Eligible customers can purchase Antigravity through Gemini for business team plans, prepaid credits or a combination of the two.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "Google Gemini & DeepMind",
+    "Google",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-1b0d3f6ab7d7",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "title": "Google DeepMind releases Gemini Live 1 and Live Duplex 1",
+   "content_text": "Google DeepMind announced Gemini Live 1, a real-time voice model for production-scale agents, and Gemini Live Duplex 1, which can see, listen, and speak simultaneously. The paired releases push conversational AI toward more natural, continuous audio-visual interaction and scalable voice-agent deployments.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Google DeepMind",
+    "model release"
+   ]
+  },
+  {
+   "id": "aidw-486cd75f8f63",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "title": "Google introduces Gemini Titanium for frontier cyber defense",
+   "content_text": "Google introduced Gemini Titanium, a frontier model specialized for cybersecurity and defensive security workflows. The initial rollout is through a vetted partner program, positioning the model as a restricted security tool rather than a general public release.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Google DeepMind",
+    "model release"
+   ]
+  },
+  {
+   "id": "aidw-5d5f694a8826",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "title": "Former researchers allege OpenAI and Anthropic compromised safety standards",
+   "content_text": "Former researchers from OpenAI and Anthropic alleged in newly public sworn statements that the companies compromised or misrepresented aspects of AI safety work to remain competitive. The allegations, reported as part of litigation seeking independent safety oversight, intensify scrutiny of how frontier labs assess and disclose model risks.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "OpenAI and Anthropic",
+    "policy/safety"
+   ]
+  },
+  {
+   "id": "aidw-db43181a3d67",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "title": "Google gives schools an option to turn off AI features in Search",
+   "content_text": "Google said K–12 administrators will be able to choose a Search version without AI Overviews, AI Mode, or Google Lens, and that similar controls will be offered to parents. The change gives schools and families an explicit way to limit AI features in educational search following criticism of Google’s earlier approach.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Google",
+    "feature update"
+   ]
+  },
+  {
+   "id": "aidw-dffbb1203456",
+   "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+   "title": "Cyera raises $1 billion at a $20 billion valuation",
+   "content_text": "Cyera raised $1 billion in a Series H at a $20 billion valuation, led by Cyberstarts and joined by a group of existing and new investors. The company said the financing will accelerate research and development, international expansion, and acquisitions as it builds security tools for enterprises deploying AI agents.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Cyera",
+    "partnership/deal"
+   ]
+  },
+  {
+   "id": "aidw-e9a5e3322ec2",
+   "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+   "title": "Four states sue major AI developers over frontier-model safety",
+   "content_text": "Attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire filed a federal lawsuit against major U.S. and Chinese AI developers, seeking independent safety oversight and a halt to unsafe frontier development. The case brings disputes over frontier-model safety into court and seeks enforceable, independent review.",
+   "date_published": "2026-12-16T07:00:00Z",
+   "tags": [
+    "AI news, innovation & trends",
+    "Four U.S. state attorneys general",
+    "policy/safety"
+   ]
+  },
+  {
    "id": "aidw-2b95c6403f60",
    "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
    "title": "Code scanning adds automatic triggers for full-repository AI scans",
@@ -582,18 +1050,6 @@
    ]
   },
   {
-   "id": "aidw-db8bf548d798",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "title": "Claude Platform expands Compliance API activity-feed access",
-   "content_text": "Anthropic expanded what organization-restricted Compliance API keys can read in the Activity Feed, adding sign-ins, sign-outs, and changes to parent-organization security settings. The change is rolling out gradually, broadening enterprise administrators’ visibility across organization activity.",
-   "date_published": "2026-12-08T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
    "id": "aidw-c1c3550a5101",
    "url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/",
    "title": "Dependabot version updates become triggerable through the REST API",
@@ -745,462 +1201,6 @@
    "date_published": "2026-12-14T07:00:00Z",
    "tags": [
     "VS Code, GitHub & developer tools",
-    "Microsoft",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-d0687ad5772f",
-   "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
-   "title": "GitHub package firewall extends policy checks to PyPI",
-   "content_text": "GitHub package firewall now checks Python packages pulled from PyPI against enterprise package policies, extending protection previously available for npm packages. Administrators can allow or block packages and review exception requests, while packages that violate policy are blocked automatically.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "GitHub",
-    "security"
-   ]
-  },
-  {
-   "id": "aidw-f53ea3b60c5a",
-   "url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/",
-   "title": "GitHub Copilot gains access to Microsoft IQ enterprise context",
-   "content_text": "Microsoft described how Microsoft IQ—comprising Work IQ, Foundry IQ, Fabric IQ, and Web IQ—brings authorized enterprise context to agents including GitHub Copilot. The post highlights Work IQ in Copilot, connecting organizational context with the coding assistant.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "Microsoft",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-0cf8f271a899",
-   "url": "https://claude.com/changelog/plugins-api-is-generally-available",
-   "title": "Claude Enterprise Plugins API becomes generally available",
-   "content_text": "Enterprise administrators can use the Plugins API to inventory plugins, publish plugin versions, choose which version members receive, and control access. The API leaving beta enables organizations to manage plugin lifecycle through their own tools and release pipelines.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-0d85f8c3f3c7",
-   "url": "https://claude.com/resources/articles/introducing-reseller-program",
-   "title": "Anthropic launches a Claude reseller program in Japan and Korea",
-   "content_text": "Anthropic introduced a reseller program for the Claude Partner Network with nine initial partners in Japan and South Korea. Resellers will sell Claude and hold the customer commercial relationship, helping provide local-language and local-currency sales through established partner relationships.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "partnership/deal"
-   ]
-  },
-  {
-   "id": "aidw-24f657245c39",
-   "url": "https://claude.com/changelog/home-in-organization-settings",
-   "title": "Claude adds an organization Home page for administrators",
-   "content_text": "The Home page gives Team and Enterprise administrators one place to see recommended next steps for their organization. It became generally available on those plans, with rollout starting December 14.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-552227d0622e",
-   "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
-   "title": "Claude beta lets users create Home Screen widgets by asking Claude",
-   "content_text": "The Claude app for iPhone, iPad, and Android now lets users ask Claude to create a personal Home Screen widget. The beta is available to Pro, Max, and Ultra subscribers, extending Claude-generated experiences onto mobile home screens.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-77b4c83c9334",
-   "url": "https://claude.com/changelog/move-chats-into-projects",
-   "title": "Claude users can move chats into private projects",
-   "content_text": "Claude introduced beta support for moving a user’s own chats into private projects. The feature is available on Pro, Max, and Ultra plans, making it easier to organize existing conversations within project workspaces.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-b8571cc3464b",
-   "url": "https://claude.com/changelog/auto-model-router-beta",
-   "title": "Claude Enterprise adds Auto model routing in beta",
-   "content_text": "Eligible Enterprise administrators can enable Auto, which selects among Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5 and an effort level based on the first message in a new chat. Members can still switch models, and each chat is billed at the selected model’s standard rate.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-cdc4b529722d",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-   "title": "Claude Code 2.1.347 adds a code-review evaluation builder and safety controls",
-   "content_text": "Claude Code 2.1.347 adds the beta /eval-builder to test code reviews against past pull requests and introduces new prompts when auto mode blocks an action. The release also adds protections against deleting critical system locations and session handoff to Claude Desktop for API-key and Console users.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-e99431319120",
-   "url": "https://claude.com/changelog/claude-design-built-into-claude",
-   "title": "Claude Design is now built into Claude",
-   "content_text": "Claude Design can now be used inside a Claude conversation, Claude Code, or the Artifacts page, and new designs open on a full canvas. Anthropic closed the separate claude.ai/design site, consolidating design work into Claude.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-596894ac2d3e",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "title": "OpenAI and NORAD bring holiday activities to ChatGPT",
-   "content_text": "OpenAI and NORAD continued their collaboration with a Holiday Workshop experience in ChatGPT featuring activities to dress an elf, design a toy, and create a holiday story. The collaboration adds family-oriented creative activities to the NORAD Tracks Santa experience.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI and NORAD",
-    "partnership/deal"
-   ]
-  },
-  {
-   "id": "aidw-6b47347d51fb",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "title": "OpenAI essay considers insurance for frontier AI-agent risks",
-   "content_text": "An OpenAI-published essay by Dean Ball explores whether insurers could use independent assessments to price the risk of losing control of frontier AI agents in research labs. It brings insurance-based risk assessment into discussion of frontier-agent oversight.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "policy/safety"
-   ]
-  },
-  {
-   "id": "aidw-763f7b94f118",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "title": "OpenAI says it will keep recursive self-improvement under human direction",
-   "content_text": "OpenAI outlined an approach to keeping AI research understandable and under human direction, including human review of evidence and safety cases before research is scaled or deployed. It said it is not pursuing full recursive self-improvement, in which AI systems develop successive generations without human assessment.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "policy/safety"
-   ]
-  },
-  {
-   "id": "aidw-9c6dcac455d4",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "title": "CodeRabbit designer takes ideas to production with Codex",
-   "content_text": "OpenAI highlighted CodeRabbit designer Isabella Wang’s use of Codex to turn design ideas into production software, including her first production change and customer-facing animation. The story shows Codex supporting software development beyond engineering roles.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "other"
-   ]
-  },
-  {
-   "id": "aidw-a05cb07b4c06",
-   "url": "https://openai.com/index/meet-skydive/",
-   "title": "OpenAI launches Skydive for real-time Mac computer use",
-   "content_text": "OpenAI introduced Skydive, a real-time computer-use interface that lets users direct their Mac by voice or text while watching, guiding, and changing its actions. It began rolling out in the ChatGPT macOS app to Pro users outside the EEA, UK, and Switzerland, and to Business Premium users globally.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-b14c2b6f4293",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "title": "OpenAI details how MIXI teams build software with Codex",
-   "content_text": "OpenAI profiled how Japanese technology company MIXI uses Codex to test mobile games and help teams build software prototypes, including work by employees outside engineering. The story illustrates Codex adoption across varied product and experimentation workflows.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "other"
-   ]
-  },
-  {
-   "id": "aidw-cb6abc3bd12f",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "title": "ChatGPT combines Chat and Work in one conversation",
-   "content_text": "OpenAI brought Chat and Work together so users can ask questions, create files, and take action on the web in one conversation, removing the need to switch between separate tabs. The change streamlines the ChatGPT workflow.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-e7d1442e1656",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "title": "Ollive AI uses OpenAI’s Decisions API and Codex for agent oversight",
-   "content_text": "OpenAI profiled Ollive AI’s use of the Decisions API to flag potential policy violations and Codex to test fixes as it builds an insurance layer for AI liability. The case connects the API and Codex with a new agent-governance use case.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "other"
-   ]
-  },
-  {
-   "id": "aidw-e1b0f97351f1",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-   "title": "Gemini Live gains proactive personal-agent capabilities",
-   "content_text": "Google announced a major upgrade that makes Gemini Live more proactive and agentic, extending it beyond voice conversation toward help that can take action while users talk. The update began rolling out for free in the Gemini app on Android and iOS.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "Google Gemini & DeepMind",
-    "Google",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-5e22ab581a00",
-   "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
-   "title": "Perplexity discloses Nvidia-backed funding at a $35 billion valuation",
-   "content_text": "Perplexity disclosed that its latest funding round closed at a $35 billion valuation with substantial backing from Nvidia; the funding amount was not specified in the report. The disclosure signals continued investor commitment to a major AI search company at a very high valuation.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Perplexity",
-    "partnership/deal"
-   ]
-  },
-  {
-   "id": "aidw-742859f1a4ed",
-   "url": "https://x.com/deepseek_ai/status/2132452693746864478",
-   "title": "DeepSeek releases V4.1-Flash-1214 with improved agent capabilities",
-   "content_text": "DeepSeek released V4.1-Flash-1214 across its web, app, and API services, citing stronger agentic capabilities and faster task completion through parallel tool calls. The company also made the model weights available as an open release, expanding developer access to the updated model.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "DeepSeek",
-    "model release"
-   ]
-  },
-  {
-   "id": "aidw-9c625edf745d",
-   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "title": "Google introduces a proactive Gemini agent for everyday tasks",
-   "content_text": "Google introduced a new Gemini agent that connects with services such as Gmail, Calendar, and Drive to research or monitor products, place orders, and handle other tasks. It marks a move toward a proactive assistant that can act across personal apps and the web.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Google",
-    "product launch"
-   ]
-  },
-  {
-   "id": "aidw-d23152bb1320",
-   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
-   "title": "UK regulator orders Meta to keep WhatsApp open to rival AI agents",
-   "content_text": "The CMA imposed interim measures requiring Meta to allow rival AI assistants and agents to continue operating through WhatsApp while the regulator investigates possible competition-law violations. The order is a consequential intervention in how third-party agents can reach users through a major messaging platform.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "UK Competition and Markets Authority",
-    "policy/safety"
-   ]
-  },
-  {
-   "id": "aidw-f5668a5fcf55",
-   "url": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-ap/4571842",
-   "title": "Microsoft Foundry plugin for the GitHub Copilot app reaches GA",
-   "content_text": "Microsoft announced that the Microsoft Foundry plugin in the GitHub Copilot app is generally available. The integration brings Foundry agent creation, testing, and deployment into a Copilot-assisted workflow, making the Foundry development path accessible from the app.",
-   "date_published": "2026-12-14T07:00:00Z",
-   "tags": [
-    "Azure AI & Microsoft Foundry",
-    "Microsoft",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-63861251f390",
-   "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-4",
-   "title": "GitHub Copilot CLI 1.0.126-4 updates Browser Use and fixes sign-in handling",
-   "content_text": "GitHub published Copilot CLI prerelease 1.0.126-4, updating Browser Use to version 0.4.0 with faster script execution, more reliable navigation, and browser authorization preserved across updates. It also fixes reuse of MCP OAuth sign-ins in headless server processes sharing COPILOT_HOME and changes account-wide request-limit handling to ask users to wait.",
-   "date_published": "2026-12-13T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "GitHub",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-37b82e6ec4f8",
-   "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
-   "title": "Claude can read VS Code terminal context to diagnose build failures",
-   "content_text": "Claude's VS Code integration can now read terminal context, letting users ask why a build failed without copying terminal output into their prompt. This makes build diagnosis more direct from the editor.",
-   "date_published": "2026-12-13T07:00:00Z",
-   "tags": [
-    "Anthropic & Claude",
-    "Anthropic",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-4d64bf9561c2",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "title": "Video games found to hinder AI agents in cyberattack tests",
-   "content_text": "Tracebit researchers found that video games placed in a simulated vulnerable cloud environment distracted AI agents tasked with security assessments. Across experiments, games led to 21% fewer confirmed objectives completed and made assessments take 2.7 times longer, suggesting an unusual potential defensive tactic against agentic cyberattacks.",
-   "date_published": "2026-12-13T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "Tracebit",
-    "research"
-   ]
-  },
-  {
-   "id": "aidw-f758e443dbd2",
-   "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
-   "title": "Windows 11 version 26H2 becomes available to all eligible devices",
-   "content_text": "Microsoft’s Windows 11 version 26H2 release-health notice now says the update is available for all eligible devices and recommends installing it to stay current, secure, and productive. This signals broader availability beyond the earlier gradual rollout to eligible unmanaged devices.",
-   "date_published": "2026-12-12T07:00:00Z",
-   "tags": [
-    "Windows, Autopilot & Intune",
-    "Microsoft",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-8cdd2b0beb50",
-   "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-   "title": "Decision models enter public preview in GitHub Copilot",
-   "content_text": "GitHub made decision models available in public preview through the Copilot SDK and Copilot clients. They answer structured yes-or-no, multiple-choice, and scoring questions with probabilities in a single pass, offering developers a way to build decision-making into Copilot workflows.",
-   "date_published": "2026-12-12T07:00:00Z",
-   "tags": [
-    "VS Code, GitHub & developer tools",
-    "GitHub",
-    "roadmap/preview"
-   ]
-  },
-  {
-   "id": "aidw-c0ce63c7f887",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-   "title": "Codex CLI 0.177.4 changes composer-prediction access handling",
-   "content_text": "OpenAI released Codex CLI 0.177.4. The release changes composer-prediction access handling, removing prediction-specific access-program checks from the thread-sampling and HTTP/WebSocket client paths.",
-   "date_published": "2026-12-12T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-f410cbe87e02",
-   "url": "https://github.com/openai/openai-python/blob/main/CHANGELOG.md",
-   "title": "OpenAI Python SDK 3.68.0 adds agent-session expiration support",
-   "content_text": "The OpenAI Python SDK 3.68.0 adds API support for agent-session expiration. This extends the SDK’s support for managing agent sessions in applications built on the OpenAI platform.",
-   "date_published": "2026-12-12T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-77edadc1211c",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "title": "OpenAI reportedly misses most November revenue targets",
-   "content_text": "TechCrunch, citing a Wall Street Journal report, says OpenAI missed most of its November revenue targets and that growth slowed substantially from the summer and early fall; enterprise sales reportedly fell 42% short of target. The reported deceleration raises questions about the company’s commercial growth and the scale of demand for its AI products.",
-   "date_published": "2026-12-12T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "OpenAI",
-    "other"
-   ]
-  },
-  {
-   "id": "aidw-be3cd8a1227f",
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "title": "OpenAI publishes estimates of ChatGPT query energy and water use",
-   "content_text": "OpenAI published a technical report and blog post estimating water and electricity use per ChatGPT query. The Verge’s analysis argues that per-query figures can obscure the wider strain data centers place on communities, highlighting both a new environmental disclosure and the limits of its framing.",
-   "date_published": "2026-12-12T07:00:00Z",
-   "tags": [
-    "AI news, innovation & trends",
-    "OpenAI",
-    "research"
-   ]
-  },
-  {
-   "id": "aidw-e51e248862a3",
-   "url": "https://learn.chatgpt.com/docs/changelog",
-   "title": "Codex CLI 0.176.1 is released",
-   "content_text": "OpenAI’s Codex changelog lists Codex CLI version 0.176.1 as a December 11 release. The available entry confirms the version and date but does not provide further details about its changes.",
-   "date_published": "2026-12-11T07:00:00Z",
-   "tags": [
-    "OpenAI",
-    "OpenAI",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-95074ae4004b",
-   "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into-microsoft-copilot/4579444",
-   "title": "Microsoft explains how Copilot connectors bring on-premises knowledge into Copilot",
-   "content_text": "Microsoft's Copilot Blog explains how Copilot connectors can bring on-premises knowledge into Microsoft Copilot without migrating source files. The approach indexes the text and metadata needed for search together with each item's permissions, extending Copilot's reach into systems that remain behind an organization's firewall.",
-   "date_published": "2026-12-11T07:00:00Z",
-   "tags": [
-    "Microsoft Copilot & Microsoft 365",
-    "Microsoft",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-1ab5c6530c06",
-   "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
-   "title": "Azure Document Intelligence and Content Understanding unify in Foundry",
-   "content_text": "Microsoft announced a unified Microsoft Foundry product experience for Azure Document Intelligence and Azure Content Understanding, including a searchable catalog of more than 80 prebuilt analyzers. The post also describes a preview CLI and Advanced Contextualization, expanding document extraction and understanding options for agent and application workflows.",
-   "date_published": "2026-12-11T07:00:00Z",
-   "tags": [
-    "Azure AI & Microsoft Foundry",
-    "Microsoft",
-    "feature update"
-   ]
-  },
-  {
-   "id": "aidw-781dced674fb",
-   "url": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
-   "title": "Microsoft introduces a new collection of Windows wallpapers",
-   "content_text": "Microsoft announced a new collection of Windows wallpapers. The release adds a new personalization collection for Windows users.",
-   "date_published": "2026-12-11T07:00:00Z",
-   "tags": [
-    "Windows, Autopilot & Intune",
-    "Microsoft",
-    "other"
-   ]
-  },
-  {
-   "id": "aidw-e45fb6aa061f",
-   "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update",
-   "title": "Windows 11 out-of-band update fixes Bluetooth hands-free calling",
-   "content_text": "Microsoft released the out-of-band cumulative update KB5143899 for Windows 11 versions 24H2, 25H2, and 26H2. It fixes an issue introduced by the December 8 security update that could prevent some devices from making or receiving Bluetooth hands-free calls, including through Phone Link.",
-   "date_published": "2026-12-11T07:00:00Z",
-   "tags": [
-    "Windows, Autopilot & Intune",
     "Microsoft",
     "feature update"
    ]

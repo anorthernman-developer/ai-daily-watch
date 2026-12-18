@@ -2,8 +2,22 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 42,
+ "count": 43,
  "items": [
+  {
+   "id": "99ac9ae23020",
+   "title": "Microsoft Perception MCP server reaches GA with native Foundry integration",
+   "summary": "Microsoft announced that the Perception MCP server is generally available for security workflows across tools including Microsoft Foundry. In Foundry, its tools are available natively for agent builders, enabling agents to triage alerts, investigate threats, prioritize remediation, and return findings into existing workflows.",
+   "source_url": "https://techcommunity.microsoft.com/blog/perception-blog/extend-agentic-security-into-your-workflows-with-the-new-microsoft-perception-mc/4582081",
+   "published_date": "2026-12-16",
+   "company": "Microsoft",
+   "category": "product launch",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/perception-blog/extend-agentic-security-into-your-workflows-with-the-new-microsoft-perception-mc/4582081"
+   ],
+   "briefing": "2026-12-18"
+  },
   {
    "id": "956da7eeb5f5",
    "title": "GPT-6.3 Astra becomes broadly available in Microsoft Foundry",

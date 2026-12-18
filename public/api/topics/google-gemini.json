@@ -2,8 +2,65 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 112,
+ "count": 116,
  "items": [
+  {
+   "id": "05865f2fd7b5",
+   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "Google announced Gemini Live 1, an upgraded real-time voice model, and Gemini Live Duplex 1, a full-duplex model that can see, listen and speak at once. Gemini Live 1 is rolling out in the Gemini mobile app, while both models are available through Google AI Studio and the Live Interactions API.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "published_date": "2026-12-16",
+   "company": "Google",
+   "category": "model release",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "05dd1f8f8af1",
+   "title": "Gemini for Mac makes computer use free",
+   "summary": "Google made computer use in the Gemini app for Mac available at no charge, allowing Gemini to carry out multi-step work across local files, desktop apps and the web while users keep using their screen. The free rollout applies to eligible personal accounts in supported regions and English.",
+   "source_url": "https://x.com/GeminiApp/status/2133238511910396355",
+   "published_date": "2026-12-16",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://x.com/GeminiApp/status/2133238511910396355"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "0bb7759f1f2a",
+   "title": "Google adds Gemini for business and new admin controls to Workspace plans",
+   "summary": "Google announced that Gemini for business, including its multi-step-work agent, is being included in eligible Workspace Business plans, with new administrative controls. Existing Business Starter, Standard and Plus customers can opt in as rollout expands through January 2027, bringing Gemini assistance across web, mobile and Workspace apps.",
+   "source_url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+   "published_date": "2026-12-16",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html?m=1",
+    "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "46249991485d",
+   "title": "Google brings Antigravity and an AI discovery hub to Workspace",
+   "summary": "Google brought Google Antigravity and Gemini 4 Neon to Workspace customers, adding simpler user access to Antigravity and an AI discovery hub for approved tools. Eligible customers can purchase Antigravity through Gemini for business team plans, prepaid credits or a combination of the two.",
+   "source_url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
+   "published_date": "2026-12-16",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+   ],
+   "briefing": "2026-12-18"
+  },
   {
    "id": "49d14c1f92e5",
    "title": "Google introduces Gemini Titanium for cyber defense",

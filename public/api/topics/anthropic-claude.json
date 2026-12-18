@@ -2,8 +2,159 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 131,
+ "count": 140,
  "items": [
+  {
+   "id": "03613f4deef3",
+   "title": "Anthropic and Arm advance a standard for AI-operated hardware",
+   "summary": "Anthropic says it has worked with Arm and HHMI Janelia to extend the Model Hardware Standard to more physical equipment, from sensors to robots. The research-preview standard is intended to let AI agents operate devices through a common, safety-conscious framework.",
+   "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "partnership/deal",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/news/model-hardware-standard-arm"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "063456e38841",
+   "title": "Claude for Outlook becomes generally available on paid plans",
+   "summary": "Anthropic announced that Claude for Outlook is generally available on all paid plans, joining its Excel, PowerPoint, and Word integrations. This broadens access to Claude within Microsoft 365 workflows.",
+   "source_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "40b192fbb4a0",
+   "title": "Claude Desktop adds file transfers to managed MCP servers",
+   "summary": "In Claude Desktop on third-party deployments, users can send files to managed HTTP MCP servers and save files returned by those servers. This expands managed MCP workflows to include file exchange.",
+   "source_url": "https://claude.com/changelog/desktop-3p-mcp-file-transfers",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/desktop-3p-mcp-file-transfers"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "75512a333c88",
+   "title": "Claude adds beta sign-in with Claude for third-party apps",
+   "summary": "Developers can let users sign up or sign in to a connector, app, or website with their Claude account. Anthropic also opened sign-in app creation in the Claude Console, with testing for up to 10 users before review.",
+   "source_url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "77db4f0d7a74",
+   "title": "OpenTelemetry for the Claude Platform becomes generally available",
+   "summary": "OpenTelemetry tracing for Claude Platform is now generally available, and the telemetry destinations API no longer requires its beta header. This moves the observability capability beyond beta for developers integrating Claude requests with their monitoring systems.",
+   "source_url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "a63e7c1463cf",
+   "title": "MCP tunnels become generally available on Claude Enterprise",
+   "summary": "Claude Enterprise customers can now use MCP tunnels to connect Claude to MCP servers inside a private network. General availability makes the private-network connection option broadly available to Enterprise users.",
+   "source_url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/mcp-tunnels-is-generally-available"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "bbb63d960ecd",
+   "title": "Anthropic releases a public-beta Rust SDK for the Claude API",
+   "summary": "The Claude API Rust SDK is available in public beta with typed requests and responses. The Platform release notes also describe streaming, structured outputs, retries, pagination, OpenTelemetry tracing, and authentication options.",
+   "source_url": "https://claude.com/changelog/rust-sdk-for-claude-api",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://claude.com/changelog/rust-sdk-for-claude-api"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "c837f7b2d68c",
+   "title": "Claude for Word consolidates tracked redlines",
+   "summary": "Claude for Word now gathers its edits to a counterparty’s markup as tracked changes in one place. Users can review and accept or reject each change from that consolidated view.",
+   "source_url": "https://claude.com/changelog/claude-for-word-redlining",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/claude-for-word-redlining"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude API tracing adds visibility into advisor and agent compaction calls",
+   "summary": "API tracing now records advisor-tool model calls with model and token-usage details, and covers compactions in Managed Agents sessions. The added spans give developers more granular visibility into model usage in agent workflows.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "f90d83c2681c",
+   "title": "Claude for PowerPoint can build slides in parallel",
+   "summary": "Claude for PowerPoint can now generate several slides at once rather than building them sequentially. Anthropic says this helps users receive a complete deck sooner.",
+   "source_url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/claude-for-powerpoint-parallel-slides"
+   ],
+   "briefing": "2026-12-18"
+  },
   {
    "id": "9a6fd3f81578",
    "title": "Anthropic podcast explores AI’s potential to accelerate scientific discovery",
@@ -129,20 +280,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://claude.com/changelog/claude-profiles-on-max-plans"
-   ],
-   "briefing": "2026-12-17"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Platform expands Compliance API activity-feed access",
-   "summary": "Anthropic expanded what organization-restricted Compliance API keys can read in the Activity Feed, adding sign-ins, sign-outs, and changes to parent-organization security settings. The change is rolling out gradually, broadening enterprise administrators’ visibility across organization activity.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-08",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-17"
   },

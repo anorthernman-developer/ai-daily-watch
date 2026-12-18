@@ -2,8 +2,51 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 55,
+ "count": 57,
  "items": [
+  {
+   "id": "2a15093dc3a4",
+   "title": "Copilot brings Slack, Zoom, and Workday context into its experience",
+   "summary": "Microsoft announced that Copilot can bring conversations, meetings, and people information from Slack, Zoom, and Workday into its experience. The integrations broaden the work context available to Copilot across commonly used third-party services.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with-copilot/4582460",
+   "published_date": "2026-12-16",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/category/microsoft-copilot",
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with-copilot/4582460"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "76766895d8bd",
+   "title": "Microsoft announces Copilot Credit Capacity Pack pricing changes for January",
+   "summary": "Microsoft said that, starting January 1, 2027, it will change the availability of certain AI Pre-Purchase Plans and the pricing of Copilot Credit Capacity Packs. The announcement signals changes to how partners can procure Copilot capacity, although it does not state the revised prices or specific plan details in the available excerpt.",
+   "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december",
+   "published_date": "2026-12-16",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "e469d189dbc4",
+   "title": "Microsoft expands Grok availability in Copilot beyond Frontier",
+   "summary": "Microsoft is expanding access to Grok models in Microsoft Copilot beyond the Frontier program through SpaceXSI as a subprocessor. Eligible organizations receive an administrator setting, initially disabled, that Microsoft says will be enabled for all users by January 21, 2027.",
+   "source_url": "https://mc.merill.net/message/MC1595002",
+   "published_date": "2026-12-16",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://mc.merill.net/message/MC1595002"
+   ],
+   "briefing": "2026-12-18"
+  },
   {
    "id": "3345388c4d99",
    "title": "Copilot Cowork and Chat add shared project context",
@@ -186,20 +229,6 @@
     "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all"
    ],
    "briefing": "2026-12-04"
-  },
-  {
-   "id": "76766895d8bd",
-   "title": "Microsoft relanza las SKU de Copilot para Educación sin requisitos previos y publica una corrección temporal de precios",
-   "summary": "Microsoft relanzó el 1 de diciembre las SKU Microsoft 365 Copilot EDU Faculty y Student sin requisitos previos. La página también advierte de un precio NET incorrecto de 18 USD en la lista de diciembre y establece una pauta temporal para las transacciones de clientes nuevos de licencias por volumen durante diciembre, mientras se corrige el problema; para clientes CSP nuevos o existentes, indica usar la lista y las SKU de diciembre.",
-   "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december",
-   "published_date": "2026-12-01",
-   "company": "Microsoft",
-   "category": "pricing/licensing",
-   "topic": "copilot-m365",
-   "citations": [
-    "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
-   ],
-   "briefing": "2026-12-03"
   },
   {
    "id": "800fa403f7dc",

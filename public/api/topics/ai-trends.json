@@ -2,8 +2,95 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 194,
+ "count": 200,
  "items": [
+  {
+   "id": "1b0d3f6ab7d7",
+   "title": "Google DeepMind releases Gemini Live 1 and Live Duplex 1",
+   "summary": "Google DeepMind announced Gemini Live 1, a real-time voice model for production-scale agents, and Gemini Live Duplex 1, which can see, listen, and speak simultaneously. The paired releases push conversational AI toward more natural, continuous audio-visual interaction and scalable voice-agent deployments.",
+   "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "published_date": "2026-12-16",
+   "company": "Google DeepMind",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+    "https://deepmind.google/models/model-cards/gemini-live-duplex-1",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "486cd75f8f63",
+   "title": "Google introduces Gemini Titanium for frontier cyber defense",
+   "summary": "Google introduced Gemini Titanium, a frontier model specialized for cybersecurity and defensive security workflows. The initial rollout is through a vetted partner program, positioning the model as a restricted security tool rather than a general public release.",
+   "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "published_date": "2026-12-16",
+   "company": "Google DeepMind",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "5d5f694a8826",
+   "title": "Former researchers allege OpenAI and Anthropic compromised safety standards",
+   "summary": "Former researchers from OpenAI and Anthropic alleged in newly public sworn statements that the companies compromised or misrepresented aspects of AI safety work to remain competitive. The allegations, reported as part of litigation seeking independent safety oversight, intensify scrutiny of how frontier labs assess and disclose model risks.",
+   "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "published_date": "2026-12-16",
+   "company": "OpenAI and Anthropic",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "db43181a3d67",
+   "title": "Google gives schools an option to turn off AI features in Search",
+   "summary": "Google said K–12 administrators will be able to choose a Search version without AI Overviews, AI Mode, or Google Lens, and that similar controls will be offered to parents. The change gives schools and families an explicit way to limit AI features in educational search following criticism of Google’s earlier approach.",
+   "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "published_date": "2026-12-16",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "dffbb1203456",
+   "title": "Cyera raises $1 billion at a $20 billion valuation",
+   "summary": "Cyera raised $1 billion in a Series H at a $20 billion valuation, led by Cyberstarts and joined by a group of existing and new investors. The company said the financing will accelerate research and development, international expansion, and acquisitions as it builds security tools for enterprises deploying AI agents.",
+   "source_url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+   "published_date": "2026-12-16",
+   "company": "Cyera",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "e9a5e3322ec2",
+   "title": "Four states sue major AI developers over frontier-model safety",
+   "summary": "Attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire filed a federal lawsuit against major U.S. and Chinese AI developers, seeking independent safety oversight and a halt to unsafe frontier development. The case brings disputes over frontier-model safety into court and seeks enforceable, independent review.",
+   "source_url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+   "published_date": "2026-12-16",
+   "company": "Four U.S. state attorneys general",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+   ],
+   "briefing": "2026-12-18"
+  },
   {
    "id": "c871c7e258dc",
    "title": "Adobe adds an option to disable generative AI in Photoshop and Lightroom",

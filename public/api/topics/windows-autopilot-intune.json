@@ -2,8 +2,36 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 46,
+ "count": 48,
  "items": [
+  {
+   "id": "2acbf2368b55",
+   "title": "Windows 11 Insider Experimental build expands Windows Search actions",
+   "summary": "Microsoft released Windows 11 Insider Preview build 26340.10280 to the Experimental channel. The preview expands Windows Search with inline calculations and unit conversions, plus actions to open Terminal or Command Prompt as administrator, connect to a VPN, and adjust taskbar position.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026",
+   "published_date": "2026-12-16",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026"
+   ],
+   "briefing": "2026-12-18"
+  },
+  {
+   "id": "c102a39ffb1f",
+   "title": "Intune makes Windows update maintenance windows generally available",
+   "summary": "Microsoft’s December Intune roundup announced that maintenance windows for Windows updates are generally available. Administrators can schedule automatic update actions in device-local time, covering Windows Update content such as security and Hotpatch updates, .NET and Defender updates, drivers, firmware, and feature updates.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-%E2%80%93-december/4537398",
+   "published_date": "2026-12-16",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-%E2%80%93-december/4537398"
+   ],
+   "briefing": "2026-12-18"
+  },
   {
    "id": "7cd62cb7b81e",
    "title": "Microsoft releases new Windows 11 Insider preview builds",
