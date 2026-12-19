@@ -2,8 +2,37 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 200,
+ "count": 202,
  "items": [
+  {
+   "id": "329aa057841b",
+   "title": "Mistral previews open-weight Mistral 5 Nano and Flash",
+   "summary": "Mistral previewed Mistral 5 Nano and Mistral 5 Flash as open-weight models developed with NVIDIA and the Nemotron Coalition. The release adds new options to the open-model field, with the models aimed at efficient deployment.",
+   "source_url": "https://mistral.ai/news/mistral-5",
+   "published_date": "2026-12-17",
+   "company": "Mistral AI",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://mistral.ai/news/mistral-5",
+    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "c2548b031d4f",
+   "title": "Claude adds voice-driven task triggers and email drafting",
+   "summary": "Anthropic added voice-driven task triggers and email drafting to Claude, alongside expanded language support for dictation and voice mode. The update brings voice interaction beyond spoken responses toward taking actions and composing communications.",
+   "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice"
+   ],
+   "briefing": "2026-12-19"
+  },
   {
    "id": "1b0d3f6ab7d7",
    "title": "Google DeepMind releases Gemini Live 1 and Live Duplex 1",

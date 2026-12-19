@@ -2,8 +2,23 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 48,
+ "count": 49,
  "items": [
+  {
+   "id": "f669618f17bd",
+   "title": "Intune documents tenant-wide Windows eSIM status reporting",
+   "summary": "Microsoft Intune documentation added a read-only Microsoft Graph beta endpoint, GET /deviceManagement/deviceESimStatuses, for retrieving Windows eSIM profile identifiers, installation states, and download or installation errors across a tenant. This gives administrators a documented way to report and export eSIM status in bulk.",
+   "source_url": "https://learn.microsoft.com/en-us/intune/whats-new",
+   "published_date": "2026-12-17",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://daily.intune.admin.news/changes/2026-12-17/index-04/",
+    "https://learn.microsoft.com/en-us/intune/whats-new"
+   ],
+   "briefing": "2026-12-19"
+  },
   {
    "id": "2acbf2368b55",
    "title": "Windows 11 Insider Experimental build expands Windows Search actions",

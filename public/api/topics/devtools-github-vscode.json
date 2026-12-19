@@ -2,8 +2,78 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 203,
+ "count": 208,
  "items": [
+  {
+   "id": "cb0b121f6b14",
+   "title": "GitHub adds a separate enterprise policy for Copilot in Mobile",
+   "summary": "Enterprises using Copilot Business or Enterprise can now control GitHub Copilot availability in GitHub Mobile through a dedicated enterprise setting. This gives administrators a separate policy control for mobile use.",
+   "source_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+   "published_date": "2026-12-18",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "5cbf090b9c64",
+   "title": "Pull request Overview adds check reruns and review dismissal",
+   "summary": "GitHub updated the pull request Overview page so users can rerun failed Actions checks without opening their details pages and dismiss reviews directly from review cards. The changes reduce navigation during common review and CI troubleshooting tasks.",
+   "source_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+   "published_date": "2026-12-17",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "7538f074915f",
+   "title": "Copilot usage metrics API adds app-version reporting",
+   "summary": "Per-user Copilot usage metrics now include the most recently recorded Copilot app version for each user and the time it was sampled. Administrators can use the field to track rollouts, identify older app versions, and troubleshoot version-related issues.",
+   "source_url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+   "published_date": "2026-12-17",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "bc2af7fbda42",
+   "title": "GitHub MCP server adds a tool to list Code Quality findings",
+   "summary": "The GitHub MCP server added a `list_code_quality_findings` tool that lets agents retrieve a repository’s open or dismissed Code Quality findings, sort them, and paginate through results. Agents can then pass a finding to the existing detail tool to investigate or work on a fix.",
+   "source_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+   "published_date": "2026-12-17",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "e225e6ecb65d",
+   "title": "Azure Cosmos DB Emulator previews database branching",
+   "summary": "Microsoft announced database branching for the Azure Cosmos DB Emulator in public preview. Branching lets developers start a new task from data produced by another task without rerunning the steps that produced it, supporting more efficient iterative development.",
+   "source_url": "https://devblogs.microsoft.com/cosmosdb/announcing-database-branching-for-the-azure-cosmos-db-emulator-in-public-preview/",
+   "published_date": "2026-12-17",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/cosmosdb/announcing-database-branching-for-the-azure-cosmos-db-emulator-in-public-preview/"
+   ],
+   "briefing": "2026-12-19"
+  },
   {
    "id": "e400bfed8206",
    "title": "GitHub Code Quality requires billing setup before enablement",

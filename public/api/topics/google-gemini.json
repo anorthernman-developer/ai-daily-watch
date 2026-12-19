@@ -2,8 +2,37 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 116,
+ "count": 118,
  "items": [
+  {
+   "id": "ac05f8c6b33d",
+   "title": "Google announces Gemini Helium to replace Hydrogen",
+   "summary": "Google announced Gemini Helium as a replacement for Gemini 4 Hydrogen, according to 9to5Google. This is a new model development within Google’s Gemini model lineup.",
+   "source_url": "https://9to5google.com/2026/12/18/gemini-helium/",
+   "published_date": "2026-12-18",
+   "company": "Google",
+   "category": "model release",
+   "topic": "google-gemini",
+   "citations": [
+    "https://9to5google.com/",
+    "https://9to5google.com/2026/12/18/gemini-helium/"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "8f0a84e3bed2",
+   "title": "Gemini Live adds voice speed controls on Android and iOS",
+   "summary": "Google added controls to speed up or slow down Gemini Live’s voice on Android and iOS. The change gives users direct control over the pace of spoken responses.",
+   "source_url": "https://9to5google.com/2026/12/17/gemini-live-voice-speed/",
+   "published_date": "2026-12-17",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://9to5google.com/2026/12/17/gemini-live-voice-speed/"
+   ],
+   "briefing": "2026-12-19"
+  },
   {
    "id": "05865f2fd7b5",
    "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1",

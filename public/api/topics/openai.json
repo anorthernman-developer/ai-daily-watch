@@ -2,8 +2,126 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 115,
+ "count": 122,
  "items": [
+  {
+   "id": "5ff6c8f76866",
+   "title": "OpenAI Go SDK 4.13.0 adds API and performance improvements",
+   "summary": "OpenAI released Go SDK version 4.13.0, adding support for reading organization and project API-key expiry policies and audio in Responses tool results. It also reduces SDK startup work, binary size, and response allocations.",
+   "source_url": "https://github.com/openai/openai-go/releases/tag/v4.13.0",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/openai-go/releases/tag/v4.13.0"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "180469f0d032",
+   "title": "Codex CLI publishes 0.180.0-alpha.3 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.3. The release entry identifies the prerelease but provides no further description of its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+   "published_date": "2026-12-17",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://communaute-ia.fr/breves/codex-la-preversion-rust-v0-180-0-alpha-3-publiee-ddad6d/",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "3bf7f4bcfffb",
+   "title": "PerfectTed uses OpenAI tools to scale its matcha brand",
+   "summary": "OpenAI profiled PerfectTed’s use of ChatGPT, Codex, and the API to automate work and help its team develop campaigns and ideas. The company reports about 600 hours returned to its events team and a reduction in campaign planning timelines from months to weeks.",
+   "source_url": "https://openai.com/business/customer-stories/perfectted",
+   "published_date": "2026-12-17",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/business/customer-stories/perfectted"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "596112cad5a5",
+   "title": "OpenAI publishes its 2026 global post-election report",
+   "summary": "OpenAI published a report on its work supporting voters, combating misuse, and equipping defenders during global elections in 2026. It also describes misuse cases such as attempts to generate fake reader comments, providing a company account of election-related threats and responses.",
+   "source_url": "https://openai.com/index/global-post-election-report/",
+   "published_date": "2026-12-17",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/global-post-election-report/"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "96d81dbc6c13",
+   "title": "OpenAI backs funding and permanent authorization for CAISSI",
+   "summary": "OpenAI submitted a letter supporting the Center for Advancing Innovation and Standards for Super Intelligence, including additional funding and legislation to authorize the center permanently. The submission records a concrete OpenAI position on institutional standards and governance for advanced AI.",
+   "source_url": "https://cdn.openai.com/pdf/20261217-letter-to-cjs-approps-re-caissi.pdf",
+   "published_date": "2026-12-17",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://cdn.openai.com/pdf/20261217-letter-to-cjs-approps-re-caissi.pdf"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "c2296d32ecc1",
+   "title": "OpenAI publishes its first Public Benefit Impact Report",
+   "summary": "OpenAI published its first Public Benefit Impact Report, describing progress against four objectives: advancing AI, distributing its benefits, protecting people and preserving human control, and growing responsibly. OpenAI said it will issue the report annually, making this a new recurring account of its public-benefit work.",
+   "source_url": "https://openai.com/index/pbc-impact-report-2026/",
+   "published_date": "2026-12-17",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2133672576673026071",
+    "https://openai.com/index/pbc-impact-report-2026/"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT brings your dot to Apple Watch",
+   "summary": "OpenAI announced a new ChatGPT app for Apple Watch that lets eligible users see messages from their dot, reply by typing or dictation, and start an in-app voice call. The watch integration extends access to the dot beyond the phone and desktop apps.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-17",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes?entree=edit-spreadsheets-together-in-chatgpt",
+    "https://agentsnacks.ai/daily/2026-12-18-chatgpt-dot-apple-watch/",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "ddb0ed4a35ef",
+   "title": "Codex CLI 0.179.0 adds interface and performance updates",
+   "summary": "OpenAI released Codex CLI 0.179.0. The release adds a shortcut to hide both sidebars while preserving a draft and includes performance work such as reusing HTTP connections across model requests.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "published_date": "2026-12-17",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://releasealert.dev/github/openai/codex",
+    "https://aiticker.site/tools/codex/0.179.0/",
+    "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
+   ],
+   "briefing": "2026-12-19"
+  },
   {
    "id": "1f0fa2569a65",
    "title": "OpenAI says more websites are allowing access for ChatGPT agents",
@@ -190,20 +308,6 @@
    "citations": [
     "https://openai.com/business/customer-stories/mixi-codex",
     "https://openai.com/news/rss.xml"
-   ],
-   "briefing": "2026-12-16"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT combines Chat and Work in one conversation",
-   "summary": "OpenAI brought Chat and Work together so users can ask questions, create files, and take action on the web in one conversation, removing the need to switch between separate tabs. The change streamlines the ChatGPT workflow.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-12-14",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-12-16"
   },

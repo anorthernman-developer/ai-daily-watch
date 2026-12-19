@@ -2,8 +2,150 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 140,
+ "count": 149,
  "items": [
+  {
+   "id": "0f7394caab1f",
+   "title": "Claude Data certified queries and live sharing exit beta",
+   "summary": "Certified queries and live sharing in Claude Data are now generally available rather than in beta. Data teams can designate approved queries for reuse, while administrators can control Claude Data and live sharing in organization settings.",
+   "source_url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "12041506da3a",
+   "title": "Claude Whiteboards becomes generally available",
+   "summary": "Claude Whiteboards left beta and became generally available across Free, Pro, Max, Ultra, Team, and Enterprise plans. Teams can brainstorm with Claude on a shared board, organize notes, and turn the board into a document or deck.",
+   "source_url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+    "https://claude.com/changelog"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "320a6dba163a",
+   "title": "Claude Code 2.1.352 adds review for stacked branches",
+   "summary": "Claude Code 2.1.352 adds `/code-review --stack` to review a branch and its stacked branches in one run, grouping findings by branch and optionally posting each finding to that branch’s pull request. The release also contains additional fixes and changes for Claude Code users.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "873148fee045",
+   "title": "Claude Sheets becomes generally available",
+   "summary": "Claude Sheets reached general availability, letting users ask Claude to build trackers, budgets, and financial models in an editable sheet. The release brings collaborative spreadsheet creation out of beta.",
+   "source_url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/claude-sheets-is-generally-available"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "98485e87b11c",
+   "title": "Anthropic releases Claude Conjectures and offers up to $100 million for validation",
+   "summary": "Anthropic opened a public catalog of several hundred biology conjectures selected from tens of thousands of candidates generated with Claude, and offered up to $100 million in grants for scientists to test them. The effort puts Claude-generated research hypotheses into external experimental validation rather than presenting them as confirmed findings.",
+   "source_url": "https://www.anthropic.com/conjectures",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://www.anthropic.com/conjectures"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "9f49091739d3",
+   "title": "Claude adds Quick write dictation and live translation",
+   "summary": "Anthropic launched Quick write in beta for Claude Desktop, letting users dictate or ask Claude to write and edit text in other apps; it also introduced live translation in beta and expanded language support for dictation and voice mode. These updates extend Claude voice workflows beyond ordinary conversations across desktop and mobile.",
+   "source_url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "http://claude.com/resources/articles/talk-instead-of-type"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "cf261a4ca015",
+   "title": "Claude Platform partners can offer zero data retention with Enterprise Frontier Safeguards",
+   "summary": "Approved companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, which entered beta for platform partners. The offering pairs access to capable models with automated monitoring for sophisticated misuse while preserving zero data retention.",
+   "source_url": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "http://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "cf8d4bcb53a3",
+   "title": "Smart Reports MCP enters beta for Claude Enterprise",
+   "summary": "Smart Reports MCP entered beta, allowing Claude Enterprise administrators to ask Claude in chat how their organization uses Claude. The feature brings organization-usage reporting into an interactive Claude workflow.",
+   "source_url": "https://claude.com/changelog/smart-reports-mcp",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/smart-reports-mcp"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "fbbdad954270",
+   "title": "Claude Motion becomes generally available for Team and Enterprise",
+   "summary": "Claude Motion became generally available on Team and Enterprise, enabling users to animate charts, text, shapes, and images and adjust individual content or timing. The change expands access to the visual-animation capability beyond its earlier availability.",
+   "source_url": "https://claude.com/changelog/claude-motion-is-now-generally-available",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/claude-motion-is-now-generally-available"
+   ],
+   "briefing": "2026-12-19"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Enterprise usage and cost analytics adds tag breakdowns",
+   "summary": "The Usage and Cost Analytics API can now break down usage and cost by tags across projects and chats or sessions outside projects. The capability is in beta for eligible Claude Enterprise organizations, supporting cost attribution such as by internal code.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-19"
+  },
   {
    "id": "03613f4deef3",
    "title": "Anthropic and Arm advance a standard for AI-operated hardware",
@@ -123,20 +265,6 @@
    "citations": [
     "https://claude.com/changelog",
     "https://claude.com/changelog/claude-for-word-redlining"
-   ],
-   "briefing": "2026-12-18"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude API tracing adds visibility into advisor and agent compaction calls",
-   "summary": "API tracing now records advisor-tool model calls with model and token-usage details, and covers compactions in Managed Agents sessions. The added spans give developers more granular visibility into model usage in agent workflows.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-16",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-18"
   },

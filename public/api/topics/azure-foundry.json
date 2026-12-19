@@ -2,8 +2,22 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 43,
+ "count": 44,
  "items": [
+  {
+   "id": "4399d2151dde",
+   "title": "Foundry post reports Agentic RFT results for a shopping agent",
+   "summary": "A Microsoft Foundry post shared frontier results from training a shopping agent with Agentic RFT. The listing identifies the research topic but does not expose detailed results, so no quantitative performance claim is made.",
+   "source_url": "https://techcommunity.microsoft.com/category/azure-ai-foundry/blog/azure-ai-foundry-blog",
+   "published_date": "2026-12-17",
+   "company": "Microsoft",
+   "category": "research",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/category/azure-ai-foundry/blog/azure-ai-foundry-blog"
+   ],
+   "briefing": "2026-12-19"
+  },
   {
    "id": "99ac9ae23020",
    "title": "Microsoft Perception MCP server reaches GA with native Foundry integration",
