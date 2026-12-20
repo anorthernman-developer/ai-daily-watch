@@ -2,8 +2,37 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 49,
+ "count": 50,
  "items": [
+  {
+   "id": "a17eb93b7a17",
+   "title": "Windows details native support for post-quantum cryptography",
+   "summary": "Microsoft described post-quantum cryptography capabilities available today in Windows 11 version 24H2 and later, including support for standardized algorithms and post-quantum TLS 1.3 key exchange and certificate authentication. This documents Windows platform support organizations can use to prepare for future cryptographic risks.",
+   "source_url": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
+   "published_date": "2026-12-18",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://kevke.dev/news/windows-11-adds-post-quantum-cryptography-support",
+    "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "ac8166cefe05",
+   "title": "Microsoft marks Windows 11 December update installation failures mitigated",
+   "summary": "Microsoft updated Windows 11 release health to mark the issue preventing some devices from installing the December 2026 security update with error 0x800f081f as mitigated. The documented mitigation is automatic repair, enabling affected devices to install updates successfully.",
+   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+   "published_date": "2026-12-18",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+   ],
+   "briefing": "2026-12-20"
+  },
   {
    "id": "f669618f17bd",
    "title": "Intune documents tenant-wide Windows eSIM status reporting",
@@ -132,20 +161,6 @@
     "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update"
    ],
    "briefing": "2026-12-12"
-  },
-  {
-   "id": "ac8166cefe05",
-   "title": "Windows 11 update resolves SQL Server linked-server connection issue",
-   "summary": "Microsoft marked the Windows 11 issue in which SQL Server linked-server connections could remain open after queries as resolved by updates released December 8, including KB5135566. The resolution removes the need for the documented workaround for devices that install the December update or a later one.",
-   "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
-   "published_date": "2026-12-08",
-   "company": "Microsoft",
-   "category": "other",
-   "topic": "windows-autopilot-intune",
-   "citations": [
-    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
-   ],
-   "briefing": "2026-12-10"
   },
   {
    "id": "c652082e2ec5",

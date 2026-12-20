@@ -2,8 +2,81 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 208,
+ "count": 213,
  "items": [
+  {
+   "id": "401c45935444",
+   "title": "GitHub retires selected models across Copilot experiences",
+   "summary": "GitHub marked selected models as deprecated across Copilot Chat, inline edits, ask and agent modes, and code completions, effective December 18. The notice directs users to switch to supported alternatives and says administrators may need to enable replacement models through plan policies.",
+   "source_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+   "published_date": "2026-12-18",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "6002eb6a2238",
+   "title": "GitHub previews AI Scan alerts for weak and classical cryptography",
+   "summary": "GitHub put AI Scan alerts for weak and classical cryptography into public preview for code-scanning repositories. The detections help teams identify cryptographic code that may need review as they prepare for post-quantum cryptography migration.",
+   "source_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+   "published_date": "2026-12-18",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://newsglass.app/en/story/c_github-changelog-copilot_1bf1b70a571487bcbf8f",
+    "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "7dd37a38b86f",
+   "title": "Copilot CLI 1.0.129 adds saved folders and workspace controls",
+   "summary": "Copilot CLI 1.0.129 adds saved folder access for future sessions and loads project skills and MCP server configuration in trusted workspaces. Its release notes also describe additional safeguards for remote branch or tag deletion and clearer sandbox policy information.",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129",
+   "published_date": "2026-12-18",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/github/copilot-cli/releases/tag/v1.0.129",
+    "https://github.com/github/copilot-cli/blob/main/changelog.md"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "951e473787e7",
+   "title": "GitHub Apps preview federation for Actions workflows",
+   "summary": "GitHub Apps began previewing workload federation for GitHub Actions workflows. A workflow can exchange its OIDC token for a short-lived installation token instead of storing an app private key in Actions secrets; the preview is limited to private apps used within their owning organization.",
+   "source_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+   "published_date": "2026-12-18",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://platformchangelog.dev/e/286550-github-apps-now-trust-actions-workflows-as-credentials",
+    "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "d5a31a414001",
+   "title": "GitHub explains how to add custom CodeQL queries to code scanning",
+   "summary": "GitHub published a practical guide to configuring advanced setup and adding custom CodeQL queries to code scanning. It explains how teams can configure query packs to tailor scanning to their repositories.",
+   "source_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "published_date": "2026-12-18",
+   "company": "GitHub",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+   ],
+   "briefing": "2026-12-20"
+  },
   {
    "id": "cb0b121f6b14",
    "title": "GitHub adds a separate enterprise policy for Copilot in Mobile",

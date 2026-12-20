@@ -2,8 +2,264 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 149,
+ "count": 164,
  "items": [
+  {
+   "id": "18e9e6c2bd6b",
+   "title": "Claude can find and fill verification codes on Team plans",
+   "summary": "On Team plans, Claude can find a two-step verification code during a browser task and fill it after the user approves. This adds a confirmation-based way to handle verification steps in browser workflows.",
+   "source_url": "https://claude.com/changelog/claude-finds-verification-codes",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/changelog/claude-finds-verification-codes"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "1958d3e4bc0a",
+   "title": "Claude adds secure forms for browser-task PINs and API keys",
+   "summary": "Claude browser tasks now offer a secure form for entering PINs and API keys instead of entering them in chat. The option is rolling out to eligible individual and organizational plans, reducing exposure of sensitive credentials in conversation text.",
+   "source_url": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/changelog/secure-form-pins-and-api-keys"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "1bcae0d845ff",
+   "title": "Your library becomes available in Claude",
+   "summary": "Anthropic announced the availability of Your library in Claude. The release adds a library destination to the Claude product experience.",
+   "source_url": "https://claude.com/changelog/your-library",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/rss.xml",
+    "https://claude.com/changelog/your-library"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "5920de4aa702",
+   "title": "Anthropic announces February changes to Claude Code auto mode",
+   "summary": "Anthropic announced changes to Claude Code auto mode taking effect February 16, 2027, and advised users to update Claude products and check any gateway they use before that date to continue using auto mode. This is an advance compatibility notice for developers and administrators.",
+   "source_url": "https://claude.com/changelog/auto-mode-changes-february-16",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "roadmap/preview",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/changelog/rss.xml",
+    "https://claude.com/changelog/auto-mode-changes-february-16"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "673d1ec28202",
+   "title": "Claude Code 2.1.353 makes MCP server skills generally available",
+   "summary": "Claude Code 2.1.353 makes skills from MCP servers generally available and adds earlier-turn results to JSON output when background work starts another turn, among other changes. It also adds image thumbnails in supported fullscreen terminals and updates Claude Opus 4.1 retirement warnings.",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "6b880b97414b",
+   "title": "Salesforce executive argues safeguards belong in AI architecture",
+   "summary": "Salesforce Chief Trust and Infrastructure Officer Meir Amiel discussed why safeguards belong in the architecture of frontier-AI deployments and what security leaders should ask before adopting them. The article focuses on protecting customer trust in enterprise use of AI.",
+   "source_url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+   "published_date": "2026-12-18",
+   "company": "Anthropic and Salesforce",
+   "category": "other",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "8c16bc08199e",
+   "title": "Claude for Government adds usage and estimated-spend views",
+   "summary": "Usage and estimated-spend views became available in Claude for Government, as announced in the December 18 changelog. This adds usage and cost visibility for government customers.",
+   "source_url": "https://claude.com/changelog/government-usage-and-spend-views",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/rss.xml"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "93cc5a8701c8",
+   "title": "Claude adds a privacy mode for Personal Finance",
+   "summary": "Claude’s Personal Finance beta can now be opened with balances hidden from nearby viewers. The privacy option reduces exposure of sensitive financial information when using the feature in shared spaces.",
+   "source_url": "https://claude.com/changelog/personal-finance-privacy-mode",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/changelog/personal-finance-privacy-mode"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "9617bd33f3c7",
+   "title": "Claude Enterprise project tags become generally available",
+   "summary": "Project tags became generally available for eligible Claude Enterprise organizations. Organizations can tag projects, chats, and sessions with existing internal codes and view most spend by tag.",
+   "source_url": "https://claude.com/changelog/project-tags-is-now-generally-available",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/changelog/project-tags-is-now-generally-available"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "a8638e58ab66",
+   "title": "Claude API beta adds images returned by MCP tools",
+   "summary": "The Messages API MCP connector entered beta support for images returned by remote MCP tools, so Claude receives the actual image instead of only a text representation. The response includes the images in the `mcp_tool_result` block.",
+   "source_url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://claude.com/changelog/mcp-tool-images-on-the-messages-api"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "aa16d50feadf",
+   "title": "Claude connector file transfers become generally available",
+   "summary": "File transfers with supported connected apps are now generally available: users can send files to those apps and save files returned from them. This extends connector workflows to include file exchange.",
+   "source_url": "https://claude.com/changelog/files-now-work-with-connectors",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/changelog/files-now-work-with-connectors"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "b1b82e2cd6c2",
+   "title": "Claude users can give tasks in voice mode",
+   "summary": "Claude users can now give Claude tasks in voice mode, according to the December 18 changelog. The update extends voice interaction toward directing work.",
+   "source_url": "https://claude.com/changelog/request-work-in-voice-mode",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/rss.xml",
+    "https://claude.com/changelog/request-work-in-voice-mode"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "b44a603dfee1",
+   "title": "Claude adds saved logins for browser tasks",
+   "summary": "Anthropic announced saved logins for Claude browser tasks. The changelog item adds a reusable-login capability to browser-task workflows.",
+   "source_url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/changelog/rss.xml",
+    "https://claude.com/changelog/saved-logins-for-browser-tasks"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Platform announces P-384 certificate transition",
+   "summary": "Anthropic announced that TLS certificates for the Claude API, Console, and claude.ai are changing to P-384 keys. Clients using TLS 1.2 without P-384 should enable TLS 1.3 or P-384; the API is expected to require TLS 1.3 in the future.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "security",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "ec7f18a5b848",
+   "title": "Self-hosted Agent Proxy for Claude Code enters beta",
+   "summary": "Anthropic opened a beta self-hosted Agent Proxy for Claude Code. It lets sessions on self-hosted runners use internal APIs and tools without giving the sessions the services’ credentials.",
+   "source_url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://support.claude.com/en/articles/12138966-release-notes",
+    "https://claude.com/changelog/rss.xml",
+    "https://claude.com/changelog/proxy-for-self-hosted-claude-code"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "f9d3c054037b",
+   "title": "Anthropic outlines seven security projects for defenders",
+   "summary": "Anthropic Cybersecurity Lead Michael Moore outlined seven longer-term projects security teams should begin to strengthen defenses against AI-enabled attacks. The article offers defensive priorities for organizations preparing for those threats.",
+   "source_url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "other",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "fd1261980777",
+   "title": "Morgan Stanley works with Claude on financial investigations",
+   "summary": "Morgan Stanley worked with Anthropic to create Claude agents that trace information and investigate exceptions in financial differences and fund administration. The deployment is intended to give finance and fund specialists more time for work requiring human judgment.",
+   "source_url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+   "published_date": "2026-12-18",
+   "company": "Anthropic and Morgan Stanley",
+   "category": "partnership/deal",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+   ],
+   "briefing": "2026-12-20"
+  },
   {
    "id": "0f7394caab1f",
    "title": "Claude Data certified queries and live sharing exit beta",
@@ -62,20 +318,6 @@
    "briefing": "2026-12-19"
   },
   {
-   "id": "98485e87b11c",
-   "title": "Anthropic releases Claude Conjectures and offers up to $100 million for validation",
-   "summary": "Anthropic opened a public catalog of several hundred biology conjectures selected from tens of thousands of candidates generated with Claude, and offered up to $100 million in grants for scientists to test them. The effort puts Claude-generated research hypotheses into external experimental validation rather than presenting them as confirmed findings.",
-   "source_url": "https://www.anthropic.com/conjectures",
-   "published_date": "2026-12-17",
-   "company": "Anthropic",
-   "category": "research",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://www.anthropic.com/conjectures"
-   ],
-   "briefing": "2026-12-19"
-  },
-  {
    "id": "9f49091739d3",
    "title": "Claude adds Quick write dictation and live translation",
    "summary": "Anthropic launched Quick write in beta for Claude Desktop, letting users dictate or ask Claude to write and edit text in other apps; it also introduced live translation in beta and expanded language support for dictation and voice mode. These updates extend Claude voice workflows beyond ordinary conversations across desktop and mobile.",
@@ -129,20 +371,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://claude.com/changelog/claude-motion-is-now-generally-available"
-   ],
-   "briefing": "2026-12-19"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Enterprise usage and cost analytics adds tag breakdowns",
-   "summary": "The Usage and Cost Analytics API can now break down usage and cost by tags across projects and chats or sessions outside projects. The capability is in beta for eligible Claude Enterprise organizations, supporting cost attribution such as by internal code.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-16",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-19"
   },

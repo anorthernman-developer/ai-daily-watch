@@ -2,8 +2,52 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 202,
+ "count": 205,
  "items": [
+  {
+   "id": "30be574f6391",
+   "title": "Google releases Gemini Helium for high-volume AI workloads",
+   "summary": "Google introduced Gemini Helium, a model designed for speed, efficiency, and high-volume workloads. Google says it improves performance at lower latency and cost and supports complex coding and multi-step workflows.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "published_date": "2026-12-18",
+   "company": "Google",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium?linkId=64688560",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "dd967266c1d3",
+   "title": "Perplexity launches 12 persistent Engineering Teammates",
+   "summary": "Perplexity launched 12 pre-built Engineering Teammates for recurring software-engineering work such as reviewing pull requests, monitoring production, and preparing tested fixes. The persistent agents extend its coding-agent offering into ongoing team workflows and can take on long-running assignments.",
+   "source_url": "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work",
+   "published_date": "2026-12-18",
+   "company": "Perplexity",
+   "category": "product launch",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "98485e87b11c",
+   "title": "Anthropic opens Claude Conjectures biology catalog and offers $100 million in grants",
+   "summary": "Anthropic published an open catalog of several hundred biology research candidates developed with Claude and offered up to $100 million in grants for scientists to investigate them. The candidates are hypotheses for further study, not experimentally confirmed discoveries, and the effort creates a route for outside researchers to test AI-generated leads.",
+   "source_url": "https://www.anthropic.com/conjectures",
+   "published_date": "2026-12-17",
+   "company": "Anthropic",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.anthropic.com/conjectures",
+    "https://www.nature.com/articles/d41586-026-04156-y"
+   ],
+   "briefing": "2026-12-20"
+  },
   {
    "id": "329aa057841b",
    "title": "Mistral previews open-weight Mistral 5 Nano and Flash",

@@ -2,8 +2,150 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 122,
+ "count": 132,
  "items": [
+  {
+   "id": "1886c025dd5a",
+   "title": "OpenAI studies human oversight of agent-mediated AI research",
+   "summary": "OpenAI reported that Codex made 16 times more research-design decisions in November than in April, while traffic rose eightfold. Its survey found researchers were often unsure what their agents had done, highlighting oversight challenges as AI agents take on research decisions.",
+   "source_url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/human-oversight-of-ai-research/"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "1b8623ec3275",
+   "title": "ChatGPT dots add connections to iPhone apps",
+   "summary": "OpenAI announced that dots and ChatGPT can connect with iPhone apps, initially Reminders, Home, Contacts, and Alarms. The integrations let users ask their dot to carry out tasks in those apps, extending the assistant beyond the chat interface.",
+   "source_url": "https://x.com/ChatGPT/status/2133750214498587071",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/ChatGPT/status/2133750213110321174",
+    "https://x.com/ChatGPT/status/2133750214498587071"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "21b9381f307c",
+   "title": "OpenAI introduces ChatGPT for Marketing",
+   "summary": "OpenAI introduced ChatGPT for Marketing, including a plugin that connects ChatGPT with marketing teams’ existing tools and uses their research, brand guidelines, and prior campaigns. It is designed to help teams plan, create, and measure campaigns with their available resources.",
+   "source_url": "https://openai.com/index/market-beyond-your-means/",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "product launch",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/market-beyond-your-means/"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "278b0c35bb3d",
+   "title": "OpenAI details the new Intelligent UI response system in ChatGPT",
+   "summary": "OpenAI described Intelligent UI, a response system that gives ChatGPT richer visual formats and lets it create an interface suited to each answer. The engineering post details a significant change to how ChatGPT presents interactive answers.",
+   "source_url": "https://openai.com/index/how-we-built-intelligent-ui/",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/how-we-built-intelligent-ui/"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "2e66bb95bd6a",
+   "title": "Codex CLI publishes 0.180.0-alpha.4 preview",
+   "summary": "OpenAI published Codex CLI version 0.180.0-alpha.4 as a prerelease on December 18. The release page confirms the preview build but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "937cb6212099",
+   "title": "OpenAI Java SDK 5.9.0 adds live-audio and WebRTC video support",
+   "summary": "Java SDK 5.9.0 adds Live speech eagerness, audio delegation, and WebRTC video support. The release brings the new live voice and video controls to Java API developers.",
+   "source_url": "https://github.com/openai/openai-java/releases/tag/v5.9.0",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/openai-java/releases/tag/v5.9.0"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "a6eef6c90118",
+   "title": "OpenAI Python SDK 3.74.0 adds live-audio and video API support",
+   "summary": "Python SDK 3.74.0 adds Live speech eagerness, audio delegation, and WebRTC video support. It also supports Responses tool updates while preserving replayed fields.",
+   "source_url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/openai-python/releases/tag/v3.74.0"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "cf2e0b942b07",
+   "title": "OpenAI Go SDK 4.14.0 adds live voice and WebRTC video controls",
+   "summary": "Go SDK 4.14.0 adds support for Live speech eagerness, audio delegation, and WebRTC video. The release equips Go developers to use the new live voice and audiovisual API capabilities.",
+   "source_url": "https://github.com/openai/openai-go/releases/tag/v4.14.0",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/openai-go/releases/tag/v4.14.0"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "ecce018825ae",
+   "title": "OpenAI Python SDK 3.74.1 focuses on performance improvements",
+   "summary": "Python SDK 3.74.1 includes performance work across streaming, parsing, and media handling, including fewer copies when processing Responses streams and reduced startup work for embeddings. These changes target efficiency for applications built with the SDK.",
+   "source_url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/openai-python/releases/tag/v3.74.1"
+   ],
+   "briefing": "2026-12-20"
+  },
+  {
+   "id": "f6a07373e18d",
+   "title": "OpenAI introduces GPT-Live-1.2 with live video",
+   "summary": "GPT-Live-1.2 lets ChatGPT listen, speak, and see simultaneously, with live video and screen sharing on mobile. OpenAI also made it available through the API, added ten API voices, and made it the default voice model for eligible paid ChatGPT plans.",
+   "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "model release",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/introducing-gpt-live-1-2/",
+    "https://developers.openai.com/api/docs/changelog"
+   ],
+   "briefing": "2026-12-20"
+  },
   {
    "id": "5ff6c8f76866",
    "title": "OpenAI Go SDK 4.13.0 adds API and performance improvements",

@@ -2,8 +2,23 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 58,
+ "count": 59,
  "items": [
+  {
+   "id": "4936911fb090",
+   "title": "La autoasignación de Power Apps Premium se extiende a Copilot Managed Runtime",
+   "summary": "Microsoft anunció que la política de autoasignación de Power Apps Premium también podrá asignar licencias cuando los usuarios inicien aplicaciones en Copilot Managed Runtime, si la política está habilitada. El despliegue empezará el 1 de febrero de 2027 y la disponibilidad general mundial llegará unas semanas después; esto añade una vía de asignación de licencias para estas aplicaciones.",
+   "source_url": "https://mc.merill.net/message/MC1598761",
+   "published_date": "2026-12-18",
+   "company": "Microsoft",
+   "category": "pricing/licensing",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://mc.merill.net/message/MC1598761",
+    "https://message.cengizyilmaz.net/roadmap/rm583236-microsoft-power-platform-governance-and-administration-autoclaim-power-apps-premium-licenses-for-copilot-managed-runtime-app-launches"
+   ],
+   "briefing": "2026-12-20"
+  },
   {
    "id": "45a68721effa",
    "title": "GPT-6.3 Astra begins rolling out in Microsoft Copilot",
