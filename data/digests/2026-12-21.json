@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T07:12:30+00:00",
+ "count": 8,
+ "items": [
+  {
+   "title": "Visual Studio Code 1.151.1 is released",
+   "summary": "Microsoft published Visual Studio Code 1.151.1 on December 19, adding a new patch release to the 1.151 line. The release page links to the official 1.151 release notes for further details.",
+   "source_url": "https://github.com/microsoft/vscode/releases/tag/1.151.1",
+   "published_date": "2026-12-19",
+   "company": "Microsoft",
+   "category": "feature update",
+   "citations": [
+    "https://github.com/microsoft/vscode/releases/tag/1.151.1"
+   ],
+   "topic": "devtools-github-vscode",
+   "event_date": "2026-12-20",
+   "id": "d793e13a5aee"
+  },
+  {
+   "title": "Claude Platform changes when scanned plugin updates are served",
+   "summary": "Git-synced updates to organization-owned plugins can now wait for content scanning while members continue using their existing version. Anthropic notes that Plugins API integrations should not assume the newest version is already the served version.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-19",
+   "id": "db8bf548d798"
+  },
+  {
+   "title": "Claude Code roundup adds keyboard navigation and gateway sign-in",
+   "summary": "Anthropic’s December 19 changelog roundup describes keyboard selection and link opening in Claude Code fullscreen mode, access to older messages in VS Code, and company sign-in for Claude Code through an LLM gateway. These updates improve developer navigation and authentication workflows.",
+   "source_url": "https://claude.com/changelog/also-shipped-december-14-2026",
+   "published_date": "2026-12-19",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://claude.com/changelog/also-shipped-december-14-2026"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-20",
+   "id": "a073f26adafb"
+  },
+  {
+   "title": "OpenAI Developers launches a 72-hour GPT-6.3 Astra worlds challenge",
+   "summary": "OpenAI Developers launched a 72-hour Astra Worlds challenge, inviting participants to build playable worlds with GPT-6.3 Astra and submit a public video walkthrough by December 21 at noon Pacific time. The challenge creates a time-limited developer and community activity around the model.",
+   "source_url": "https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068",
+   "published_date": "2026-12-19",
+   "company": "OpenAI",
+   "category": "event",
+   "citations": [
+    "https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-20",
+   "id": "6a7ecd9fa3bc"
+  },
+  {
+   "title": "OpenAI investigates errors and latency across several APIs",
+   "summary": "OpenAI reported elevated errors affecting Live session creation, Realtime call creation, and some Moderations API requests, while Embeddings and Chat Completions requests were also slower than usual. The incident notice documents a service disruption affecting developers using several API capabilities.",
+   "source_url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+   "published_date": "2026-12-19",
+   "company": "OpenAI",
+   "category": "other",
+   "citations": [
+    "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-20",
+   "id": "6e3ba61d669e"
+  },
+  {
+   "title": "OpenAI posts a claimed proof of the BSD rank conjecture",
+   "summary": "OpenAI added a manuscript to its public math repository claiming the rank part of the Birch and Swinnerton-Dyer conjecture for elliptic curves over the rational numbers, alongside a Lean formalization. The repository notes that the general leading-coefficient formula remains undetermined, so this is a significant research claim rather than a confirmed resolution of the full conjecture.",
+   "source_url": "https://github.com/openai/math/pull/10",
+   "published_date": "2026-12-20",
+   "company": "OpenAI",
+   "category": "research",
+   "citations": [
+    "https://github.com/openai/math/pull/10"
+   ],
+   "topic": "openai",
+   "event_date": "2026-12-20",
+   "id": "4eafa3b694ca"
+  },
+  {
+   "title": "OpenAI releases GPT-Live-1.2 with full-duplex video",
+   "summary": "OpenAI introduced GPT-Live-1.2, a voice model with native full-duplex video that can listen, speak, and see at the same time. The release brings live video and screen-sharing capabilities to ChatGPT voice and makes the model available through the API.",
+   "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "model release",
+   "citations": [
+    "https://openai.com/index/introducing-gpt-live-1-2?_rsc=Z3F_Wm-ragYnToqx",
+    "https://openai.com/index/introducing-gpt-live-1-2"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-19",
+   "id": "3aeade938fba"
+  },
+  {
+   "title": "Prime Intellect releases open-weight INTELLECT-4 for agentic work",
+   "summary": "Prime Intellect released INTELLECT-4, an open-weight, 284-billion-parameter mixture-of-experts model with 13 billion active parameters and a one-million-token context window. The company positions it for long-horizon coding, knowledge work, and multi-agent workflows, extending the open-model options for agentic tasks.",
+   "source_url": "https://www.primeintellect.ai/blog/intellect-4",
+   "published_date": "2026-12-19",
+   "company": "Prime Intellect",
+   "category": "model release",
+   "citations": [
+    "https://alphasignal.ai/news/prime-intellect-s-intellect-4-runs-284b-open-coding-agents-on-13b-active-compute",
+    "https://daimonia.ai/ai-news/2026-12-20/",
+    "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+    "https://www.primeintellect.ai/blog/intellect-4"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-20",
+   "id": "1b9b24912020"
+  }
+ ]
+}

@@ -2,8 +2,40 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 205,
+ "count": 207,
  "items": [
+  {
+   "id": "1b9b24912020",
+   "title": "Prime Intellect releases open-weight INTELLECT-4 for agentic work",
+   "summary": "Prime Intellect released INTELLECT-4, an open-weight, 284-billion-parameter mixture-of-experts model with 13 billion active parameters and a one-million-token context window. The company positions it for long-horizon coding, knowledge work, and multi-agent workflows, extending the open-model options for agentic tasks.",
+   "source_url": "https://www.primeintellect.ai/blog/intellect-4",
+   "published_date": "2026-12-19",
+   "company": "Prime Intellect",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://alphasignal.ai/news/prime-intellect-s-intellect-4-runs-284b-open-coding-agents-on-13b-active-compute",
+    "https://daimonia.ai/ai-news/2026-12-20/",
+    "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+    "https://www.primeintellect.ai/blog/intellect-4"
+   ],
+   "briefing": "2026-12-21"
+  },
+  {
+   "id": "3aeade938fba",
+   "title": "OpenAI releases GPT-Live-1.2 with full-duplex video",
+   "summary": "OpenAI introduced GPT-Live-1.2, a voice model with native full-duplex video that can listen, speak, and see at the same time. The release brings live video and screen-sharing capabilities to ChatGPT voice and makes the model available through the API.",
+   "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published_date": "2026-12-18",
+   "company": "OpenAI",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://openai.com/index/introducing-gpt-live-1-2?_rsc=Z3F_Wm-ragYnToqx",
+    "https://openai.com/index/introducing-gpt-live-1-2"
+   ],
+   "briefing": "2026-12-21"
+  },
   {
    "id": "30be574f6391",
    "title": "Google releases Gemini Helium for high-volume AI workloads",

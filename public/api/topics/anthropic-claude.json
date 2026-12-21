@@ -2,8 +2,36 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 164,
+ "count": 165,
  "items": [
+  {
+   "id": "a073f26adafb",
+   "title": "Claude Code roundup adds keyboard navigation and gateway sign-in",
+   "summary": "Anthropic’s December 19 changelog roundup describes keyboard selection and link opening in Claude Code fullscreen mode, access to older messages in VS Code, and company sign-in for Claude Code through an LLM gateway. These updates improve developer navigation and authentication workflows.",
+   "source_url": "https://claude.com/changelog/also-shipped-december-14-2026",
+   "published_date": "2026-12-19",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://claude.com/changelog/also-shipped-december-14-2026"
+   ],
+   "briefing": "2026-12-21"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Platform changes when scanned plugin updates are served",
+   "summary": "Git-synced updates to organization-owned plugins can now wait for content scanning while members continue using their existing version. Anthropic notes that Plugins API integrations should not assume the newest version is already the served version.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-18",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-21"
+  },
   {
    "id": "18e9e6c2bd6b",
    "title": "Claude can find and fill verification codes on Team plans",
@@ -197,20 +225,6 @@
     "https://support.claude.com/en/articles/12138966-release-notes",
     "https://claude.com/changelog/rss.xml",
     "https://claude.com/changelog/saved-logins-for-browser-tasks"
-   ],
-   "briefing": "2026-12-20"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Platform announces P-384 certificate transition",
-   "summary": "Anthropic announced that TLS certificates for the Claude API, Console, and claude.ai are changing to P-384 keys. Clients using TLS 1.2 without P-384 should enable TLS 1.3 or P-384; the API is expected to require TLS 1.3 in the future.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-18",
-   "company": "Anthropic",
-   "category": "security",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-20"
   },

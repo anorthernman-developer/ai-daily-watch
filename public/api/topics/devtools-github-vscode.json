@@ -2,8 +2,22 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 213,
+ "count": 214,
  "items": [
+  {
+   "id": "d793e13a5aee",
+   "title": "Visual Studio Code 1.151.1 is released",
+   "summary": "Microsoft published Visual Studio Code 1.151.1 on December 19, adding a new patch release to the 1.151 line. The release page links to the official 1.151 release notes for further details.",
+   "source_url": "https://github.com/microsoft/vscode/releases/tag/1.151.1",
+   "published_date": "2026-12-19",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://github.com/microsoft/vscode/releases/tag/1.151.1"
+   ],
+   "briefing": "2026-12-21"
+  },
   {
    "id": "401c45935444",
    "title": "GitHub retires selected models across Copilot experiences",
