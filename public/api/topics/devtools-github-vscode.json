@@ -2,8 +2,36 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 214,
+ "count": 216,
  "items": [
+  {
+   "id": "1dd042953d05",
+   "title": "GPT-Ada enters private preview in GitHub Copilot",
+   "summary": "GitHub opened GPT-Ada, an OpenAI model for complex, long-running coding work, in private preview for a limited group of Copilot customers. The preview includes VS Code, Visual Studio, Copilot CLI, the cloud agent, and other Copilot clients, adding a model aimed at exploring alternatives and coordinating agents on difficult tasks.",
+   "source_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+   "published_date": "2026-12-21",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/feed/"
+   ],
+   "briefing": "2026-12-22"
+  },
+  {
+   "id": "cd6b8402bc30",
+   "title": "GitHub previews a webhook for completed SARIF uploads",
+   "summary": "GitHub introduced a public-preview `code_scanning_analysis` webhook that reports when SARIF upload processing completes, whether it succeeds or fails. Integrations can use the event instead of polling; its payload can include analysis API details, sanitized errors, and GitHub Actions run information.",
+   "source_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+   "published_date": "2026-12-21",
+   "company": "GitHub",
+   "category": "roadmap/preview",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
+   ],
+   "briefing": "2026-12-22"
+  },
   {
    "id": "d793e13a5aee",
    "title": "Visual Studio Code 1.151.1 is released",

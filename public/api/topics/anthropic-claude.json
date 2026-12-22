@@ -2,8 +2,37 @@
  "topic": "anthropic-claude",
  "name": "Anthropic & Claude",
  "description": "Claude models and apps, Claude Code, the Claude developer platform, partnerships, research and safety policy.",
- "count": 165,
+ "count": 166,
  "items": [
+  {
+   "id": "680d4df51907",
+   "title": "Claude Code creator says Claude has written all of its code for a year",
+   "summary": "Claude Code creator Boris Cherny said Claude had written 100% of Claude Code's code for about a year, revising an earlier estimate of 90% and saying the remaining share had been difficult to attribute accurately. He described moving away from manual IDE editing as Claude's code became comparable to, and then better than, what he would have written himself.",
+   "source_url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript",
+   "published_date": "2026-12-20",
+   "company": "Anthropic",
+   "category": "other",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript",
+    "https://lexfridman.com/boris-cherny-katelyn-lesse"
+   ],
+   "briefing": "2026-12-22"
+  },
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Compliance API limits telemetry destination URLs in activity records",
+   "summary": "The Compliance API Activity Feed now records only the scheme, host, and any port of telemetry destination URLs, rather than the full URL. Earlier activity records remain unchanged, while the new behavior limits potentially sensitive URL details in future records.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-16",
+   "company": "Anthropic",
+   "category": "security",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-22"
+  },
   {
    "id": "a073f26adafb",
    "title": "Claude Code roundup adds keyboard navigation and gateway sign-in",
@@ -15,20 +44,6 @@
    "topic": "anthropic-claude",
    "citations": [
     "https://claude.com/changelog/also-shipped-december-14-2026"
-   ],
-   "briefing": "2026-12-21"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Platform changes when scanned plugin updates are served",
-   "summary": "Git-synced updates to organization-owned plugins can now wait for content scanning while members continue using their existing version. Anthropic notes that Plugins API integrations should not assume the newest version is already the served version.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-18",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-21"
   },
