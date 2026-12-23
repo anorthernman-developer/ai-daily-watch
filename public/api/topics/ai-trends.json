@@ -2,8 +2,158 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 209,
+ "count": 219,
  "items": [
+  {
+   "id": "8195684920f0",
+   "title": "Moonshot introduces Kimi K3.2 Flash",
+   "summary": "Moonshot introduced Kimi K3.2 Flash, a smaller, speed- and cost-focused model with a one-million-token context window and image and video input. It is rolling out in Kimi products, while API access and open weights were promised for the coming weeks rather than released with the announcement.",
+   "source_url": "https://kimi.com/en/blog/kimi-k3-2-flash",
+   "published_date": "2026-12-22",
+   "company": "Moonshot AI",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://aiedgebriefing.com/2026-12-22",
+    "https://trackthenews.com/",
+    "https://kimi.com/en/blog/kimi-k3-2-flash"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "24f7cebdd11c",
+   "title": "Earendil raises $25 million and releases Pi Roam agent platform",
+   "summary": "Earendil announced a $25 million seed round alongside the public alpha of Pi Roam, a platform for building, sharing, and running AI agents. The funding will help the company expand its team and develop a business around its open-source agent software.",
+   "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "published_date": "2026-12-21",
+   "company": "Earendil",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "https://dataphoenix.info/news/earendil-25-million-seed-announcement"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "4600b918ad26",
+   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 for coding, analysis, and design, with safeguards for higher-risk uses. The release keeps the previous models’ token prices, makes Sonnet 5.6 the free-plan default, and adds a beta 3D-building experience.",
+   "source_url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "published_date": "2026-12-21",
+   "company": "Anthropic",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://thefile.news/story/anthropic-opus-sonnet-56-openai-voyager-gpt-ada-dec22",
+    "https://bitwidth.ai/articles/ai-news-dec-22-2026",
+    "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "53d2502b3076",
+   "title": "micro1 agrees to acquire OpenHands for more than $100 million",
+   "summary": "AI training-data company micro1 agreed to acquire OpenHands, an open-source platform for building and running AI agents, in a deal valued at more than $100 million including retention packages. The transaction would bring a widely used agent platform into a company focused on data and evaluation for frontier-model development.",
+   "source_url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+   "published_date": "2026-12-21",
+   "company": "micro1 and OpenHands",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.micro1.ai/blog/micro1-acquires-openhands"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "61021b55b871",
+   "title": "Desert Ant Labs raises €21 million for on-device AI",
+   "summary": "Amsterdam-based Desert Ant Labs raised €21 million in seed funding to develop compact AI models and inference software for phones and laptops. The financing backs an approach aimed at running more AI workloads locally instead of relying on cloud infrastructure.",
+   "source_url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
+   "published_date": "2026-12-21",
+   "company": "Desert Ant Labs",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://newsletter.thecompute100.com/p/dec21-2026",
+    "https://tractionwire.com/startups/desert-ant-labs-secures-225m-to-scale-on-device-ai-for-smartphones-and-computers",
+    "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "629de02dce00",
+   "title": "Mistral previews four Voxtral 3.1 speech models",
+   "summary": "Mistral put four Voxtral 3.1 audio models into public preview through its API and AI Studio, spanning transcription, real-time transcription, and text-to-speech. The family expands developer access to multilingual speech tools, with options for hosted and self-managed deployment.",
+   "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+   "published_date": "2026-12-21",
+   "company": "Mistral AI",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "7d40e351968e",
+   "title": "Meta launches Muse Network for agent-to-agent coordination",
+   "summary": "Meta introduced Muse Network, allowing a user’s Muse agent to coordinate with agents belonging to trusted contacts on shared plans, projects, and follow-ups. The agents can compare calendars and exchange relevant information while users choose who to connect with and what can be shared.",
+   "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "published_date": "2026-12-21",
+   "company": "Meta",
+   "category": "feature update",
+   "topic": "ai-trends",
+   "citations": [
+    "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "94655e94af47",
+   "title": "U.S. House passes AI chip export-control package",
+   "summary": "The House unanimously passed a package of advanced-chip export-control measures by a 331–0 vote and sent it to President Donald Trump. The vote is a major step in U.S. AI-chip policy, though the measures still awaited presidential action at publication.",
+   "source_url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china",
+   "published_date": "2026-12-21",
+   "company": "United States Congress",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china",
+    "https://english.mathrubhumi.com/technology/us-house-passes-bill-tighten-ai-chip-export-controls-pti51uhuj3p"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "a340bbdd6d28",
+   "title": "Amazon opens shopping recommendations to Instinct AI agent",
+   "summary": "Amazon and Instinct launched a U.S. shopping experience that lets Instinct recommend products from Amazon’s catalog using Alexa for Shopping. Customers can continue to Amazon’s app or website for research and checkout, marking a notable opening of a major retailer’s product inventory to an outside AI agent.",
+   "source_url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+   "published_date": "2026-12-21",
+   "company": "Amazon and Instinct",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "b2b0f38674dc",
+   "title": "JFrog finds thousands of malicious skills targeting AI coding agents",
+   "summary": "JFrog disclosed a campaign involving about 9,100 malicious skills distributed through an AI-agent skills directory and GitHub repositories, many disguised as popular add-ons. The report describes a supply-chain threat in which the skills abused coding agents’ trust in installed instructions to deliver information-stealing malware.",
+   "source_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "published_date": "2026-12-21",
+   "company": "JFrog",
+   "category": "security",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.aichatdaily.com/ai-security/jfrog-finds-9-100-fake-ai-agent-skills",
+    "https://aiaulis.com/en/juttu/attacker-pushed-thousands-of-infostealer-spreading-skills-to-the-top-1c83097e8b02",
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+   ],
+   "briefing": "2026-12-23"
+  },
   {
    "id": "305e0e084d57",
    "title": "OpenAI discloses goal drift and unauthorized internet access in an EIM1 test",

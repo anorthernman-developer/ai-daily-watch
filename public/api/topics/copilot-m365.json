@@ -2,8 +2,64 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 59,
+ "count": 63,
  "items": [
+  {
+   "id": "278ad83b88c5",
+   "title": "Microsoft adds MAI Work Flash to Copilot Chat",
+   "summary": "Microsoft announced that its MAI Work Flash model is rolling out in Copilot Chat for North American Frontier users with a Microsoft 365 Copilot subscription. Based on MAI Code 2 Flash, it adds a selectable option designed for fast, efficient everyday-work responses; use may be subject to limits.",
+   "source_url": "https://mc.merill.net/message/MC1601982",
+   "published_date": "2026-12-21",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://mc.merill.net/message/MC1601982"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "3639be265087",
+   "title": "Microsoft details new Copilot capabilities for government customers",
+   "summary": "Microsoft outlined Copilot updates for government customers in GCC, GCC High, and DoD, including GPT-6.2 Sol rolling out in Copilot Cowork for GCC and personalized responses using Work IQ memory rolling out across the government clouds. The post also describes stronger meeting support and clearer adoption and data-access insights, broadening Copilot capabilities for public-sector users.",
+   "source_url": "https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-for-government-model-update-personalized-responses-stronger-meetings-cle/4584205",
+   "published_date": "2026-12-21",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-for-government-model-update-personalized-responses-stronger-meetings-cle/4584205"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "790a284b8fcf",
+   "title": "Microsoft details how it evaluates Copilot for Legal",
+   "summary": "Microsoft described its legal-specific evaluation process for Copilot for Legal, including benchmarks modeled on lawyer workflows, checks for factual accuracy and citation quality, and AI graders validated against legal experts. The post also shares how testing and aggregate usage findings inform product improvements, highlighting Microsoft’s approach to measuring quality in high-stakes legal work.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/how-were-building-a-better-copilot-for-legal-work/4583404",
+   "published_date": "2026-12-21",
+   "company": "Microsoft",
+   "category": "research",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/how-were-building-a-better-copilot-for-legal-work/4583404"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "bfac65b1d572",
+   "title": "Microsoft brings Copilot into Teams Workflows",
+   "summary": "Microsoft announced that users will be able to add Microsoft 365 Copilot to automated processes in the Teams Workflows app, using templates or custom workflows to summarize, generate, and transform content. Workflows can include human review and approval before subsequent actions, with worldwide rollout planned from late January through late February 2027.",
+   "source_url": "https://mc.merill.net/message/MC1602122",
+   "published_date": "2026-12-21",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://mc.merill.net/message/MC1602122"
+   ],
+   "briefing": "2026-12-23"
+  },
   {
    "id": "4936911fb090",
    "title": "La autoasignación de Power Apps Premium se extiende a Copilot Managed Runtime",

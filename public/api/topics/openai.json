@@ -2,8 +2,156 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 146,
+ "count": 156,
  "items": [
+  {
+   "id": "03576f291fb6",
+   "title": "Codex CLI publishes 0.180.0-alpha.23 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.23. The release listing identifies it as a prerelease but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://changelogs.info/tools/codex-cli/changelog/rust-v0.180.0-alpha.23",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "60fed90ab137",
+   "title": "Codex CLI publishes 0.180.0-alpha.20 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.20. The release listing identifies it as a prerelease but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://changelogs.info/tools/codex-cli/changelog/rust-v0.180.0-alpha.20",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "88e558a188c9",
+   "title": "Codex CLI publishes 0.180.0-alpha.22 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.22. The release listing identifies it as a prerelease but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://changelogs.info/tools/codex-cli/changelog/rust-v0.180.0-alpha.22",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "9f9b92f7cdb2",
+   "title": "Codex CLI publishes 0.180.0-alpha.24 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.24. The release listing identifies it as a prerelease but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://changelogs.info/tools/codex-cli/changelog/rust-v0.180.0-alpha.24",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "d88ef6bb9cca",
+   "title": "Codex CLI publishes 0.180.0-alpha.25 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.25. The release listing identifies it as a prerelease but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.25",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://changelogs.info/tools/codex-cli/changelog/rust-v0.180.0-alpha.25",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.25"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "f1bd50b7113e",
+   "title": "Codex CLI publishes 0.180.0-alpha.21 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.21. The release listing identifies it as a prerelease but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://changelogs.info/tools/codex-cli/changelog/rust-v0.180.0-alpha.21",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "32d55f9e6d9d",
+   "title": "Codex CLI publishes 0.180.0-alpha.17 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.17. The release listing identifies it as a prerelease but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17",
+   "published_date": "2026-12-21",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://icreat.ai/ai-news/story/72744867-3ea4-44fa-9054-4f1899d9b019",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "95da19c9fbf6",
+   "title": "Codex CLI publishes 0.180.0-alpha.19 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.19. The release listing identifies it as a prerelease but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19",
+   "published_date": "2026-12-21",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://releasealert.dev/feeds/npmjs/@openai/codex?type=atom",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "a6a9d049e08f",
+   "title": "OpenAI demonstrates GPT-Ada-assisted game development",
+   "summary": "OpenAI described using GPT-Ada to develop two game projects: an adaptation of the animated film CRITTERZ and an original Unreal Engine prototype. The article says a small team produced the latter in about two weeks, illustrating GPT-Ada’s potential for faster game prototyping.",
+   "source_url": "https://openai.com/index/next-generation-game-development/",
+   "published_date": "2026-12-21",
+   "company": "OpenAI",
+   "category": "research",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/next-generation-game-development/"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "b29dcdc5813f",
+   "title": "OpenAI introduces GPT-6.2 Cyber through Daybreak",
+   "summary": "OpenAI formally introduced GPT-6.2 Cyber for select Daybreak Red customers and said access to selected general-purpose models with fewer refusals for cybersecurity work is expanding through Daybreak. The announcement marks a distinct model and access update beyond the earlier December announcement of the model.",
+   "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "published_date": "2026-12-21",
+   "company": "OpenAI",
+   "category": "model release",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/index/introducing-gpt-6-2-cyber/"
+   ],
+   "briefing": "2026-12-23"
+  },
   {
    "id": "062823ac1986",
    "title": "Codex CLI publishes 0.180.0-alpha.16 preview",

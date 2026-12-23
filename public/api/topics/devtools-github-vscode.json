@@ -2,8 +2,106 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 216,
+ "count": 223,
  "items": [
+  {
+   "id": "1e960c35a766",
+   "title": "GitHub gives its Qubot analytics agent two learning loops",
+   "summary": "GitHub described two automated learning loops for Qubot, its Copilot-powered analytics agent: a nightly library of useful warehouse queries and a weekly review of agent-session logs that proposes fixes through pull requests. In offline evaluation, the query library raised accuracy on hard questions by about 20 percentage points without a meaningful increase in response time.",
+   "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "published_date": "2026-12-22",
+   "company": "GitHub",
+   "category": "research",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "1df8e7d16c05",
+   "title": "GitHub fixes notification email headers, settings, and delivery",
+   "summary": "GitHub fixed several notification-email issues, restoring recipient headers and making the “Pull Request pushes” preference work as intended. It also encoded labels and other values that could cause mail delivery failures, reduced emails for issue-label changes, and corrected address formatting for some repository names.",
+   "source_url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+   "published_date": "2026-12-21",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "65ffa70777b4",
+   "title": "CameraView 9 adds QR scanning and photo and preview effects",
+   "summary": "The .NET MAUI Community Toolkit CameraView 9.0.0 adds extension points for live-frame scenarios, post-capture photo effects, and viewfinder preview effects. Microsoft’s .NET Blog demonstrates the APIs in a sample stocktaking app that scans QR labels, resizes damage photos, and applies a live preview filter.",
+   "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
+   "published_date": "2026-12-21",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "67bc54ac341a",
+   "title": "Git 2.98 speeds up large-repository pushes as Git 3.0 approaches",
+   "summary": "GitHub highlighted the Git 2.98 release, which improves connectivity-check performance for pushes and fetches, including repositories that share object storage. The release also signals that Git 3.0 is approaching, with planned changes such as SHA-256 object IDs and reftable becoming defaults for new repositories.",
+   "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "published_date": "2026-12-21",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "a006bc77bbff",
+   "title": "GitHub makes the focused issue timeline default and adds draft issues",
+   "summary": "GitHub will enable its focused issue timeline public preview by default across plans, bringing more comments and key updates into the initial view while retaining full history in the Activity panel. The same update adds draft issue status and a Merge status field for repository boards, alongside sorting and display improvements.",
+   "source_url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+   "published_date": "2026-12-21",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "bfedcd551ec8",
+   "title": "Claude Opus 5.6 and Sonnet 5.6 reach GitHub Copilot",
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 became generally available in GitHub Copilot, with gradual rollout across supported Copilot clients including VS Code and Visual Studio. Opus is aimed at agentic, long-running work and requires data retention by default for its safety classifiers; Sonnet targets everyday coding and agentic work.",
+   "source_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "published_date": "2026-12-21",
+   "company": "GitHub",
+   "category": "model release",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "ea65f29e8f91",
+   "title": "GitHub shares employee workflows built with Copilot skills",
+   "summary": "GitHub published examples of how employees use Copilot skills, folders with instructions that guide Copilot through repeatable tasks. The article shares workflows spanning documentation review, contract checking, caption placement, follow-ups, and service-level objective reviews, giving developers patterns to adapt.",
+   "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "published_date": "2026-12-21",
+   "company": "GitHub",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+   ],
+   "briefing": "2026-12-23"
+  },
   {
    "id": "1dd042953d05",
    "title": "GPT-Ada enters private preview in GitHub Copilot",

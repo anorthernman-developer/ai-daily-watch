@@ -2,8 +2,36 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 120,
+ "count": 122,
  "items": [
+  {
+   "id": "ac68aaf927c9",
+   "title": "Google adds Gemini decision models to A2UI agent interfaces",
+   "summary": "Google Developers introduced the experimental a2ui-agent-experimental Python package, which extends the A2UI Agent SDK so decision models can choose interface elements while an LLM supplies content. The post demonstrates the approach with Gemini Decision 2 and describes it as a way to make generated screens faster, cheaper and more predictable.",
+   "source_url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+   "published_date": "2026-12-21",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://developers.googleblog.com/using-decision-models-with-a2ui/"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "f3e7113f70ed",
+   "title": "Google DeepMind begins rolling out real-time security oversight for AI agents",
+   "summary": "Google DeepMind described a security oversight agent that checks proposed actions across multi-step agent workflows, combining rules, Google security tools and selective AI reasoning to defend against prompt injection. It said an initial rollout has begun in Antigravity Auto mode and for code execution in the Gemini app, with nearly 99% of internal workflow actions passing without interruption.",
+   "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published_date": "2026-12-21",
+   "company": "Google DeepMind",
+   "category": "security",
+   "topic": "google-gemini",
+   "citations": [
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+   ],
+   "briefing": "2026-12-23"
+  },
   {
    "id": "31f53144efef",
    "title": "Google Research reports Gemini-assisted mathematical proof discoveries",

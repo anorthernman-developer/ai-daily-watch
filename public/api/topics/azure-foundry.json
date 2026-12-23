@@ -2,8 +2,36 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 45,
+ "count": 47,
  "items": [
+  {
+   "id": "a5c23026d99b",
+   "title": "Claude Opus 5.6 and Sonnet 5.6 arrive in Microsoft Foundry",
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 became available in Microsoft Foundry for coding and professional work. Microsoft positions Opus for complex, long-running tasks and Sonnet for everyday coding, agent, and knowledge-work tasks, adding complementary model choices to the catalog.",
+   "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-in-microsoft-foundry/4583401",
+   "published_date": "2026-12-21",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-in-microsoft-foundry/4583401"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "e43805a7216a",
+   "title": "GPT-Ada enters private preview in Microsoft Foundry",
+   "summary": "OpenAI’s GPT-Ada entered private preview in Microsoft Foundry for a select group of customers, targeting difficult, multi-step problems that require sustained independent work. Microsoft says it can support research and engineering agents while using Foundry’s existing identity, governance, and monitoring controls.",
+   "source_url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "published_date": "2026-12-21",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"
+   ],
+   "briefing": "2026-12-23"
+  },
   {
    "id": "3251fedef8df",
    "title": "Three Meta Muse models announced for Microsoft Foundry",

@@ -2,8 +2,50 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 50,
+ "count": 53,
  "items": [
+  {
+   "id": "113acaca18fb",
+   "title": "Windows Autopatch makes driver update reporting generally available",
+   "summary": "Microsoft’s year-end Driver Quality Initiative update says driver update reporting is now generally available in Windows Autopatch. Administrators can view each device’s driver-update status, policy, and ring context in Intune and through Microsoft Graph, improving visibility into driver deployment across managed Windows devices.",
+   "source_url": "https://techcommunity.microsoft.com/blog/winhec-online-blog/driver-quality-initiative-end-of-year-update/4584202",
+   "published_date": "2026-12-21",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/winhec-online-blog/driver-quality-initiative-end-of-year-update/4584202"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "1771ab6608a6",
+   "title": "Microsoft releases a new Windows Insider wallpaper and Feedback Hub badge",
+   "summary": "Microsoft made a Windows Insider-themed wallpaper available in light and dark versions through the Microsoft Store as a year-end thank-you to participants. A special achievement badge in Feedback Hub is also rolling out to Insiders.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/",
+   "published_date": "2026-12-21",
+   "company": "Microsoft",
+   "category": "product launch",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community"
+   ],
+   "briefing": "2026-12-23"
+  },
+  {
+   "id": "5409b0c05c83",
+   "title": "Windows 11 Insider build 28120.3816 adds accessibility, audio, and Search updates",
+   "summary": "Microsoft released Windows 11 Insider Preview build 28120.3816 to the Experimental (26H1) channel. It adds refreshable Braille support for Live Captions through Narrator, stereo-quality Bluetooth LE Audio while the microphone is active, and inline calculations, unit conversions, and new actions in Windows Search.",
+   "source_url": "https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026",
+   "published_date": "2026-12-21",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026"
+   ],
+   "briefing": "2026-12-23"
+  },
   {
    "id": "a17eb93b7a17",
    "title": "Windows details native support for post-quantum cryptography",
