@@ -2,8 +2,36 @@
  "topic": "google-gemini",
  "name": "Google Gemini & DeepMind",
  "description": "Gemini models and app, the Gemini API and AI Studio, Gemini in Workspace and Android, and DeepMind research.",
- "count": 122,
+ "count": 124,
  "items": [
+  {
+   "id": "5bc965fbf3e5",
+   "title": "Google DeepMind details the rebuild behind recent Gemini models",
+   "summary": "Google DeepMind vice president Melvin Johnson said the team rebuilt Gemini’s coding and agentic training data, post-training recipe and evaluation pipelines after identifying gaps. He also described feedback from more than 100,000 Google engineers and said Gemini Helium is now the default model for the new Gemini app agent, using over 40% fewer output tokens than Hydrogen at its default thinking setting.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "published_date": "2026-12-22",
+   "company": "Google DeepMind",
+   "category": "research",
+   "topic": "google-gemini",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "5f3d5e94f3dc",
+   "title": "Gemini beta can search and summarize Google Messages on Android",
+   "summary": "Google’s Android beta Google Messages connection for Gemini expands beyond sending messages to searching and summarizing conversations, retrieving details from texts and combining that context with other connected Google apps. The feature is available in US English on eligible unlocked Android 17+ flagship phones, adding deeper messaging context to Gemini assistance.",
+   "source_url": "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android",
+   "published_date": "2026-12-22",
+   "company": "Google",
+   "category": "feature update",
+   "topic": "google-gemini",
+   "citations": [
+    "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android"
+   ],
+   "briefing": "2026-12-24"
+  },
   {
    "id": "ac68aaf927c9",
    "title": "Google adds Gemini decision models to A2UI agent interfaces",

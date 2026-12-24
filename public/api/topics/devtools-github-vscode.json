@@ -2,8 +2,66 @@
  "topic": "devtools-github-vscode",
  "name": "VS Code, GitHub & developer tools",
  "description": "Visual Studio Code, GitHub and GitHub Copilot, Visual Studio and Microsoft developer platforms.",
- "count": 223,
+ "count": 227,
  "items": [
+  {
+   "id": "3d6f1dffa20d",
+   "title": "Microsoft compares search, grounding, and answer APIs for developers",
+   "summary": "Microsoft compared search, grounding, and answer APIs, distinguishing ranked search results from citation-ready evidence and generated answers. The guidance helps developers building AI agents choose an API based on their needs for retrieval, control, attribution, latency, and implementation effort.",
+   "source_url": "https://devblogs.microsoft.com/webiq/search-api-vs-grounding-api-vs-answer-api/",
+   "published_date": "2026-12-22",
+   "company": "Microsoft",
+   "category": "other",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/page/5",
+    "https://devblogs.microsoft.com/webiq/search-api-vs-grounding-api-vs-answer-api/"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "3dc2e7220df5",
+   "title": "GitHub adds Confluent Cloud API secret detection and push protection",
+   "summary": "GitHub Secret Scanning added detection for Confluent Cloud API secrets, and push protection now blocks commits containing them by default. The detector is available for public repositories and for organization-owned private and internal repositories with GitHub Secret Protection.",
+   "source_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+   "published_date": "2026-12-22",
+   "company": "GitHub",
+   "category": "security",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "3e146665aa5b",
+   "title": "Windows App Development CLI 0.9 adds Reactor debugging and Hot Reload",
+   "summary": "Microsoft released Windows App Development CLI 0.9 with deeper debugging tools and Hot Reload and profiling support for Microsoft.UI.Reactor applications. The update also improves documentation lookup from the terminal and recording and profiling workflows.",
+   "source_url": "https://devblogs.microsoft.com/ifdef-windows/winappcli-0-9-release-reactor-devtools/",
+   "published_date": "2026-12-22",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://devblogs.microsoft.com/page/5",
+    "https://devblogs.microsoft.com/ifdef-windows/winappcli-0-9-release-reactor-devtools/"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "c63d5b94e62b",
+   "title": "GitHub public monitoring adds alerts for generic secret patterns",
+   "summary": "GitHub added alerts for generic secret patterns, including private keys and database connection strings, to the Public monitoring view for eligible GitHub Enterprise Cloud customers. Existing users may see older detections surfaced, including secrets found since monitoring was enabled.",
+   "source_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+   "published_date": "2026-12-22",
+   "company": "GitHub",
+   "category": "feature update",
+   "topic": "devtools-github-vscode",
+   "citations": [
+    "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns"
+   ],
+   "briefing": "2026-12-24"
+  },
   {
    "id": "1e960c35a766",
    "title": "GitHub gives its Qubot analytics agent two learning loops",

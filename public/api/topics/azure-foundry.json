@@ -2,8 +2,22 @@
  "topic": "azure-foundry",
  "name": "Azure AI & Microsoft Foundry",
  "description": "Microsoft Foundry, Azure OpenAI, Foundry Agent Service, Azure AI services and major Azure platform updates.",
- "count": 47,
+ "count": 48,
  "items": [
+  {
+   "id": "656cd946b14d",
+   "title": "Azure Developer CLI adds pre-upload validation for Foundry custom models",
+   "summary": "The Azure Developer CLI Foundry Custom Models preview extension 0.0.8-preview adds `azd ai models validate` to check local FullWeight model packages for managed compute before upload. It also makes the base model and LoRA rank and alpha values optional when those LoRA values are available in `adapter_config.json`, simplifying model registration.",
+   "source_url": "https://github.com/Azure/azure-dev/releases/tag/azd-ext-azure-ai-models_0.0.8-preview",
+   "published_date": "2026-12-22",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "azure-foundry",
+   "citations": [
+    "https://github.com/Azure/azure-dev/releases/tag/azd-ext-azure-ai-models_0.0.8-preview"
+   ],
+   "briefing": "2026-12-24"
+  },
   {
    "id": "a5c23026d99b",
    "title": "Claude Opus 5.6 and Sonnet 5.6 arrive in Microsoft Foundry",

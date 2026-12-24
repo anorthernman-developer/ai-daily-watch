@@ -2,8 +2,130 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 219,
+ "count": 227,
  "items": [
+  {
+   "id": "62a07efc05d4",
+   "title": "Trump declines to commit to signing AI-chip export controls",
+   "summary": "President Donald Trump declined to commit to signing the AI-chip export-control package Congress had sent him, saying he was reviewing it. This is a new development after the House vote: the legislation remained pending presidential action, leaving uncertainty over whether the controls would take effect.",
+   "source_url": "https://bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video",
+   "published_date": "2026-12-23",
+   "company": "United States federal government",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://aipulsetoday.com/",
+    "https://lunluo.com/brief/2026-12-23",
+    "https://bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "1e32362db407",
+   "title": "White House task force says existing laws cover AI harms",
+   "summary": "The White House AI task force issued a legal memorandum arguing that existing federal laws already cover harms involving AI and urging agencies to enforce them. The 19-page memo signals an emphasis on applying current authorities, rather than relying solely on new AI-specific legislation.",
+   "source_url": "https://usnews.com/news/top-news/articles/2026-12-22/white-house-ai-task-force-says-us-already-has-laws-to-protect-americans",
+   "published_date": "2026-12-22",
+   "company": "White House",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://luongnv.com/news/reports/2026-12-22-afternoon.md",
+    "https://edsantanna.com/ai-brief/2026-12-23",
+    "https://usnews.com/news/top-news/articles/2026-12-22/white-house-ai-task-force-says-us-already-has-laws-to-protect-americans"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "50f291287801",
+   "title": "Google DeepMind adds real-time security checks for AI-agent actions",
+   "summary": "Google DeepMind introduced a security oversight agent that checks autonomous agents’ proposed actions before execution, blocking or pausing risky activity. In its early evaluations, the system reduced successful prompt-injection attacks and allowed nearly 99% of Google’s live internal workflow actions to pass without interruption.",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+   "published_date": "2026-12-22",
+   "company": "Google DeepMind",
+   "category": "feature update",
+   "topic": "ai-trends",
+   "citations": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "568d67e6a0a6",
+   "title": "Google acknowledges AI search answers are reducing website visits",
+   "summary": "Google acknowledged that AI-generated search answers were leading to fewer people visiting websites, then removed the company blog post discussing the effect. The episode highlights a growing tension between AI-powered search and the publishers whose material helps supply it.",
+   "source_url": "https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "published_date": "2026-12-22",
+   "company": "Google",
+   "category": "other",
+   "topic": "ai-trends",
+   "citations": [
+    "https://opentrends.io/trends/ai/2026-12-23",
+    "https://news-insight-ai.web.app/en/news/20261223_ai-news-daily",
+    "https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "89ef39eb0c8b",
+   "title": "Mistral launches Discovery team for open scientific AI",
+   "summary": "Mistral launched Mistral Discovery, a research team combining domain scientists, AI researchers, and engineers to work on scientific discovery and shape open models and tools. The company named partners including CNRS, INRIA, CERN, ASML, and Samsung, tying its open-model strategy to collaborative research in areas such as physics and materials science.",
+   "source_url": "https://mistral.ai/news/mistral-discovery",
+   "published_date": "2026-12-22",
+   "company": "Mistral AI",
+   "category": "research",
+   "topic": "ai-trends",
+   "citations": [
+    "https://mistral.ai/news/mistral-discovery"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "eb916ccfa221",
+   "title": "SAP enters talks to acquire AI planning company Pigment",
+   "summary": "SAP entered exclusive discussions to acquire Pigment, an AI-native enterprise planning company; the terms were not disclosed, although CNBC reporting put the potential price at about $3 billion. The talks would bring an AI planning platform into SAP’s enterprise software and agent strategy, with completion still subject to consultations and approvals.",
+   "source_url": "https://pymnts.com/news/acquiring/2026/sap-eyes-pigment-acquisition-to-further-agentic-ai-goals/",
+   "published_date": "2026-12-22",
+   "company": "SAP and Pigment",
+   "category": "partnership/deal",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.jtxyh.com/en/daily/2026-12-22",
+    "https://artificialprism.com/daily/2026-12-23",
+    "https://pymnts.com/news/acquiring/2026/sap-eyes-pigment-acquisition-to-further-agentic-ai-goals/"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "02568edd5c6a",
+   "title": "Anthropic reports results from a 14-day AI research pause",
+   "summary": "Anthropic reported preliminary results from a 14-day waiting period that barred a newly trained internal model from capabilities research while allowing safety and other work. The company estimated that 0.3% of the model’s compute went to the restricted work, compared with roughly 12% for its predecessor during its first 14 days, offering an early test of a model-development slowdown policy.",
+   "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "published_date": "2026-12-21",
+   "company": "Anthropic",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.anthropic.com/news/piloting-a-speed-limit"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "b29dcdc5813f",
+   "title": "OpenAI releases GPT-6.2 Cyber for vetted security teams",
+   "summary": "OpenAI introduced GPT-6.2 Cyber for selected teams in its Daybreak security program, positioning it to help defenders find vulnerabilities and assess fixes. The restricted release adds a specialized model to the company’s cybersecurity offering rather than making it generally available.",
+   "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "published_date": "2026-12-21",
+   "company": "OpenAI",
+   "category": "model release",
+   "topic": "ai-trends",
+   "citations": [
+    "https://www.nxtwardlabs.com/newsletter/daily/2026-12-22/anthropic-ships-opus-and-sonnet-5-6",
+    "https://e-acc.ai/daily",
+    "https://openai.com/index/introducing-gpt-6-2-cyber/"
+   ],
+   "briefing": "2026-12-24"
+  },
   {
    "id": "8195684920f0",
    "title": "Moonshot introduces Kimi K3.2 Flash",

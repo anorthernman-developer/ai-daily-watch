@@ -2,8 +2,22 @@
  "topic": "windows-autopilot-intune",
  "name": "Windows, Autopilot & Intune",
  "description": "Windows 11 and Insider builds, Windows AI features, Windows Autopilot and Microsoft Intune.",
- "count": 53,
+ "count": 54,
  "items": [
+  {
+   "id": "4ad21090f356",
+   "title": "Windows Insider Experimental adds a Feature Flags setting",
+   "summary": "Microsoft added a Feature Flags option in Settings for Windows Insiders on the Experimental channel. It gives Insiders more control over which newly rolling-out features are visible on their build.",
+   "source_url": "https://mastodon.social/@JenMsft/117831968041563114",
+   "published_date": "2026-12-22",
+   "company": "Microsoft",
+   "category": "feature update",
+   "topic": "windows-autopilot-intune",
+   "citations": [
+    "https://mastodon.social/@JenMsft/117831968041563114"
+   ],
+   "briefing": "2026-12-24"
+  },
   {
    "id": "113acaca18fb",
    "title": "Windows Autopatch makes driver update reporting generally available",

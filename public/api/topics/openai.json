@@ -2,8 +2,127 @@
  "topic": "openai",
  "name": "OpenAI",
  "description": "GPT models, ChatGPT, the OpenAI API, Codex, Sora, partnerships, leadership and policy.",
- "count": 156,
+ "count": 162,
  "items": [
+  {
+   "id": "6521b4b15076",
+   "title": "Codex CLI 0.180.0 adds reasoning and workflow controls",
+   "summary": "Codex CLI 0.180.0 adds controls for reasoning effort and other local execution settings, live progress for long-running MCP tasks, and workflow and interface improvements. The release also includes fixes for conversation export, context handling, and Linux sandbox permissions.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "published_date": "2026-12-23",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://github.com/openai/codex/releases",
+    "https://agentsroom.dev/cli-changelogs/codex",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "28d968d7b7b0",
+   "title": "OpenAI announces a Toronto office",
+   "summary": "OpenAI announced that it is opening an office in Toronto and hiring locally. The expansion establishes a physical presence in Canada and supports the company’s local work with Canadian businesses.",
+   "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "other",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/opening-an-openai-office-in-canada"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "68966ba3d820",
+   "title": "Codex CLI publishes 0.180.0-alpha.26 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.26. The release listing identifies it as a prerelease but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://www.devagentradar.com/assistants/openai-codex",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "a7da882dc3ab",
+   "title": "Codex CLI publishes 0.180.0-alpha.27 preview",
+   "summary": "OpenAI published Codex CLI preview build 0.180.0-alpha.27. The release listing identifies it as a prerelease but does not describe its changes.",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://www.devagentradar.com/assistants/openai-codex",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "aeb6ccc70b9b",
+   "title": "ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "summary": "OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra, stronger financial reasoning, improved search, Company Screeners, and expanded financial data. The specialized product update adds more focused research and company-screening capabilities for financial institutions.",
+   "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/chatgpt-financial-services-updates"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "c0efd3bb69fc",
+   "title": "OpenAI updates its approach to safety cases",
+   "summary": "OpenAI published an update explaining how it uses safety cases to decide when to start or pause training runs. It describes assessments of alignment, containment, and monitoring, making its safety-case process more visible.",
+   "source_url": "https://openai.com/index/openai-safety-cases-update",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "openai",
+   "citations": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/index/openai-safety-cases-update"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "c9fb741a0e19",
+   "title": "OpenAI opens Voyager’s first access round to studios",
+   "summary": "OpenAI said the first round of its Voyager early-access program is open for studios to register interest. The post also demonstrates using GPT-Ada to turn concept art into animated 3D characters, adding a concrete studio pathway to the Voyager program announced earlier.",
+   "source_url": "https://x.com/OpenAI/status/2135496525019255147",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "roadmap/preview",
+   "topic": "openai",
+   "citations": [
+    "https://x.com/OpenAI/status/2135496525019255147"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT dots can follow along in meetings",
+   "summary": "ChatGPT dots can now follow along with meetings, transcribe them, and produce notes and action items stored in ChatGPT Space. The feature is rolling out to eligible Business and Enterprise users on the macOS desktop app, with Enterprise administrators required to enable it.",
+   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "feature update",
+   "topic": "openai",
+   "citations": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   "briefing": "2026-12-24"
+  },
   {
    "id": "03576f291fb6",
    "title": "Codex CLI publishes 0.180.0-alpha.23 preview",
@@ -135,20 +254,6 @@
    "topic": "openai",
    "citations": [
     "https://openai.com/index/next-generation-game-development/"
-   ],
-   "briefing": "2026-12-23"
-  },
-  {
-   "id": "b29dcdc5813f",
-   "title": "OpenAI introduces GPT-6.2 Cyber through Daybreak",
-   "summary": "OpenAI formally introduced GPT-6.2 Cyber for select Daybreak Red customers and said access to selected general-purpose models with fewer refusals for cybersecurity work is expanding through Daybreak. The announcement marks a distinct model and access update beyond the earlier December announcement of the model.",
-   "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-   "published_date": "2026-12-21",
-   "company": "OpenAI",
-   "category": "model release",
-   "topic": "openai",
-   "citations": [
-    "https://openai.com/index/introducing-gpt-6-2-cyber/"
    ],
    "briefing": "2026-12-23"
   },
@@ -580,22 +685,6 @@
    "citations": [
     "https://x.com/OpenAI/status/2133672576673026071",
     "https://openai.com/index/pbc-impact-report-2026/"
-   ],
-   "briefing": "2026-12-19"
-  },
-  {
-   "id": "cb6abc3bd12f",
-   "title": "ChatGPT brings your dot to Apple Watch",
-   "summary": "OpenAI announced a new ChatGPT app for Apple Watch that lets eligible users see messages from their dot, reply by typing or dictation, and start an in-app voice call. The watch integration extends access to the dot beyond the phone and desktop apps.",
-   "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published_date": "2026-12-17",
-   "company": "OpenAI",
-   "category": "feature update",
-   "topic": "openai",
-   "citations": [
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes?entree=edit-spreadsheets-together-in-chatgpt",
-    "https://agentsnacks.ai/daily/2026-12-18-chatgpt-dot-apple-watch/",
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
    ],
    "briefing": "2026-12-19"
   },

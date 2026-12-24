@@ -2,8 +2,36 @@
  "topic": "copilot-m365",
  "name": "Microsoft Copilot & Microsoft 365",
  "description": "Microsoft 365 Copilot, Copilot Chat, Copilot Studio and agents, the consumer Copilot app, Copilot in Windows and Edge, and Copilot+ PCs.",
- "count": 63,
+ "count": 65,
  "items": [
+  {
+   "id": "0ecf8efacad0",
+   "title": "Microsoft adds Claude Opus 5.6 and Sonnet 5.6 to Copilot",
+   "summary": "Microsoft began rolling out Anthropic’s Claude Opus 5.6 and Claude Sonnet 5.6 to eligible users in Copilot Cowork, Copilot Studio, Copilot Chat, Word, Excel, and PowerPoint. Work IQ grounds the models in organizational content, while availability and data-retention requirements vary by model and organization.",
+   "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+   "published_date": "2026-12-22",
+   "company": "Microsoft",
+   "category": "model release",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239"
+   ],
+   "briefing": "2026-12-24"
+  },
+  {
+   "id": "6ef2c89ba0ce",
+   "title": "Microsoft adds Copilot Cowork for GCC High to its roadmap",
+   "summary": "Microsoft added Copilot Cowork for GCC High to its roadmap, with general availability targeted for January 2027. The entry describes delegating a desired outcome and grounding the work in the user’s emails, meetings, messages, files, and data.",
+   "source_url": "https://mc.merill.net/message/RM583099",
+   "published_date": "2026-12-22",
+   "company": "Microsoft",
+   "category": "roadmap/preview",
+   "topic": "copilot-m365",
+   "citations": [
+    "https://mc.merill.net/message/RM583099"
+   ],
+   "briefing": "2026-12-24"
+  },
   {
    "id": "278ad83b88c5",
    "title": "Microsoft adds MAI Work Flash to Copilot Chat",
