@@ -2,8 +2,25 @@
  "topic": "ai-trends",
  "name": "AI news, innovation & trends",
  "description": "Major model releases, agents, enterprise adoption, funding and deals, regulation in the UK, EU and US, research and open models.",
- "count": 227,
+ "count": 228,
  "items": [
+  {
+   "id": "589d91e60ecd",
+   "title": "OpenAI requires approved safety cases for inference research",
+   "summary": "OpenAI made an approved safety case mandatory for internal research jobs involving inference, with its Control Room system automatically preventing runs that lack approval. The change formalizes safety review around frontier research workloads rather than relying only on discretionary checks.",
+   "source_url": "https://openai.com/index/openai-safety-cases-update/",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://edsantanna.com/ai-brief/2026-12-23",
+    "https://www.syntorak.com/ai-news/2026-12-23",
+    "https://toolsift.ai/news/2026-12-23",
+    "https://openai.com/index/openai-safety-cases-update/"
+   ],
+   "briefing": "2026-12-25"
+  },
   {
    "id": "62a07efc05d4",
    "title": "Trump declines to commit to signing AI-chip export controls",

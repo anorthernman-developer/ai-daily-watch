@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T07:14:34+00:00",
+ "count": 2,
+ "items": [
+  {
+   "title": "Claude Enterprise analytics adds in-month costs and nullable report fields",
+   "summary": "Claude Enterprise cost and usage reports can now return null for model, product, and context-window fields, so integrations must accommodate missing values. Reports also show some costs during the month, which can raise November and December totals compared with previously saved reports.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-22",
+   "company": "Anthropic",
+   "category": "feature update",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "topic": "anthropic-claude",
+   "event_date": "2026-12-23",
+   "id": "db8bf548d798"
+  },
+  {
+   "title": "OpenAI requires approved safety cases for inference research",
+   "summary": "OpenAI made an approved safety case mandatory for internal research jobs involving inference, with its Control Room system automatically preventing runs that lack approval. The change formalizes safety review around frontier research workloads rather than relying only on discretionary checks.",
+   "source_url": "https://openai.com/index/openai-safety-cases-update/",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "citations": [
+    "https://edsantanna.com/ai-brief/2026-12-23",
+    "https://www.syntorak.com/ai-news/2026-12-23",
+    "https://toolsift.ai/news/2026-12-23",
+    "https://openai.com/index/openai-safety-cases-update/"
+   ],
+   "topic": "ai-trends",
+   "event_date": "2026-12-23",
+   "id": "589d91e60ecd"
+  }
+ ]
+}

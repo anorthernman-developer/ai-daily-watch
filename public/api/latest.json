@@ -1,7 +1,38 @@
 {
- "updated": "2026-12-24T07:09:56+00:00",
+ "updated": "2026-12-25T07:14:34+00:00",
  "count": 100,
  "items": [
+  {
+   "id": "db8bf548d798",
+   "title": "Claude Enterprise analytics adds in-month costs and nullable report fields",
+   "summary": "Claude Enterprise cost and usage reports can now return null for model, product, and context-window fields, so integrations must accommodate missing values. Reports also show some costs during the month, which can raise November and December totals compared with previously saved reports.",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "published_date": "2026-12-22",
+   "company": "Anthropic",
+   "category": "feature update",
+   "topic": "anthropic-claude",
+   "citations": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "briefing": "2026-12-25"
+  },
+  {
+   "id": "589d91e60ecd",
+   "title": "OpenAI requires approved safety cases for inference research",
+   "summary": "OpenAI made an approved safety case mandatory for internal research jobs involving inference, with its Control Room system automatically preventing runs that lack approval. The change formalizes safety review around frontier research workloads rather than relying only on discretionary checks.",
+   "source_url": "https://openai.com/index/openai-safety-cases-update/",
+   "published_date": "2026-12-22",
+   "company": "OpenAI",
+   "category": "policy/safety",
+   "topic": "ai-trends",
+   "citations": [
+    "https://edsantanna.com/ai-brief/2026-12-23",
+    "https://www.syntorak.com/ai-news/2026-12-23",
+    "https://toolsift.ai/news/2026-12-23",
+    "https://openai.com/index/openai-safety-cases-update/"
+   ],
+   "briefing": "2026-12-25"
+  },
   {
    "id": "6521b4b15076",
    "title": "Codex CLI 0.180.0 adds reasoning and workflow controls",
@@ -176,20 +207,6 @@
    "citations": [
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
     "https://code.claude.com/docs/en/changelog"
-   ],
-   "briefing": "2026-12-24"
-  },
-  {
-   "id": "db8bf548d798",
-   "title": "Claude Tag API adds management of bundle credentials and domains",
-   "summary": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations.",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "published_date": "2026-12-22",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://platform.claude.com/docs/en/release-notes/overview"
    ],
    "briefing": "2026-12-24"
   },
@@ -1440,20 +1457,6 @@
    "topic": "devtools-github-vscode",
    "citations": [
     "https://github.com/microsoft/vscode/releases/tag/1.151.1"
-   ],
-   "briefing": "2026-12-21"
-  },
-  {
-   "id": "a073f26adafb",
-   "title": "Claude Code roundup adds keyboard navigation and gateway sign-in",
-   "summary": "Anthropic’s December 19 changelog roundup describes keyboard selection and link opening in Claude Code fullscreen mode, access to older messages in VS Code, and company sign-in for Claude Code through an LLM gateway. These updates improve developer navigation and authentication workflows.",
-   "source_url": "https://claude.com/changelog/also-shipped-december-14-2026",
-   "published_date": "2026-12-19",
-   "company": "Anthropic",
-   "category": "feature update",
-   "topic": "anthropic-claude",
-   "citations": [
-    "https://claude.com/changelog/also-shipped-december-14-2026"
    ],
    "briefing": "2026-12-21"
   }
