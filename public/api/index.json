@@ -1,8 +1,8 @@
 {
  "name": "AI Daily Watch",
  "site": "https://anorthernman-developer.github.io/ai-daily-watch",
- "updated": "2026-12-25T07:14:34+00:00",
- "latest_briefing": "2026-12-25",
+ "updated": "2026-12-26T07:08:01+00:00",
+ "latest_briefing": "2026-12-26",
  "items_total": 1091,
  "topics": [
   {
@@ -71,6 +71,12 @@
   }
  ],
  "briefings": [
+  {
+   "date": "2026-12-26",
+   "count": 0,
+   "json": "https://anorthernman-developer.github.io/ai-daily-watch/api/digests/2026-12-26.json",
+   "page": "https://anorthernman-developer.github.io/ai-daily-watch/briefings/2026-12-26/"
+  },
   {
    "date": "2026-12-25",
    "count": 2,
