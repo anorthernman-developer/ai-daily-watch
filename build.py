@@ -208,7 +208,7 @@ pre{font:400 14px/1.5 var(--m);background:var(--panel);padding:12px 16px;overflo
 """
 
 FONTS = "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
-NAV = [("/", "Home"), ("/today/", "Today"), ("/archive/", "Archive"), ("/topics/", "Topics"), ("/sources/", "Sources"), ("/feeds/", "Feeds & API"), ("/about/", "About")]
+NAV = [("/", "Home"), ("/today/", "Today"), ("/archive/", "Archive"), ("/topics/", "Topics"), ("/sources/", "Sources"), ("/feeds/", "Feeds & API"), ("/about/", "About"), ("/signage/", "Signage")]
 
 
 def page(path, title, body, section, desc, updated):
@@ -241,7 +241,7 @@ def page(path, title, body, section, desc, updated):
 </main>
 <footer class="site"><div class="wrap">
 <p><strong>reimagining</strong>.work · Redesign the work. Then add the AI.</p>
-<p class="stamp">Last update {E(updated)} · <a href="/feed.xml">RSS</a> · <a href="/feed.json">JSON Feed</a> · <a href="/api/">API</a> · <a href="{REPO_URL}">Source on GitHub</a></p>
+<p class="stamp">Last update {E(updated)} · <a href="/feed.xml">RSS</a> · <a href="/feed.json">JSON Feed</a> · <a href="/api/">API</a> · <a href="/signage/">Signage</a> · <a href="/signage/board/">Split-flap board</a> · <a href="{REPO_URL}">Source on GitHub</a></p>
 <p>Summaries are machine-written from public sources. Check the linked source before you act on an item.</p>
 </div></footer>
 </body>
@@ -353,6 +353,14 @@ def build():
     open(os.path.join(OUT, "assets", "site.css"), "w").write(CSS.strip() + "\n")
     open(os.path.join(OUT, "favicon.svg"), "w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#121416"/><g fill="#F4F4F1"><rect x="5" y="18" width="4" height="9"/><rect x="11" y="10" width="4" height="17"/><rect x="17" y="5" width="4" height="22"/><rect x="23" y="14" width="4" height="13"/></g></svg>\n')
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
+    # Signage: static split-flap pages (web/signage/) and the public feed (data/signage.json)
+    sdir = os.path.join(HERE, "signage")
+    if os.path.isdir(sdir):
+        shutil.copytree(sdir, os.path.join(OUT, "signage"))
+        sfeed = os.path.join(DATA, "signage.json")
+        if os.path.exists(sfeed):
+            os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
+            shutil.copyfile(sfeed, os.path.join(OUT, "data", "signage.json"))
     P = lambda path, title, body, sec, desc: write(path, page(path, title, body, sec, desc, updated))
     by_topic = {k: [i for i in allitems if i["topic"] == k] for k in TOPICS}
     comp = Counter(i.get("company") or "Unknown" for i in allitems)
@@ -468,7 +476,7 @@ def build():
 <p>A topic with no items means the monitor reported nothing new that day. It does not mean nothing happened.</p></section>
 <section class="blk"><header><h2>Who runs it</h2></header><p>AI Daily Watch is a <strong>reimagining</strong>.work project by Craig Stanley. Redesign the work. Then add the AI.</p></section>""", "/about/", "How AI Daily Watch is made.")
     write("/404.html", page("/404.html", "Not found", '<h1>No page here</h1><p class="lede">That address does not exist. Try the <a href="/">home page</a> or the <a href="/archive/">archive</a>.</p>', "", "Page not found.", updated))
-    urls = ["/", "/today/", "/archive/", "/topics/", "/sources/", "/feeds/", "/api/", "/about/"] + [f"/topics/{k}/" for k in TOPICS] + [f'/briefings/{d["date"]}/' for d in digests]
+    urls = ["/", "/today/", "/archive/", "/topics/", "/sources/", "/feeds/", "/api/", "/about/", "/signage/", "/signage/board/"] + [f"/topics/{k}/" for k in TOPICS] + [f'/briefings/{d["date"]}/' for d in digests]
     w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE_URL}{u}</loc></url>" for u in urls) + "</urlset>\n")
     w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
     print(f"build: {len(digests)} briefing(s), {len(allitems)} item(s), {sum(len(f) for _, _, f in os.walk(OUT))} files -> public/")

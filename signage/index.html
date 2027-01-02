@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en-GB" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI News Signage · AI Daily Watch</title>
+<meta name="description" content="Big-screen AI news signage with a split-flap headline board, lead story and ticker.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="signage.css">
+</head>
+<body class="sig" data-page="signage">
+<header class="sig-head">
+  <div class="left"><svg class="ridge" viewBox="0 0 300 70" role="img" aria-label="reimagining.work ridge" fill="currentColor"><rect x="0.0" y="52" width="7" height="18"/><rect x="9.6" y="46" width="7" height="24"/><rect x="19.2" y="40" width="7" height="30"/><rect x="28.8" y="44" width="7" height="26"/><rect x="38.4" y="36" width="7" height="34"/><rect x="49.6" y="30" width="7" height="40"/><rect x="59.2" y="24" width="7" height="46"/><rect x="68.8" y="18" width="7" height="52"/><rect x="78.4" y="22" width="7" height="48"/><rect x="88.0" y="14" width="7" height="56"/><rect x="99.2" y="8" width="7" height="62"/><rect x="108.8" y="12" width="7" height="58"/><rect x="118.4" y="4" width="7" height="66"/><rect x="128.0" y="0" width="7" height="70"/><rect x="137.6" y="6" width="7" height="64"/><rect x="148.8" y="16" width="7" height="54"/><rect x="158.4" y="20" width="7" height="50"/><rect x="168.0" y="12" width="7" height="58"/><rect x="177.6" y="26" width="7" height="44"/><rect x="187.2" y="30" width="7" height="40"/><rect x="198.4" y="34" width="7" height="36"/><rect x="208.0" y="28" width="7" height="42"/><rect x="217.6" y="38" width="7" height="32"/><rect x="227.2" y="42" width="7" height="28"/><rect x="236.8" y="36" width="7" height="34"/><rect x="248.0" y="44" width="7" height="26"/><rect x="257.6" y="48" width="7" height="22"/><rect x="267.2" y="52" width="7" height="18"/><rect x="276.8" y="56" width="7" height="14"/><rect x="286.4" y="60" width="7" height="10"/></svg><h1><small>AI Daily Watch · <span class="wordmark">reimagining<span>.work</span></span></small>AI News Now</h1></div>
+  <div class="right">
+    <div class="meta"><div data-date></div><div><b id="updated"></b></div><div id="topicfilter"></div></div>
+    <div class="clock" data-clock aria-label="London time"></div>
+  </div>
+</header>
+<main class="sig-main">
+  <article class="hero" id="hero" aria-live="polite">
+    <div class="top"><span class="cat" id="hero-cat">AI</span><span class="num" id="hero-num"></span></div>
+    <div class="body"><h2 id="hero-title"></h2><p id="hero-sum"></p></div>
+    <div class="foot"><a id="hero-src" target="_blank" rel="noopener"></a><span id="hero-date"></span></div>
+    <div class="prog" id="hero-prog"></div>
+  </article>
+  <section class="side" aria-label="Latest headlines">
+    <div class="side-head"><span>Latest headlines</span><span id="pagecount"></span></div>
+    <div class="cols" aria-hidden="true"><span>Time</span><span>Topic</span><span>Headline</span></div>
+    <div class="rows" id="rows"></div>
+    <div class="side-foot"><span class="pages" id="pages"></span><span>F fullscreen · S sound</span></div>
+  </section>
+</main>
+<footer class="ticker" aria-hidden="true"><div class="label">AI wire</div><div class="view"><div class="track" id="ticker-track"></div></div></footer>
+<script src="signage.js" data-feed="../data/signage.json"></script>
+</body>
+</html>
